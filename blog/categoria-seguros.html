@@ -372,7 +372,7 @@
 <header>
   <div class="container header-inner">
     <a class="brand" href="/blog/" aria-label="Volver a Guías">
-      <img src="https://juristam.net/assets/img/juristam-logo.png" alt="Júristam · Guías legales en Ecuador" width="800" height="450">
+      <img src="https://juristam.net/assets/img/juristam-logo.png" alt="Júristam · Guías legales en Ecuador" width="800" height="450" loading="eager">
     </a>
 
     <div class="header-actions" aria-label="Acciones">
@@ -410,7 +410,62 @@
     </div>
   </section>
 
-  <section class="grid" id="grid" aria-label="Artículos de Seguros"></section>
+  <section class="grid" id="grid" aria-label="Artículos de Seguros">
+    <article class="card">
+      <div class="meta">
+        <span class="tag">Seguros</span>
+        <span><i class="fa-regular fa-clock"></i> Guía</span>
+      </div>
+      <div class="title">La aseguradora negó el siniestro: tienes 30 días a favor</div>
+      <div class="excerpt">El Art. 42 la obliga a pagar u objetar motivadamente. Probar la exclusión le toca a ella, no a usted.</div>
+      <a class="link" href="/blog/aseguradora-nego-siniestro-ecuador.html">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+    <article class="card">
+      <div class="meta">
+        <span class="tag">Seguros</span>
+        <span><i class="fa-regular fa-clock"></i> Guía</span>
+      </div>
+      <div class="title">La objeción se cae de tres formas, y una es la común</div>
+      <div class="excerpt">Aunque llegue en plazo, si no demuestra la causa excluyente la Superintendencia puede ordenar el pago.</div>
+      <a class="link" href="/blog/objecion-aseguradora-sin-fundamento-ecuador.html">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+    <article class="card">
+      <div class="meta">
+        <span class="tag">Seguros</span>
+        <span><i class="fa-regular fa-clock"></i> Guía</span>
+      </div>
+      <div class="title">Te pagaron menos: discutir el monto es causal propia</div>
+      <div class="excerpt">La Superintendencia puede fijar la suma si no hay acuerdo. Lo que cierra el caso es firmar conformidad.</div>
+      <a class="link" href="/blog/seguro-pago-menos-valoracion-danos-ecuador.html">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+    <article class="card">
+      <div class="meta">
+        <span class="tag">Seguros</span>
+        <span><i class="fa-regular fa-clock"></i> Guía</span>
+      </div>
+      <div class="title">Si alegan fraude, probarlo le toca a la aseguradora</div>
+      <div class="excerpt">Y solo un juez puede declararlo: el Art. 727 es categórico. Las cinco negativas típicas del ramo vehicular.</div>
+      <a class="link" href="/blog/seguro-vehiculo-no-paga-ecuador.html">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+    <article class="card">
+      <div class="meta">
+        <span class="tag">Seguros</span>
+        <span><i class="fa-regular fa-clock"></i> Guía</span>
+      </div>
+      <div class="title">Si la aseguradora no preguntó, no puede alegarlo</div>
+      <div class="excerpt">El Art. 710: sin pedir información adicional no puede alegar reticencia. Y la nulidad se sanea.</div>
+      <a class="link" href="/blog/aseguradora-dice-que-no-declare-ecuador.html">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+    <article class="card">
+      <div class="meta">
+        <span class="tag">Seguros</span>
+        <span><i class="fa-regular fa-clock"></i> Guía</span>
+      </div>
+      <div class="title">Aseguradora: tres años, con techo de cinco</div>
+      <div class="excerpt">Corre desde el acontecimiento, no desde el siniestro. Dos excepciones lo mueven; el techo no.</div>
+      <a class="link" href="/blog/prescripcion-reclamo-aseguradora-ecuador.html">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+  </section>
 
 </main>
 
@@ -423,30 +478,6 @@
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
-
-  const posts = [
-    { tag: "Seguros", date: "Guía", title: "La aseguradora negó el siniestro: tienes 30 días a favor", excerpt: "El Art. 42 la obliga a pagar u objetar motivadamente. Probar la exclusión le toca a ella, no a usted.", url: "https://juristam.net/blog/aseguradora-nego-siniestro-ecuador.html" },
-    { tag: "Seguros", date: "Guía", title: "La objeción se cae de tres formas, y una es la común", excerpt: "Aunque llegue en plazo, si no demuestra la causa excluyente la Superintendencia puede ordenar el pago.", url: "https://juristam.net/blog/objecion-aseguradora-sin-fundamento-ecuador.html" },
-    { tag: "Seguros", date: "Guía", title: "Te pagaron menos: discutir el monto es causal propia", excerpt: "La Superintendencia puede fijar la suma si no hay acuerdo. Lo que cierra el caso es firmar conformidad.", url: "https://juristam.net/blog/seguro-pago-menos-valoracion-danos-ecuador.html" },
-    { tag: "Seguros", date: "Guía", title: "Si alegan fraude, probarlo le toca a la aseguradora", excerpt: "Y solo un juez puede declararlo: el Art. 727 es categórico. Las cinco negativas típicas del ramo vehicular.", url: "https://juristam.net/blog/seguro-vehiculo-no-paga-ecuador.html" },
-    { tag: "Seguros", date: "Guía", title: "Si la aseguradora no preguntó, no puede alegarlo", excerpt: "El Art. 710: sin pedir información adicional no puede alegar reticencia. Y la nulidad se sanea.", url: "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html" },
-    { tag: "Seguros", date: "Guía", title: "Aseguradora: tres años, con techo de cinco", excerpt: "Corre desde el acontecimiento, no desde el siniestro. Dos excepciones lo mueven; el techo no.", url: "https://juristam.net/blog/prescripcion-reclamo-aseguradora-ecuador.html" }
-  ];
-
-  const grid = document.getElementById('grid');
-  grid.innerHTML = posts.map(p => `
-    <article class="card">
-      <div class="meta">
-        <span class="tag">${p.tag}</span>
-        <span><i class="fa-regular fa-clock"></i> ${p.date}</span>
-      </div>
-      <div class="title">${p.title}</div>
-      <div class="excerpt">${p.excerpt}</div>
-      <a class="link" href="${p.url}">
-        Leer artículo <i class="fa-solid fa-arrow-right"></i>
-      </a>
-    </article>
-  `).join("");
 </script>
 
 <div style="background:#f5f0ff;border-left:4px solid #9a6aff;padding:1.2rem 1.5rem;border-radius:8px;margin:2rem auto;max-width:700px;"><strong>&iquest;Tu caso est&aacute; en alguna de estas gu&iacute;as?</strong><p style="margin:.5rem 0 1rem;">La asesor&iacute;a inicial son $45 por videollamada desde cualquier ciudad del Ecuador u $85 presencial en Guayaquil, y esos $45 se descuentan del servicio completo si decides continuar. En Ecuador te cobran por escucharte. Nosotros te cobramos por ya tener la respuesta cuando te conectas.</p><a href="https://wa.me/593994859814?text=Hola%2C%20vengo%20de%20la%20secci%C3%B3n%20Seguros%20de%20Juristam.%20Quiero%20una%20asesor%C3%ADa%20para%20mi%20caso." style="background:#9a6aff;color:#fff;padding:.7rem 1.4rem;border-radius:6px;font-weight:600;text-decoration:none;display:inline-block;">Escribir por WhatsApp &rarr;</a></div><!-- medicion de clics a WhatsApp -->

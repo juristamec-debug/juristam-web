@@ -340,7 +340,7 @@
 <header>
   <div class="container header-inner">
     <a class="brand" href="/blog/" aria-label="Volver a Guías">
-      <img src="https://juristam.net/assets/img/juristam-logo.png" alt="Júristam · Guías legales en Ecuador" width="800" height="450">
+      <img src="https://juristam.net/assets/img/juristam-logo.png" alt="Júristam · Guías legales en Ecuador" width="800" height="450" loading="eager">
     </a>
 
     <div class="header-actions" aria-label="Acciones">
@@ -380,7 +380,26 @@
     </div>
   </section>
 
-  <section class="grid" id="grid" aria-label="Artículos de Derecho Bancario"></section>
+  <section class="grid" id="grid" aria-label="Artículos de Derecho Bancario">
+    <article class="card">
+      <div class="meta">
+        <span class="tag">Bancario</span>
+        <span><i class="fa-regular fa-clock"></i> Guía práctica</span>
+      </div>
+      <div class="title">¿El banco puede embargarme el sueldo en Ecuador</div>
+      <div class="excerpt">En Ecuador el sueldo es 100% inembargable para deudas bancarias, coactivas y deudas comunes. Ningún banco puede</div>
+      <a class="link" href="/blog/embargo-sueldo-ecuador.html">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+    <article class="card">
+      <div class="meta">
+        <span class="tag">Bancario</span>
+        <span><i class="fa-regular fa-clock"></i> Guía práctica</span>
+      </div>
+      <div class="title">Prescripción de deuda bancaria en Ecuador</div>
+      <div class="excerpt">¿Cuándo prescribe una deuda bancaria en Ecuador? Pagaré: 3 años. Tarjeta y consumo: 5 años. Pero hay errores que</div>
+      <a class="link" href="/blog/prescripcion-deuda-bancaria-ecuador.html">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+  </section>
 
 </main>
 
@@ -393,27 +412,6 @@
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
-
-  const posts = [
-    { tag: "Bancario", date: "Guía práctica", title: "¿El banco puede embargarme el sueldo en Ecuador", excerpt: "En Ecuador el sueldo es 100% inembargable para deudas bancarias, coactivas y deudas comunes. Ningún banco puede", url: "https://juristam.net/blog/embargo-sueldo-ecuador.html" },
-    { tag: "Bancario", date: "Guía práctica", title: "Prescripción de deuda bancaria en Ecuador", excerpt: "¿Cuándo prescribe una deuda bancaria en Ecuador? Pagaré: 3 años. Tarjeta y consumo: 5 años. Pero hay errores que", url: "https://juristam.net/blog/prescripcion-deuda-bancaria-ecuador.html" }
-  ];
-
-  const grid = document.getElementById('grid');
-  grid.innerHTML = posts.map(p => `
-    <article class="card">
-      <div class="meta">
-        <span class="tag">${p.tag}</span>
-        <span><i class="fa-regular fa-clock"></i> ${p.date}</span>
-      </div>
-      <div class="title">${p.title}</div>
-      <div class="excerpt">${p.excerpt}</div>
-      <a class="link" href="${p.url}">
-        Leer artículo <i class="fa-solid fa-arrow-right"></i>
-      </a>
-    
-</article>
-  `).join("");
 </script>
 
 <div style="background:#f5f0ff;border-left:4px solid #9a6aff;padding:1.2rem 1.5rem;border-radius:8px;margin:2rem auto;max-width:700px;"><strong>¿Tienes dudas sobre tu caso?</strong><p style="margin:.5rem 0 1rem;">Escríbenos y un abogado de Juristam te orienta sin compromiso.</p><a href="https://wa.me/593994859814?text=Hola%2C%20vengo%20de%20la%20secci%C3%B3n%20Bancario%20de%20Juristam.%20Quiero%20una%20asesor%C3%ADa%20para%20mi%20caso." style="background:#9a6aff;color:#fff;padding:.7rem 1.4rem;border-radius:6px;font-weight:600;text-decoration:none;display:inline-block;">Consultar por WhatsApp →</a></div><!-- medicion de clics a WhatsApp -->

@@ -126,7 +126,7 @@
 <header>
   <div class="container header-inner">
     <a class="brand" href="/blog/">
-      <img src="https://juristam.net/assets/img/juristam-logo.png" alt="Júristam · Guías legales en Ecuador" width="800" height="450">
+      <img src="https://juristam.net/assets/img/juristam-logo.png" alt="Júristam · Guías legales en Ecuador" width="800" height="450" loading="eager">
     </a>
     <div>
       <a href="/blog/" class="btn btn-ghost">Categorías</a>
@@ -156,7 +156,35 @@ Guías / Tributario
   </div>
 </section>
 
-<section class="grid" id="grid"></section>
+<section class="grid" id="grid">
+    <article class="card">
+      <div class="meta">
+        <span class="tag">Tributario</span>
+        <span><i class="fa-regular fa-clock"></i> Guía práctica</span>
+      </div>
+      <div class="title">Carga de la prueba tributaria en Ecuador</div>
+      <div class="excerpt">En Ecuador, la carga de la prueba en materia tributaria puede hacerte perder un caso incluso si tienes razón.</div>
+      <a class="link" href="/blog/carga-prueba-tributaria-ecuador.html">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+    <article class="card">
+      <div class="meta">
+        <span class="tag">Tributario</span>
+        <span><i class="fa-regular fa-clock"></i> Guía práctica</span>
+      </div>
+      <div class="title">Impuesto a la herencia en Ecuador</div>
+      <div class="excerpt">El impuesto a la herencia en Ecuador lo paga cada heredero al SRI según la porción que recibe. Descubre cuándo</div>
+      <a class="link" href="/blog/impuesto-herencia-ecuador.html">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+    <article class="card">
+      <div class="meta">
+        <span class="tag">Tributario</span>
+        <span><i class="fa-regular fa-clock"></i> Guía práctica</span>
+      </div>
+      <div class="title">Motivos frecuentes de multas de la Superintendencia de</div>
+      <div class="excerpt">Los motivos más comunes de sanciones de la Superintendencia de Compañías en Ecuador. Cómo evitarlas y qué hacer si tu</div>
+      <a class="link" href="/blog/multas-supercias-ecuador.html">Leer artículo <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+  </section>
 
 </main>
 
@@ -167,20 +195,6 @@ Guías / Tributario
 </footer>
 
 <script>
-const posts = [
-    { tag: "Tributario", date: "Guía práctica", title: "Carga de la prueba tributaria en Ecuador", excerpt: "En Ecuador, la carga de la prueba en materia tributaria puede hacerte perder un caso incluso si tienes razón.", url: "https://juristam.net/blog/carga-prueba-tributaria-ecuador.html" },
-    { tag: "Tributario", date: "Guía práctica", title: "Impuesto a la herencia en Ecuador", excerpt: "El impuesto a la herencia en Ecuador lo paga cada heredero al SRI según la porción que recibe. Descubre cuándo", url: "https://juristam.net/blog/impuesto-herencia-ecuador.html" },
-    { tag: "Tributario", date: "Guía práctica", title: "Motivos frecuentes de multas de la Superintendencia de", excerpt: "Los motivos más comunes de sanciones de la Superintendencia de Compañías en Ecuador. Cómo evitarlas y qué hacer si tu", url: "https://juristam.net/blog/multas-supercias-ecuador.html" }
-  ];
-
-document.getElementById('grid').innerHTML = posts.map(p => `
-  <article class="card">
-    <div class="title">${p.title}</div>
-    <div class="excerpt">${p.excerpt}</div>
-    <a class="link" href="${p.url}">Leer artículo →</a>
-  
-</article>
-`).join("");
 </script>
 
 <div style="background:#f5f0ff;border-left:4px solid #9a6aff;padding:1.2rem 1.5rem;border-radius:8px;margin:2rem auto;max-width:700px;"><strong>¿Tienes dudas sobre tu caso?</strong><p style="margin:.5rem 0 1rem;">Escríbenos y un abogado de Juristam te orienta sin compromiso.</p><a href="https://wa.me/593994859814?text=Hola%2C%20vengo%20de%20la%20secci%C3%B3n%20Tributario%20de%20Juristam.%20Quiero%20una%20asesor%C3%ADa%20para%20mi%20caso." style="background:#9a6aff;color:#fff;padding:.7rem 1.4rem;border-radius:6px;font-weight:600;text-decoration:none;display:inline-block;">Consultar por WhatsApp →</a></div><!-- medicion de clics a WhatsApp -->
