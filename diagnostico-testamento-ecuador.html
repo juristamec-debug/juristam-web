@@ -32,136 +32,168 @@
   <meta name="theme-color" content="#9a6aff" />
 
   <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://juristam.net/#organization",
-        "name": "Juristam",
-        "url": "https://juristam.net",
-        "logo": "https://juristam.net/assets/img/juristam-logo.png",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+593994859814",
-          "contactType": "legal services",
-          "areaServed": "EC",
-          "availableLanguage": "Spanish",
-          "email": "legal@juristam.net"
-        }
-      },
-      {
-        "@type": "WebApplication",
-        "@id": "https://juristam.net/diagnostico-testamento-ecuador.html#app",
-        "name": "Diagnóstico de Testamento Ecuador — Juristam",
-        "url": "https://juristam.net/diagnostico-testamento-ecuador.html",
-        "description": "Herramienta gratuita que clasifica en 5 minutos si tu caso de testamento en Ecuador es simple o complejo, según el Libro III del Código Civil ecuatoriano. Juristam prepara la minuta resultante desde $60.",
-        "applicationCategory": "LegalService",
-        "operatingSystem": "Web",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD",
-          "description": "Diagnóstico gratuito. Minuta de testamento simple desde $60, complejo desde $99."
-        },
-        "provider": { "@id": "https://juristam.net/#organization" },
-        "inLanguage": "es-EC",
-        "audience": {
-          "@type": "Audience",
-          "geographicArea": { "@type": "Country", "name": "Ecuador" }
-        }
-      },
-      {
-        "@type": "LegalService",
-        "@id": "https://juristam.net/#legalservice-testamento",
-        "name": "Minuta de Testamento Ecuador — Juristam",
-        "url": "https://juristam.net/diagnostico-testamento-ecuador.html",
-        "description": "Juristam prepara la minuta de testamento abierto conforme al Libro III del Código Civil ecuatoriano. Testamento simple $60. Testamento complejo $99. El diagnóstico es gratuito.",
-        "provider": { "@id": "https://juristam.net/#organization" },
-        "areaServed": "EC",
-        "serviceType": "Preparación de minuta de testamento",
-        "availableLanguage": "Spanish",
-        "knowsAbout": [
-          "testamento abierto Ecuador",
-          "minuta de testamento Ecuador",
-          "legítimas Código Civil Ecuador",
-          "cuarta de mejoras Ecuador",
-          "testamento simple Ecuador",
-          "testamento complejo Ecuador",
-          "herederos forzosos Ecuador",
-          "sucesión por causa de muerte Ecuador",
-          "Art. 1207 Código Civil Ecuador",
-          "Art. 1054 Código Civil Ecuador"
-        ]
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://juristam.net" },
-          { "@type": "ListItem", "position": 2, "name": "Herramientas", "item": "https://juristam.net/herramientas/" },
-          { "@type": "ListItem", "position": 3, "name": "Diagnóstico de Testamento Ecuador", "item": "https://juristam.net/diagnostico-testamento-ecuador.html" }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "speakable": {
-          "@type": "SpeakableSpecification",
-          "cssSelector": [".seo-intro h1", ".seo-intro p", ".faq-seo dt", ".faq-seo dd"]
-        },
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Cómo sé si necesito testamento simple o complejo en Ecuador?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "El diagnóstico gratuito de Juristam clasifica tu caso en 5 minutos según el Libro III del Código Civil ecuatoriano. Un testamento es simple cuando hay un matrimonio único, hijos de una sola pareja y patrimonio sin mayor complejidad. Es complejo cuando hay hijos de distintas parejas, bienes en el extranjero, empresas o legados con condiciones especiales."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué es la minuta de testamento en Ecuador?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "La minuta es el documento escrito con el contenido del testamento que el testador lleva al notario. El notario la lee en voz alta ante tres testigos, verifica que refleje la voluntad del testador y la eleva a escritura pública. Juristam prepara esa minuta desde $60 para casos simples y $99 para casos complejos."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cuánto cuesta hacer un testamento en Ecuador con Juristam?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Juristam cobra únicamente por preparar la minuta de testamento: $60 para testamento simple y $99 para testamento complejo. El diagnóstico previo para determinar qué tipo necesitas es completamente gratuito."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Quiénes son los herederos forzosos en Ecuador?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Los legitimarios o herederos forzosos en Ecuador son los hijos, el cónyuge o pareja en unión de hecho legalmente reconocida, y los padres cuando no hay hijos. La ley reserva la mitad del patrimonio para ellos conforme al Art. 1207 del Código Civil — esa parte no puede modificarse por testamento."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué pasa si muero sin testamento en Ecuador?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "La ley aplica la sucesión intestada con un orden fijo: primero heredan los hijos, luego los padres y el cónyuge, luego los hermanos. Sin testamento no puedes proteger a una pareja no reconocida legalmente, favorecer a un hijo específico ni dejar algo a alguien fuera de la familia. El testamento es el único instrumento que te permite controlar ese destino."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Puedo hacer el diagnóstico de testamento sin registrarme?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sí. El diagnóstico de Juristam es completamente gratuito y no requiere registro previo. Respondes las preguntas sobre tu situación familiar y patrimonial y en menos de 5 minutos obtienes la clasificación de tu caso y acceso a la herramienta correspondiente."
-            }
-          }
-        ]
-      }
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish",
+    "email": "legal@juristam.net"
+   },
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "@id": "https://juristam.net/diagnostico-testamento-ecuador.html#app",
+   "name": "Diagnóstico de Testamento Ecuador — Juristam",
+   "url": "https://juristam.net/diagnostico-testamento-ecuador.html",
+   "description": "Herramienta gratuita que clasifica en 5 minutos si tu caso de testamento en Ecuador es simple o complejo, según el Libro III del Código Civil ecuatoriano. Juristam prepara la minuta resultante desde $60.",
+   "applicationCategory": "LegalService",
+   "operatingSystem": "Web",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "description": "Diagnóstico gratuito. Minuta de testamento simple desde $60, complejo desde $99."
+   },
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "inLanguage": "es-EC",
+   "audience": {
+    "@type": "Audience",
+    "geographicArea": {
+     "@type": "Country",
+     "name": "Ecuador"
+    }
+   }
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice-testamento",
+   "name": "Minuta de Testamento Ecuador — Juristam",
+   "url": "https://juristam.net/diagnostico-testamento-ecuador.html",
+   "description": "Juristam prepara la minuta de testamento abierto conforme al Libro III del Código Civil ecuatoriano. Testamento simple $60. Testamento complejo $99. El diagnóstico es gratuito.",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "EC",
+   "serviceType": "Preparación de minuta de testamento",
+   "availableLanguage": "Spanish",
+   "knowsAbout": [
+    "testamento abierto Ecuador",
+    "minuta de testamento Ecuador",
+    "legítimas Código Civil Ecuador",
+    "cuarta de mejoras Ecuador",
+    "testamento simple Ecuador",
+    "testamento complejo Ecuador",
+    "herederos forzosos Ecuador",
+    "sucesión por causa de muerte Ecuador",
+    "Art. 1207 Código Civil Ecuador",
+    "Art. 1054 Código Civil Ecuador"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Herramientas",
+     "item": "https://juristam.net/herramientas/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Diagnóstico de Testamento Ecuador",
+     "item": "https://juristam.net/diagnostico-testamento-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".seo-intro h1",
+     ".seo-intro p",
+     ".faq-seo dt",
+     ".faq-seo dd"
     ]
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cómo sé si necesito testamento simple o complejo en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El diagnóstico gratuito de Juristam clasifica tu caso en 5 minutos según el Libro III del Código Civil ecuatoriano. Un testamento es simple cuando hay un matrimonio único, hijos de una sola pareja y patrimonio sin mayor complejidad. Es complejo cuando hay hijos de distintas parejas, bienes en el extranjero, empresas o legados con condiciones especiales."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es la minuta de testamento en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La minuta es el documento escrito con el contenido del testamento que el testador lleva al notario. El notario la lee en voz alta ante tres testigos, verifica que refleje la voluntad del testador y la eleva a escritura pública. Juristam prepara esa minuta desde $60 para casos simples y $99 para casos complejos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta hacer un testamento en Ecuador con Juristam?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Juristam cobra únicamente por preparar la minuta de testamento: $60 para testamento simple y $99 para testamento complejo. El diagnóstico previo para determinar qué tipo necesitas es completamente gratuito."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Quiénes son los herederos forzosos en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los legitimarios o herederos forzosos en Ecuador son los hijos, el cónyuge o pareja en unión de hecho legalmente reconocida, y los padres cuando no hay hijos. La ley reserva la mitad del patrimonio para ellos conforme al Art. 1207 del Código Civil — esa parte no puede modificarse por testamento."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si muero sin testamento en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La ley aplica la sucesión intestada con un orden fijo: primero heredan los hijos, luego los padres y el cónyuge, luego los hermanos. Sin testamento no puedes proteger a una pareja no reconocida legalmente, favorecer a un hijo específico ni dejar algo a alguien fuera de la familia. El testamento es el único instrumento que te permite controlar ese destino."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo hacer el diagnóstico de testamento sin registrarme?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El diagnóstico de Juristam es completamente gratuito y no requiere registro previo. Respondes las preguntas sobre tu situación familiar y patrimonial y en menos de 5 minutos obtienes la clasificación de tu caso y acceso a la herramienta correspondiente."
+     }
+    }
+   ]
   }
-  </script>
+ ]
+}
+</script>
   <style>
     :root {
       --primary: #9a6aff;

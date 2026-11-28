@@ -34,248 +34,265 @@
 <meta name="twitter:image" content="https://juristam.net/assets/img/juristam-og-1200.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Inspección del Ministerio del Trabajo",
+    "Facultad sancionadora del Ministerio del Trabajo",
+    "Justificación documental en el término de diez días",
+    "Graduación de multas por número de trabajadores",
+    "Sanciones especiales por registro de contratos y actas de finiquito",
+    "Registro del reglamento interno de trabajo",
+    "Reincidencia y duplo de la multa",
+    "Coactiva de multas laborales"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Riesgo y pérdida de la obra en construcción",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Asesoría y patrocinio al empleador en procesos de inspección del Ministerio del Trabajo: justificación documental dentro del término, audiencia ante el inspector, cálculo y reducción de la multa, impugnación de la resolución sancionatoria y defensa en coactiva."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html#w",
+   "url": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html",
+   "name": "Se robaron los materiales de la obra: ¿quién pierde?",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "Depende de quién compró el material y de si ya aprobaste la obra. El riesgo cambia con la aprobación."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html#a",
+   "inLanguage": "es-EC",
+   "headline": "Se robaron los materiales: quién pierde no es culpa",
+   "description": "Depende de quién compró el material y de si ya aprobaste la obra. El riesgo cambia con la aprobación.",
+   "url": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html",
+   "datePublished": "2026-11-09T00:00:00-05:00",
+   "dateModified": "2026-11-09T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": "robo de materiales en obra Ecuador, quién pierde los materiales de la obra, riesgo de la obra Ecuador, aprobación de la obra, pérdida de la materia, responsabilidad del constructor por los materiales",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Inspección del Ministerio del Trabajo",
-        "Facultad sancionadora del Ministerio del Trabajo",
-        "Justificación documental en el término de diez días",
-        "Graduación de multas por número de trabajadores",
-        "Sanciones especiales por registro de contratos y actas de finiquito",
-        "Registro del reglamento interno de trabajo",
-        "Reincidencia y duplo de la multa",
-        "Coactiva de multas laborales"
-      ]
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador, Libro IV, Título XXVI, párrafo 8: de los contratos para la confección de una obra material"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Riesgo y pérdida de la obra en construcción",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Asesoría y patrocinio al empleador en procesos de inspección del Ministerio del Trabajo: justificación documental dentro del término, audiencia ante el inspector, cálculo y reducción de la multa, impugnación de la resolución sancionatoria y defensa en coactiva."
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html#w",
-      "url": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html",
-      "name": "Se robaron los materiales de la obra: ¿quién pierde?",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "Depende de quién compró el material y de si ya aprobaste la obra. El riesgo cambia con la aprobación."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html#a",
-      "inLanguage": "es-EC",
-      "headline": "Se robaron los materiales: quién pierde no es culpa",
-      "description": "Depende de quién compró el material y de si ya aprobaste la obra. El riesgo cambia con la aprobación.",
-      "url": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html",
-      "datePublished": "2026-11-09T00:00:00-05:00",
-      "dateModified": "2026-11-09T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": "robo de materiales en obra Ecuador, quién pierde los materiales de la obra, riesgo de la obra Ecuador, aprobación de la obra, pérdida de la materia, responsabilidad del constructor por los materiales",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Código Civil del Ecuador, Libro IV, Título XXVI, párrafo 8: de los contratos para la confección de una obra material"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Código Civil del Ecuador, Arts. 1930 y 1934: riesgo y pérdida de la materia en la obra"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@id": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html#w"
-      },
-      "articleSection": "Derecho Inmobiliario",
-      "wordCount": 4309,
-      "about": [
-        {
-          "@type": "Thing",
-          "name": "Riesgo de la obra"
-        },
-        {
-          "@type": "Thing",
-          "name": "Pérdida de materiales en construcción"
-        },
-        {
-          "@type": "Thing",
-          "name": "Aprobación de la obra"
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Derecho Inmobiliario",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Pérdida de materiales en la obra",
-          "item": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html"
-        }
-      ],
-      "@id": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html#b"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Se robaron el material de mi obra. ¿Quién pierde?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende de quién lo había comprado. Si lo puso el constructor, el Código trata ese contrato como venta y dispone que «el peligro de la cosa no pertenece al que ordenó la obra sino desde su aprobación»: mientras usted no apruebe, la pérdida es de él. Si el material lo compró usted, rige la regla contraria: «la pérdida de la materia recae sobre el dueño»."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Compré yo el material. ¿Entonces no puedo reclamarle nada al constructor?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí puede, pero por otra vía: la culpa. El Código dice que el artífice no responde de la pérdida «sino cuando la materia perece por su culpa, o por culpa de las personas que le sirven». Obra abierta, material mal almacenado, material sacado del sitio sin autorización o un trabajador suyo involucrado son hechos concretos que se pueden acreditar."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Ya me entregaron la obra pero todavía no la he aprobado. ¿De quién es el riesgo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Entrega y aprobación no son lo mismo, y esa diferencia es la que decide. La norma dice que el peligro pasa al dueño «desde su aprobación», no desde la entrega. Tener las llaves no significa haber asumido el riesgo, siempre que la demora en aprobar no sea injustificada."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "La obra está lista hace semanas y no he ido a revisarla. ¿Eso me afecta?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, y bastante. La misma norma excluye de su protección al dueño que «se haya constituido en mora de declarar si la aprueba o no», y el Código permite al constructor cobrar el precio cuando la obra no fue reconocida y aprobada «por mora del que encargó la obra». Conviene ir, revisar y contestar por escrito."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Si la obra se perdió antes de que yo la aprobara, ¿tengo que pagar el precio igual?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Por regla general no, si el material era del constructor y no hubo mora suya. El Código enumera solo tres casos en que el artífice puede reclamar el precio pese a la pérdida: que la obra haya sido reconocida y aprobada, que no lo haya sido por mora del dueño, o que haya perecido por vicio del material suministrado por el dueño."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "El constructor dice que la obra se arruinó por el material que yo compré. ¿Es así de simple?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Ese tercer caso trae una salvedad expresa: no aplica «si el vicio sea de aquellos que el artífice, por su oficio, haya debido conocer, o que conociéndolo no haya dado aviso oportuno». La pregunta útil, hecha por escrito, no es si el material estaba malo sino si él debía darse cuenta y si le avisó a tiempo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Compramos a medias el material. ¿Cómo se resuelve eso?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Código resuelve el caso mixto por la materia principal: si la principal la pone quien encargó la obra y el artífice pone lo demás, el contrato es de arrendamiento y la pérdida es del dueño; en el caso contrario, es venta y el riesgo sigue en el constructor. La ley no define qué es «principal», así que se decide con las facturas y los hechos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿El Código obliga a tener la obra asegurada?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. El Código Civil no dice nada sobre seguros de obra: eso es materia del contrato. Si va a haber póliza, quién la contrata y qué cubre tiene que estar escrito; y si no va a haberla, también conviene que conste, para que nadie la dé por supuesta después de una pérdida."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Después del robo quiero parar la obra. ¿Cuánto me cuesta?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Código le permite hacerla cesar aun habiéndose pactado un precio único, pero con un precio: «pagando al artífice todos los costos, y dándole lo que valga el trabajo hecho, y lo que hubiera podido ganar en la obra». Esos tres conceptos son acumulativos, y el último es el que suele hacer que parar no sea la salida barata que parece."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto cuesta revisar mi caso con un abogado?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La asesoría inicial es de 60 minutos por videollamada desde cualquier ciudad del Ecuador, o presencial en nuestra oficina de Guayaquil. El abogado revisa las facturas, el contrato y los mensajes antes de la reunión, de modo que la hora se usa en definir de quién es la pérdida y qué comunicar. Escríbanos por WhatsApp y le indicamos el valor y la disponibilidad."
-          }
-        }
-      ],
-      "@id": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html#f"
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador, Arts. 1930 y 1934: riesgo y pérdida de la materia en la obra"
     }
-  ]
-}</script>
+   ],
+   "mainEntityOfPage": {
+    "@id": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html#w"
+   },
+   "articleSection": "Derecho Inmobiliario",
+   "wordCount": 4309,
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Riesgo de la obra"
+    },
+    {
+     "@type": "Thing",
+     "name": "Pérdida de materiales en construcción"
+    },
+    {
+     "@type": "Thing",
+     "name": "Aprobación de la obra"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Inmobiliario",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Pérdida de materiales en la obra",
+     "item": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html"
+    }
+   ],
+   "@id": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html#b"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Se robaron el material de mi obra. ¿Quién pierde?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de quién lo había comprado. Si lo puso el constructor, el Código trata ese contrato como venta y dispone que «el peligro de la cosa no pertenece al que ordenó la obra sino desde su aprobación»: mientras usted no apruebe, la pérdida es de él. Si el material lo compró usted, rige la regla contraria: «la pérdida de la materia recae sobre el dueño»."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Compré yo el material. ¿Entonces no puedo reclamarle nada al constructor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí puede, pero por otra vía: la culpa. El Código dice que el artífice no responde de la pérdida «sino cuando la materia perece por su culpa, o por culpa de las personas que le sirven». Obra abierta, material mal almacenado, material sacado del sitio sin autorización o un trabajador suyo involucrado son hechos concretos que se pueden acreditar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ya me entregaron la obra pero todavía no la he aprobado. ¿De quién es el riesgo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Entrega y aprobación no son lo mismo, y esa diferencia es la que decide. La norma dice que el peligro pasa al dueño «desde su aprobación», no desde la entrega. Tener las llaves no significa haber asumido el riesgo, siempre que la demora en aprobar no sea injustificada."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La obra está lista hace semanas y no he ido a revisarla. ¿Eso me afecta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, y bastante. La misma norma excluye de su protección al dueño que «se haya constituido en mora de declarar si la aprueba o no», y el Código permite al constructor cobrar el precio cuando la obra no fue reconocida y aprobada «por mora del que encargó la obra». Conviene ir, revisar y contestar por escrito."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Si la obra se perdió antes de que yo la aprobara, ¿tengo que pagar el precio igual?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Por regla general no, si el material era del constructor y no hubo mora suya. El Código enumera solo tres casos en que el artífice puede reclamar el precio pese a la pérdida: que la obra haya sido reconocida y aprobada, que no lo haya sido por mora del dueño, o que haya perecido por vicio del material suministrado por el dueño."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "El constructor dice que la obra se arruinó por el material que yo compré. ¿Es así de simple?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Ese tercer caso trae una salvedad expresa: no aplica «si el vicio sea de aquellos que el artífice, por su oficio, haya debido conocer, o que conociéndolo no haya dado aviso oportuno». La pregunta útil, hecha por escrito, no es si el material estaba malo sino si él debía darse cuenta y si le avisó a tiempo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Compramos a medias el material. ¿Cómo se resuelve eso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Código resuelve el caso mixto por la materia principal: si la principal la pone quien encargó la obra y el artífice pone lo demás, el contrato es de arrendamiento y la pérdida es del dueño; en el caso contrario, es venta y el riesgo sigue en el constructor. La ley no define qué es «principal», así que se decide con las facturas y los hechos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El Código obliga a tener la obra asegurada?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El Código Civil no dice nada sobre seguros de obra: eso es materia del contrato. Si va a haber póliza, quién la contrata y qué cubre tiene que estar escrito; y si no va a haberla, también conviene que conste, para que nadie la dé por supuesta después de una pérdida."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Después del robo quiero parar la obra. ¿Cuánto me cuesta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Código le permite hacerla cesar aun habiéndose pactado un precio único, pero con un precio: «pagando al artífice todos los costos, y dándole lo que valga el trabajo hecho, y lo que hubiera podido ganar en la obra». Esos tres conceptos son acumulativos, y el último es el que suele hacer que parar no sea la salida barata que parece."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta revisar mi caso con un abogado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La asesoría inicial es de 60 minutos por videollamada desde cualquier ciudad del Ecuador, o presencial en nuestra oficina de Guayaquil. El abogado revisa las facturas, el contrato y los mensajes antes de la reunión, de modo que la hora se usa en definir de quién es la pérdida y qué comunicar. Escríbanos por WhatsApp y le indicamos el valor y la disponibilidad."
+     }
+    }
+   ],
+   "@id": "https://juristam.net/blog/quien-pierde-materiales-obra-ecuador.html#f"
+  }
+ ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 <style>
 :root{--primary:#9a6aff;--primary-dark:#7c3aed;--primary-light:#efe8ff;--primary-deep:#1e0a4e;--text:#1a1a2e;--text-secondary:#4a4a6a;--white:#fff;--danger:#dc2626;--danger-light:#fef2f2;--warning:#d97706;--warning-light:#fffbeb;--success:#059669;--success-light:#ecfdf5;--gray-light:#f9f9fb;--border:#e8e8f0;--gold:#c9a96e;}

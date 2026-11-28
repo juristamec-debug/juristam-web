@@ -36,104 +36,310 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Mala fe en registro de marca",
+    "Nulidad marcaria",
+    "Litigio societario",
+    "Activo intangible",
+    "Derecho marcario andino",
+    "Decisión 486 CAN",
+    "COESC"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Marcas y Conflictos Societarios",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Nulidad por mala fe, recuperación de marca registrada por socio, litigio societario con activo intangible, auditoría de titularidad marcaria"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html#webpage",
+   "url": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html",
+   "name": "Tu socio registró la marca a su nombre: cómo se recupera",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Tu socio registró la marca a su nombre: cómo recuperarla",
+   "description": "La empresa factura con ella pero el certificado está a nombre de uno solo. Qué acción corresponde.",
+   "url": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html",
+   "datePublished": "2026-09-19",
+   "dateModified": "2026-09-29",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "socio registró la marca Ecuador",
+    "nulidad por mala fe",
+    "recuperar marca",
+    "litigio societario marca",
+    "activo intangible",
+    "Decisión 486 CAN"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-rapida",
+     ".faq-answer",
+     ".callout-danger",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Mala fe en registro de marca","Nulidad marcaria","Litigio societario","Activo intangible","Derecho marcario andino","Decisión 486 CAN","COESC"]
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 172 (Nulidad por mala fe: 5 años desde la concesión)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Marcas y Conflictos Societarios",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Nulidad por mala fe, recuperación de marca registrada por socio, litigio societario con activo intangible, auditoría de titularidad marcaria"
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 145 (Publicación de la solicitud)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 146 (Oposición: 30 días desde la publicación)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html#webpage",
-      "url": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html",
-      "name": "Tu socio registró la marca a su nombre: cómo se recupera",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Tu socio registró la marca a su nombre: cómo recuperarla",
-      "description": "La empresa factura con ella pero el certificado está a nombre de uno solo. Qué acción corresponde.",
-      "url": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html",
-      "datePublished": "2026-09-19",
-      "dateModified": "2026-09-29",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["socio registró la marca Ecuador","nulidad por mala fe","recuperar marca","litigio societario marca","activo intangible","Decisión 486 CAN"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-rapida",".faq-answer",".callout-danger","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 172 (Nulidad por mala fe: 5 años desde la concesión)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 145 (Publicación de la solicitud)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 146 (Oposición: 30 días desde la publicación)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 238 (Acción por infracción)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 136 literal d) (Registro por representante o distribuidor)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Código Civil del Ecuador — Arts. 1957-2020 (Contrato de sociedad)"},
-        {"@type": "Legislation","name": "Código Civil del Ecuador — Art. 1997 (Responsabilidad de los socios)"},
-        {"@type": "Legislation","name": "Código Civil del Ecuador — Art. 2015 (Renuncia del socio de mala fe)"},
-        {"@type": "Legislation","name": "Ley de Compañías del Ecuador — Art. 255 (Responsabilidad de administradores)"},
-        {"@type": "Legislation","name": "Ley de Compañías del Ecuador — Art. 262.1 (Deber de lealtad)"},
-        {"@type": "Legislation","name": "Tribunal de Justicia de la Comunidad Andina — Interpretación Prejudicial sobre mala fe marcaria"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html#webpage"},
-      "articleSection": ["Marcas","Conflictos Societarios","Nulidad","Mala fe"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 238 (Acción por infracción)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Socio registró la marca","item": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 136 literal d) (Registro por representante o distribuidor)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Puedo recuperar la marca que mi socio registró a su nombre?","acceptedAnswer": {"@type": "Answer","text": "Sí, bajo ciertos supuestos. La vía principal es la acción de nulidad por mala fe (Art. 172 Decisión 486). Esta norma permite anular un registro cuando el solicitante conocía el uso previo del signo por otro y actuó con intención de aprovecharse o bloquear. Pero no basta con invocar la norma: hay que construir probatoriamente el conocimiento previo, la relación entre las partes y la ausencia de justificación razonable."}},
-        {"@type": "Question","name": "¿Qué es la mala fe en el registro de marca y cómo se prueba?","acceptedAnswer": {"@type": "Answer","text": "Es la actuación del solicitante que conoce el uso previo del signo por otro y registra con intención de aprovecharse o bloquear. El Tribunal de Justicia de la Comunidad Andina ha desarrollado criterios interpretativos sobre cómo se construye esta prueba, pero el estándar es alto y exige un conjunto probatorio específico que va más allá de la simple afirmación. La evaluación técnica previa determina si el caso tiene los elementos para sostener la acción."}},
-        {"@type": "Question","name": "¿Cuánto tiempo tengo para impugnar una marca registrada de mala fe?","acceptedAnswer": {"@type": "Answer","text": "Cinco años. El Art. 172 de la Decisión 486 dice que la nulidad relativa —la que incluye la mala fe— prescribirá a los cinco años contados desde la fecha de concesión del registro impugnado. Se cuenta desde que se lo dieron a él, no desde que tú te enteraste, así que cuando descubres el problema ya llevas parte del plazo gastado sin saberlo. Y aparte corre el otro reloj: la prueba se deteriora, correos que se borran, testigos que olvidan, documentos que se pierden, socios que cambian de versión. Actuar rápido es estratégico, no solo legal."}},
-        {"@type": "Question","name": "¿Qué pasa si el socio ya transfirió la marca a un tercero?","acceptedAnswer": {"@type": "Answer","text": "Si el socio titular cedió, licenció o vendió la marca a un tercero de buena fe, la acción de nulidad se complica significativamente. El tercero adquirente tiene sus propios derechos y no puede ser privado de ellos sin demostrar que conocía o debía conocer la mala fe del cedente. Por eso el tiempo juega un papel crítico: mientras la marca siga a nombre del socio original, las opciones son mucho más amplias."}},
-        {"@type": "Question","name": "¿Puedo demandar por daños y perjuicios además de la nulidad?","acceptedAnswer": {"@type": "Answer","text": "Sí. La vía marcaria y la vía societaria pueden tramitarse en paralelo. La primera busca la nulidad del registro y la recuperación del activo. La segunda busca la indemnización por daño emergente y lucro cesante derivados del uso exclusivo que el socio hizo de la marca, del bloqueo a la empresa, o de la pérdida de clientes o contratos. Los Arts. 1997 y 2015 del Código Civil, junto con la Ley de Compañías, sostienen la responsabilidad del socio por estos actos."}},
-        {"@type": "Question","name": "¿Sirve un acuerdo de socios para prevenir esto?","acceptedAnswer": {"@type": "Answer","text": "Sí. Un acuerdo de socios o estatuto bien redactado puede establecer que toda marca creada en el giro del negocio pertenece a la sociedad, con obligación de transferirla si se registra a nombre personal. También puede prever cláusulas de no competencia, cesión automática de activos intangibles y mecanismos de solución de conflictos. Pero el acuerdo debe estar bien estructurado desde el inicio: los pactos genéricos no son suficientes para prevenir el problema."}},
-        {"@type": "Question","name": "¿Cuánto cuesta este tipo de litigio?","acceptedAnswer": {"@type": "Answer","text": "Depende del valor del activo intangible, del tamaño del negocio y de la complejidad probatoria. En casos con marca consolidada en el mercado, el monto en juego puede ser de seis cifras. Los honorarios se estructuran según la complejidad del caso y el valor del activo en disputa. El costo real no se mide solo en honorarios: se mide en la diferencia entre recuperar el activo o perderlo definitivamente."}},
-        {"@type": "Question","name": "¿Qué pasa si no tengo prueba documental del uso conjunto?","acceptedAnswer": {"@type": "Answer","text": "La ausencia de prueba documental debilita seriamente la posición. Los correos internos, facturas de la sociedad, publicidad pagada por la compañía, contratos con clientes y actas de asamblea son las pruebas que pesan. Cuando esa prueba no existe, el caso puede requerir un trabajo probatorio indirecto: testigos, peritajes, reconstrucción de la relación comercial. La evaluación previa determina si el caso es viable con lo que hay, o si conviene explorar otras vías."}},
-        {"@type": "Question","name": "¿Qué diferencia hay entre la nulidad por mala fe y la vía societaria?","acceptedAnswer": {"@type": "Answer","text": "La nulidad por mala fe se tramita ante el SENADI y busca anular el registro para recuperar el activo intangible. La vía societaria se tramita ante la justicia civil y busca la indemnización por daños y perjuicios derivados de la actuación del socio que incumplió sus obligaciones de lealtad. Son vías distintas y complementarias: se pueden plantear en paralelo, con estrategias articuladas."}},
-        {"@type": "Question","name": "¿El Tribunal Andino ha desarrollado criterios sobre la mala fe marcaria?","acceptedAnswer": {"@type": "Answer","text": "Sí. El Tribunal de Justicia de la Comunidad Andina ha desarrollado criterios interpretativos a través de interpretaciones prejudiciales que establecen cómo se construye la prueba de la mala fe: conocimiento previo del uso ajeno, relación entre las partes, ausencia de justificación razonable y conducta posterior del solicitante. Aplicar esos criterios correctamente al caso concreto es parte central de la estrategia técnica."}},
-        {"@type": "Question","name": "¿Cómo se hace la auditoría de titularidad marcaria en una sociedad?","acceptedAnswer": {"@type": "Answer","text": "La auditoría cruza tres elementos: los certificados de registro con sus titulares, el modelo de negocio real (quién usa la marca y cómo), y los documentos societarios (estatutos, actas, acuerdos de socios, contratos internos). El resultado identifica si la titularidad coincide con el uso real o si existe una brecha que expone al negocio. Es el paso previo antes de cualquier transacción societaria relevante."}},
-        {"@type": "Question","name": "¿Cuánto cuesta la evaluación inicial de viabilidad?","acceptedAnswer": {"@type": "Answer","text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la revisión del registro, los documentos societarios, la prueba del uso conjunto y la viabilidad técnica de la acción de nulidad por mala fe. Se descuenta del servicio completo. Las acciones por nulidad o litigio societario tienen un costo desde $400 según complejidad del caso."}}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador — Arts. 1957-2020 (Contrato de sociedad)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador — Art. 1997 (Responsabilidad de los socios)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador — Art. 2015 (Renuncia del socio de mala fe)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Ley de Compañías del Ecuador — Art. 255 (Responsabilidad de administradores)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Ley de Compañías del Ecuador — Art. 262.1 (Deber de lealtad)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Tribunal de Justicia de la Comunidad Andina — Interpretación Prejudicial sobre mala fe marcaria"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Conflictos Societarios",
+    "Nulidad",
+    "Mala fe"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Socio registró la marca",
+     "item": "https://juristam.net/blog/socio-registro-marca-ecuador-recuperar.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Puedo recuperar la marca que mi socio registró a su nombre?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, bajo ciertos supuestos. La vía principal es la acción de nulidad por mala fe (Art. 172 Decisión 486). Esta norma permite anular un registro cuando el solicitante conocía el uso previo del signo por otro y actuó con intención de aprovecharse o bloquear. Pero no basta con invocar la norma: hay que construir probatoriamente el conocimiento previo, la relación entre las partes y la ausencia de justificación razonable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es la mala fe en el registro de marca y cómo se prueba?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es la actuación del solicitante que conoce el uso previo del signo por otro y registra con intención de aprovecharse o bloquear. El Tribunal de Justicia de la Comunidad Andina ha desarrollado criterios interpretativos sobre cómo se construye esta prueba, pero el estándar es alto y exige un conjunto probatorio específico que va más allá de la simple afirmación. La evaluación técnica previa determina si el caso tiene los elementos para sostener la acción."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tiempo tengo para impugnar una marca registrada de mala fe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cinco años. El Art. 172 de la Decisión 486 dice que la nulidad relativa —la que incluye la mala fe— prescribirá a los cinco años contados desde la fecha de concesión del registro impugnado. Se cuenta desde que se lo dieron a él, no desde que tú te enteraste, así que cuando descubres el problema ya llevas parte del plazo gastado sin saberlo. Y aparte corre el otro reloj: la prueba se deteriora, correos que se borran, testigos que olvidan, documentos que se pierden, socios que cambian de versión. Actuar rápido es estratégico, no solo legal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si el socio ya transfirió la marca a un tercero?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si el socio titular cedió, licenció o vendió la marca a un tercero de buena fe, la acción de nulidad se complica significativamente. El tercero adquirente tiene sus propios derechos y no puede ser privado de ellos sin demostrar que conocía o debía conocer la mala fe del cedente. Por eso el tiempo juega un papel crítico: mientras la marca siga a nombre del socio original, las opciones son mucho más amplias."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo demandar por daños y perjuicios además de la nulidad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. La vía marcaria y la vía societaria pueden tramitarse en paralelo. La primera busca la nulidad del registro y la recuperación del activo. La segunda busca la indemnización por daño emergente y lucro cesante derivados del uso exclusivo que el socio hizo de la marca, del bloqueo a la empresa, o de la pérdida de clientes o contratos. Los Arts. 1997 y 2015 del Código Civil, junto con la Ley de Compañías, sostienen la responsabilidad del socio por estos actos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Sirve un acuerdo de socios para prevenir esto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Un acuerdo de socios o estatuto bien redactado puede establecer que toda marca creada en el giro del negocio pertenece a la sociedad, con obligación de transferirla si se registra a nombre personal. También puede prever cláusulas de no competencia, cesión automática de activos intangibles y mecanismos de solución de conflictos. Pero el acuerdo debe estar bien estructurado desde el inicio: los pactos genéricos no son suficientes para prevenir el problema."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta este tipo de litigio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende del valor del activo intangible, del tamaño del negocio y de la complejidad probatoria. En casos con marca consolidada en el mercado, el monto en juego puede ser de seis cifras. Los honorarios se estructuran según la complejidad del caso y el valor del activo en disputa. El costo real no se mide solo en honorarios: se mide en la diferencia entre recuperar el activo o perderlo definitivamente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si no tengo prueba documental del uso conjunto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La ausencia de prueba documental debilita seriamente la posición. Los correos internos, facturas de la sociedad, publicidad pagada por la compañía, contratos con clientes y actas de asamblea son las pruebas que pesan. Cuando esa prueba no existe, el caso puede requerir un trabajo probatorio indirecto: testigos, peritajes, reconstrucción de la relación comercial. La evaluación previa determina si el caso es viable con lo que hay, o si conviene explorar otras vías."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué diferencia hay entre la nulidad por mala fe y la vía societaria?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La nulidad por mala fe se tramita ante el SENADI y busca anular el registro para recuperar el activo intangible. La vía societaria se tramita ante la justicia civil y busca la indemnización por daños y perjuicios derivados de la actuación del socio que incumplió sus obligaciones de lealtad. Son vías distintas y complementarias: se pueden plantear en paralelo, con estrategias articuladas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El Tribunal Andino ha desarrollado criterios sobre la mala fe marcaria?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El Tribunal de Justicia de la Comunidad Andina ha desarrollado criterios interpretativos a través de interpretaciones prejudiciales que establecen cómo se construye la prueba de la mala fe: conocimiento previo del uso ajeno, relación entre las partes, ausencia de justificación razonable y conducta posterior del solicitante. Aplicar esos criterios correctamente al caso concreto es parte central de la estrategia técnica."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se hace la auditoría de titularidad marcaria en una sociedad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La auditoría cruza tres elementos: los certificados de registro con sus titulares, el modelo de negocio real (quién usa la marca y cómo), y los documentos societarios (estatutos, actas, acuerdos de socios, contratos internos). El resultado identifica si la titularidad coincide con el uso real o si existe una brecha que expone al negocio. Es el paso previo antes de cualquier transacción societaria relevante."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta la evaluación inicial de viabilidad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la revisión del registro, los documentos societarios, la prueba del uso conjunto y la viabilidad técnica de la acción de nulidad por mala fe. Se descuenta del servicio completo. Las acciones por nulidad o litigio societario tienen un costo desde $400 según complejidad del caso."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

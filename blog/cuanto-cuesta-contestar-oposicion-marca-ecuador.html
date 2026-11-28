@@ -34,107 +34,329 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Contestación de oposición de marca","Defensa de marca ante el SENADI","Costos de propiedad intelectual","Honorarios profesionales","Tasas SENADI","Decisión 486 CAN","COESC"]
-    },
-    {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Defensa de solicitudes de marca frente a oposiciones en el SENADI",
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Servicios de marcas",
-        "itemListElement": [
-          {"@type": "Offer","name": "Asesoría inicial (virtual)","price": "45","priceCurrency": "USD"},
-          {"@type": "Offer","name": "Asesoría inicial (presencial en Guayaquil)","price": "85","priceCurrency": "USD"},
-          {"@type": "Offer","name": "Registro de marca ante el SENADI","price": "350","priceCurrency": "USD"},
-          {"@type": "Offer","name": "Defensa de oposición de marca","priceCurrency": "USD","priceSpecification": {"@type": "PriceSpecification","priceCurrency": "USD","minPrice": "400"}},
-          {"@type": "Offer","name": "Presentación de oposición de marca","priceCurrency": "USD","priceSpecification": {"@type": "PriceSpecification","priceCurrency": "USD","minPrice": "400"}}
-        ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Contestación de oposición de marca",
+    "Defensa de marca ante el SENADI",
+    "Costos de propiedad intelectual",
+    "Honorarios profesionales",
+    "Tasas SENADI",
+    "Decisión 486 CAN",
+    "COESC"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Defensa de solicitudes de marca frente a oposiciones en el SENADI",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios de marcas",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "name": "Asesoría inicial (virtual)",
+      "price": "45",
+      "priceCurrency": "USD"
+     },
+     {
+      "@type": "Offer",
+      "name": "Asesoría inicial (presencial en Guayaquil)",
+      "price": "85",
+      "priceCurrency": "USD"
+     },
+     {
+      "@type": "Offer",
+      "name": "Registro de marca ante el SENADI",
+      "price": "350",
+      "priceCurrency": "USD"
+     },
+     {
+      "@type": "Offer",
+      "name": "Defensa de oposición de marca",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "priceCurrency": "USD",
+       "minPrice": "400"
       }
+     },
+     {
+      "@type": "Offer",
+      "name": "Presentación de oposición de marca",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "priceCurrency": "USD",
+       "minPrice": "400"
+      }
+     }
+    ]
+   },
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html",
+   "name": "Cuánto cuesta contestar una oposición de marca en Ecuador",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Cuánto cuesta contestar una oposición de marca",
+   "description": "Tasa oficial, honorarios y lo que varía según la complejidad. El costo real de defender tu solicitud.",
+   "url": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html",
+   "datePublished": "2026-05-12",
+   "dateModified": "2026-09-22",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "cuánto cuesta contestar oposición marca Ecuador",
+    "costo defensa marca SENADI",
+    "honorarios abogado oposición marca",
+    "tasa SENADI oposición",
+    "contestación oposición marca precio",
+    "defensa de marca Ecuador"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-directa",
+     ".faq-answer",
+     "h2"
+    ]
+   },
+   "citation": [
+    {
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 148 (Traslado y contestación)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 146 (Oposiciones)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html",
-      "name": "Cuánto cuesta contestar una oposición de marca en Ecuador",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Cuánto cuesta contestar una oposición de marca",
-      "description": "Tasa oficial, honorarios y lo que varía según la complejidad. El costo real de defender tu solicitud.",
-      "url": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html",
-      "datePublished": "2026-05-12",
-      "dateModified": "2026-09-22",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["cuánto cuesta contestar oposición marca Ecuador","costo defensa marca SENADI","honorarios abogado oposición marca","tasa SENADI oposición","contestación oposición marca precio","defensa de marca Ecuador"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-directa",".faq-answer","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 148 (Traslado y contestación)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 146 (Oposiciones)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 136 (Riesgo de confusión)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Tarifario vigente del SENADI — Sección Signos Distintivos"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html#webpage"},
-      "articleSection": ["Marcas","Propiedad Intelectual","SENADI","Costos"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 136 (Riesgo de confusión)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Cuánto cuesta contestar una oposición","item": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Cuánto cuesta contestar una oposición de marca en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "Contestar una oposición no tiene una tasa propia en el tarifario del SENADI: el pago oficial de tu expediente es la tasa de la solicitud de registro, que ya pagaste al presentarla. Para defenderte pagas los honorarios profesionales del abogado y, si el caso lo exige, costos adicionales de prueba. En Juristam el servicio de defensa de oposición tiene un costo desde $400, con la asesoría inicial de $45 descontable."}},
-        {"@type": "Question","name": "¿Hay que pagar tasa del SENADI para contestar una oposición?","acceptedAnswer": {"@type": "Answer","text": "El tarifario del SENADI contempla una tasa para presentar una oposición, pero no una tasa propia para contestarla. Quien se defiende ya pagó la tasa de su solicitud de registro, y esa es la que está en juego: si la solicitud se niega, ese dinero no se recupera. Conviene confirmar el tarifario vigente antes de cualquier actuación, porque los valores se actualizan."}},
-        {"@type": "Question","name": "¿Los honorarios del abogado son fijos o variables?","acceptedAnswer": {"@type": "Answer","text": "Varían según la complejidad del caso. Una oposición simple, con fundamentos claros y prueba ordenada, suele costar menos que una que requiere análisis de conexión competitiva entre clases, prueba pericial o desarrollo extenso de los tres planos de confundibilidad. En Juristam el servicio se cotiza después de revisar el expediente en la asesoría inicial."}},
-        {"@type": "Question","name": "¿Qué pasa si no contesto la oposición?","acceptedAnswer": {"@type": "Answer","text": "El SENADI resuelve con los únicos elementos que tiene en el expediente, que son los del opositor. En la práctica, no contestar equivale a dejar el caso sin defensa y suele producir una negativa que se podría haber discutido. La tasa de registro que ya pagaste no se devuelve."}},
-        {"@type": "Question","name": "¿Puedo contestar la oposición yo mismo sin abogado?","acceptedAnswer": {"@type": "Answer","text": "La normativa permite actuar conforme a las reglas aplicables, pero el análisis de confundibilidad, la identificación del punto débil del escrito del opositor y la construcción de la prueba son técnicos. Una contestación mal fundada puede ser rechazada aunque tengas razón de fondo, y el plazo no se recupera."}},
-        {"@type": "Question","name": "¿Cuánto cuesta NO contestar una oposición?","acceptedAnswer": {"@type": "Answer","text": "Si no contestas, la solicitud puede ser negada. Eso implica perder la tasa de registro ya pagada, perder el tiempo invertido, y tener que reiniciar el trámite desde cero con una nueva solicitud — con sus propias tasas y plazos. En el peor escenario, el signo queda bloqueado por el opositor. El costo de no contestar supera varias veces el costo de defender."}},
-        {"@type": "Question","name": "¿La tasa del SENADI se devuelve si pierdo la oposición?","acceptedAnswer": {"@type": "Answer","text": "No. La tasa corresponde al trámite, no al resultado. Se paga al presentar la contestación y no se reembolsa si la resolución es desfavorable. Esa es la variable que hay que poner en la cuenta al comparar el costo de defender versus el costo de no hacerlo."}},
-        {"@type": "Question","name": "¿Qué determina si mi caso es simple o complejo?","acceptedAnswer": {"@type": "Answer","text": "Los factores principales son: si el opositor invoca un registro vigente o un derecho que depende del uso, si las clases coinciden o hay que construir conexión competitiva, si hay prueba disponible para acreditar el uso de tu signo, y si la oposición está bien argumentada o tiene defectos evidentes. Cuantos más factores complejos concurran, mayor será el costo de la defensa."}},
-        {"@type": "Question","name": "¿Los $45 de la asesoría se descuentan del servicio de defensa?","acceptedAnswer": {"@type": "Answer","text": "Sí. Los $45 de la asesoría virtual se descuentan del valor final del servicio de defensa si decides continuar. No son un costo adicional: son parte del servicio y sirven para analizar la oposición, tu posición y la estrategia antes de comprometer el proceso completo."}},
-        {"@type": "Question","name": "¿Cuánto tarda el proceso de defensa de una oposición?","acceptedAnswer": {"@type": "Answer","text": "No existe un plazo legal fijo. En la práctica el procedimiento suele tomar entre 6 y 18 meses según la carga administrativa y la complejidad del expediente. Si hay recursos administrativos o se llega a la vía contencioso administrativa, puede extenderse a dos o tres años."}},
-        {"@type": "Question","name": "¿Conviene negociar un acuerdo de coexistencia en vez de contestar?","acceptedAnswer": {"@type": "Answer","text": "Depende de la distancia real entre los negocios. Cuando el conflicto es acotado, un acuerdo que limite categorías o presentación puede cerrar el asunto en menos tiempo y con menos costo. Cuando el signo es el activo central del negocio, ceder alcance puede salir más caro que discutirlo. La asesoría inicial permite evaluar qué conviene."}},
-        {"@type": "Question","name": "¿Qué incluye el servicio de defensa de oposición de Juristam?","acceptedAnswer": {"@type": "Answer","text": "Incluye el análisis completo de la oposición, la identificación del argumento técnico aplicable, la verificación de titularidad y presupuestos del derecho del opositor, la construcción de la prueba, la redacción y presentación del escrito de contestación, y el seguimiento hasta la resolución de primera instancia."}}
-      ]
+     "@type": "Legislation",
+     "name": "Tarifario vigente del SENADI — Sección Signos Distintivos"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Propiedad Intelectual",
+    "SENADI",
+    "Costos"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Cuánto cuesta contestar una oposición",
+     "item": "https://juristam.net/blog/cuanto-cuesta-contestar-oposicion-marca-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta contestar una oposición de marca en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Contestar una oposición no tiene una tasa propia en el tarifario del SENADI: el pago oficial de tu expediente es la tasa de la solicitud de registro, que ya pagaste al presentarla. Para defenderte pagas los honorarios profesionales del abogado y, si el caso lo exige, costos adicionales de prueba. En Juristam el servicio de defensa de oposición tiene un costo desde $400, con la asesoría inicial de $45 descontable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Hay que pagar tasa del SENADI para contestar una oposición?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El tarifario del SENADI contempla una tasa para presentar una oposición, pero no una tasa propia para contestarla. Quien se defiende ya pagó la tasa de su solicitud de registro, y esa es la que está en juego: si la solicitud se niega, ese dinero no se recupera. Conviene confirmar el tarifario vigente antes de cualquier actuación, porque los valores se actualizan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Los honorarios del abogado son fijos o variables?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Varían según la complejidad del caso. Una oposición simple, con fundamentos claros y prueba ordenada, suele costar menos que una que requiere análisis de conexión competitiva entre clases, prueba pericial o desarrollo extenso de los tres planos de confundibilidad. En Juristam el servicio se cotiza después de revisar el expediente en la asesoría inicial."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si no contesto la oposición?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El SENADI resuelve con los únicos elementos que tiene en el expediente, que son los del opositor. En la práctica, no contestar equivale a dejar el caso sin defensa y suele producir una negativa que se podría haber discutido. La tasa de registro que ya pagaste no se devuelve."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo contestar la oposición yo mismo sin abogado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La normativa permite actuar conforme a las reglas aplicables, pero el análisis de confundibilidad, la identificación del punto débil del escrito del opositor y la construcción de la prueba son técnicos. Una contestación mal fundada puede ser rechazada aunque tengas razón de fondo, y el plazo no se recupera."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta NO contestar una oposición?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si no contestas, la solicitud puede ser negada. Eso implica perder la tasa de registro ya pagada, perder el tiempo invertido, y tener que reiniciar el trámite desde cero con una nueva solicitud — con sus propias tasas y plazos. En el peor escenario, el signo queda bloqueado por el opositor. El costo de no contestar supera varias veces el costo de defender."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La tasa del SENADI se devuelve si pierdo la oposición?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. La tasa corresponde al trámite, no al resultado. Se paga al presentar la contestación y no se reembolsa si la resolución es desfavorable. Esa es la variable que hay que poner en la cuenta al comparar el costo de defender versus el costo de no hacerlo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué determina si mi caso es simple o complejo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los factores principales son: si el opositor invoca un registro vigente o un derecho que depende del uso, si las clases coinciden o hay que construir conexión competitiva, si hay prueba disponible para acreditar el uso de tu signo, y si la oposición está bien argumentada o tiene defectos evidentes. Cuantos más factores complejos concurran, mayor será el costo de la defensa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Los $45 de la asesoría se descuentan del servicio de defensa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Los $45 de la asesoría virtual se descuentan del valor final del servicio de defensa si decides continuar. No son un costo adicional: son parte del servicio y sirven para analizar la oposición, tu posición y la estrategia antes de comprometer el proceso completo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tarda el proceso de defensa de una oposición?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No existe un plazo legal fijo. En la práctica el procedimiento suele tomar entre 6 y 18 meses según la carga administrativa y la complejidad del expediente. Si hay recursos administrativos o se llega a la vía contencioso administrativa, puede extenderse a dos o tres años."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Conviene negociar un acuerdo de coexistencia en vez de contestar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de la distancia real entre los negocios. Cuando el conflicto es acotado, un acuerdo que limite categorías o presentación puede cerrar el asunto en menos tiempo y con menos costo. Cuando el signo es el activo central del negocio, ceder alcance puede salir más caro que discutirlo. La asesoría inicial permite evaluar qué conviene."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué incluye el servicio de defensa de oposición de Juristam?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Incluye el análisis completo de la oposición, la identificación del argumento técnico aplicable, la verificación de titularidad y presupuestos del derecho del opositor, la construcción de la prueba, la redacción y presentación del escrito de contestación, y el seguimiento hasta la resolución de primera instancia."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

@@ -34,99 +34,301 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Contestación de oposición de marca",
+    "Defensa sin abogado",
+    "Análisis de confundibilidad",
+    "Prueba de uso",
+    "Casillero electrónico SENADI",
+    "Decisión 486 CAN",
+    "COESC"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Defensa de solicitudes de marca frente a oposiciones en el SENADI",
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html",
+   "name": "¿Puedo contestar una oposición sin abogado en Ecuador?",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Contestar la oposición solo: cuándo sí y cuándo no",
+   "description": "El SENADI no exige abogado, pero tampoco te protege si el escrito se cae por falta de encuadre normativo.",
+   "url": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html",
+   "datePublished": "2026-05-12",
+   "dateModified": "2026-09-22",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "contestar oposición sin abogado",
+    "defensa marca sin abogado Ecuador",
+    "oposición SENADI sin abogado",
+    "contestación sin asistencia legal",
+    "trámite propio SENADI",
+    "riesgos de no tener abogado"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-directa",
+     ".faq-answer",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Contestación de oposición de marca","Defensa sin abogado","Análisis de confundibilidad","Prueba de uso","Casillero electrónico SENADI","Decisión 486 CAN","COESC"]
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 148 (Traslado y contestación)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Defensa de solicitudes de marca frente a oposiciones en el SENADI"
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 136 (Riesgo de confusión)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 165 (Cancelación por falta de uso)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html",
-      "name": "¿Puedo contestar una oposición sin abogado en Ecuador?",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Contestar la oposición solo: cuándo sí y cuándo no",
-      "description": "El SENADI no exige abogado, pero tampoco te protege si el escrito se cae por falta de encuadre normativo.",
-      "url": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html",
-      "datePublished": "2026-05-12",
-      "dateModified": "2026-09-22",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["contestar oposición sin abogado","defensa marca sin abogado Ecuador","oposición SENADI sin abogado","contestación sin asistencia legal","trámite propio SENADI","riesgos de no tener abogado"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-directa",".faq-answer","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 148 (Traslado y contestación)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 136 (Riesgo de confusión)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 165 (Cancelación por falta de uso)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 167 (Carga de la prueba)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 224 (Nombre comercial)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Jurisprudencia del Tribunal de Justicia de la Comunidad Andina sobre conexión competitiva"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html#webpage"},
-      "articleSection": ["Marcas","Propiedad Intelectual","SENADI","Defensa sin abogado"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 167 (Carga de la prueba)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "¿Puedo contestar una oposición sin abogado?","item": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 224 (Nombre comercial)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿La ley exige abogado para contestar una oposición en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "La normativa no exige expresamente un abogado para actuar ante el SENADI. La plataforma permite presentar escritos sin intermediarios y, para casos simples, la presentación directa es viable. Lo que la ley no resuelve es el análisis técnico que sostiene la contestación: confundibilidad, elección normativa y prueba."}},
-        {"@type": "Question","name": "¿Puedo hacer una contestación sin abogado si la oposición tiene defectos claros?","acceptedAnswer": {"@type": "Answer","text": "Sí, es el escenario donde más se justifica hacerlo sin abogado. Si la oposición invoca un uso que no acreditó, o su titularidad tiene defectos, o las clases no coinciden, los argumentos son relativamente accesibles. Aun así, conviene verificar la estrategia antes de presentar: el plazo no se recupera."}},
-        {"@type": "Question","name": "¿Cuándo NO conviene contestar sin abogado?","acceptedAnswer": {"@type": "Answer","text": "Cuando la oposición está bien argumentada, cuando requiere construcción de confundibilidad en los tres planos, cuando hay que probar uso propio con documentación compleja, cuando las clases son distintas y hay que desarrollar conexión competitiva, o cuando ya existe una controversia con el opositor. En esos escenarios, un escrito sin encuadre técnico suele ser rechazado aunque se tenga razón de fondo."}},
-        {"@type": "Question","name": "¿Qué pasa si presento una contestación mal fundada sin abogado?","acceptedAnswer": {"@type": "Answer","text": "La autoridad resuelve con los elementos que constan en el expediente. Una contestación mal fundada ocupa la oportunidad procesal sin aprovecharla: deja constancia en el expediente de que el solicitante contestó sin argumentos técnicos sólidos, y el plazo no se recupera. En la práctica, puede ser equivalente a no contestar, pero con un escrito presentado."}},
-        {"@type": "Question","name": "¿Puedo pedir asesoría puntual sin contratar el servicio completo?","acceptedAnswer": {"@type": "Answer","text": "Sí. En Juristam la asesoría inicial de $45 (virtual) o $85 (presencial) sirve exactamente para eso: revisar la oposición, tu posición y si el caso tiene argumentos sólidos. Si después decides presentar por tu cuenta, te quedas con el análisis. Si decides contratar el servicio completo, los $45 se descuentan."}},
-        {"@type": "Question","name": "¿Qué necesito saber antes de contestar sin abogado?","acceptedAnswer": {"@type": "Answer","text": "Cuatro cosas: (1) qué derecho invoca el opositor y cómo lo acreditó; (2) en qué clases y productos se produce el conflicto; (3) qué pruebas tienes tú para sostener la diferenciación o el uso propio; y (4) cuál es el fundamento normativo correcto para tu caso. Sin esas cuatro respuestas, la contestación es un escrito a ciegas."}},
-        {"@type": "Question","name": "¿El SENADI me ayuda a redactar la contestación?","acceptedAnswer": {"@type": "Answer","text": "No. El SENADI tramita y examina, pero no asesora sobre estrategia ni sobre cómo redactar el escrito. La institución verifica requisitos formales y de fondo, pero no te dice si tu argumento está bien encuadrado ni qué prueba necesitas. La responsabilidad de la defensa técnica recae sobre el solicitante."}},
-        {"@type": "Question","name": "¿Un escrito de contestación con un modelo de internet sirve?","acceptedAnswer": {"@type": "Answer","text": "En casos muy simples, un modelo bien adaptado puede funcionar. En casos con conflicto real, un modelo genérico suele dejar fuera el argumento específico que decide el caso, y puede exponer puntos débiles que la contraparte aprovecha. Además, la jurisprudencia andina que circula por internet suele estar mal citada: una cita que el examinador no encuentra debilita el escrito."}},
-        {"@type": "Question","name": "¿Qué pasa si me equivoco en el plazo o en la presentación?","acceptedAnswer": {"@type": "Answer","text": "El plazo de contestación es perentorio y no se prorroga en la práctica administrativa ordinaria. Si se vence sin presentar, la vía de contestación se cierra. Si se presenta mal, el escrito queda en el expediente pero la oportunidad procesal se consumió. Corregirlo después es difícil o imposible."}},
-        {"@type": "Question","name": "¿Cuánto cuesta hacerlo sin abogado vs. contratar el servicio?","acceptedAnswer": {"@type": "Answer","text": "Sin abogado, el costo es la tasa oficial del SENADI más el tiempo de preparación. Contratando el servicio, el costo es desde $400 en honorarios más la tasa oficial, con la asesoría inicial de $45 descontable. La diferencia real no es el costo: es la diferencia entre presentar un escrito que puede prosperar y uno que se cae por defectos técnicos."}},
-        {"@type": "Question","name": "¿Puedo cambiar de estrategia después de presentar sin abogado?","acceptedAnswer": {"@type": "Answer","text": "El escrito de contestación fija la posición procesal. Después se puede complementar con providencias, prueba adicional o recursos, pero no se puede borrar lo presentado. Por eso conviene decidir bien antes de presentar, incluso si se va a presentar sin abogado. La diferencia entre 'decidí hacerlo solo' y 'me apresuré' importa."}},
-        {"@type": "Question","name": "¿Vale la pena la asesoría de $45 aunque después conteste solo?","acceptedAnswer": {"@type": "Answer","text": "Sí, especialmente en este caso. La asesoría te da: análisis del expediente, identificación de los argumentos aplicables, evaluación de si conviene contestar o hay una mejor salida, y una hoja de ruta para la presentación. Con eso, presentar solo se vuelve viable en casos simples. Y si el caso es complejo, te lo decimos antes de que pierdas el plazo."}},
-        {"@type": "Question","name": "¿Qué pasa si contrato el servicio completo y la oposición se rechaza?","acceptedAnswer": {"@type": "Answer","text": "El registro avanza y la marca queda protegida. En Juristam no presentamos una contestación que no se sostiene: si al revisar el caso vemos que la defensa no tiene probabilidades reales, te lo decimos y evaluamos alternativas antes de gastar. La garantía es que no vas a pagar un proceso que se sabe inviable."}}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Jurisprudencia del Tribunal de Justicia de la Comunidad Andina sobre conexión competitiva"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Propiedad Intelectual",
+    "SENADI",
+    "Defensa sin abogado"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "¿Puedo contestar una oposición sin abogado?",
+     "item": "https://juristam.net/blog/puedo-contestar-oposicion-sin-abogado-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿La ley exige abogado para contestar una oposición en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La normativa no exige expresamente un abogado para actuar ante el SENADI. La plataforma permite presentar escritos sin intermediarios y, para casos simples, la presentación directa es viable. Lo que la ley no resuelve es el análisis técnico que sostiene la contestación: confundibilidad, elección normativa y prueba."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo hacer una contestación sin abogado si la oposición tiene defectos claros?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, es el escenario donde más se justifica hacerlo sin abogado. Si la oposición invoca un uso que no acreditó, o su titularidad tiene defectos, o las clases no coinciden, los argumentos son relativamente accesibles. Aun así, conviene verificar la estrategia antes de presentar: el plazo no se recupera."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuándo NO conviene contestar sin abogado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cuando la oposición está bien argumentada, cuando requiere construcción de confundibilidad en los tres planos, cuando hay que probar uso propio con documentación compleja, cuando las clases son distintas y hay que desarrollar conexión competitiva, o cuando ya existe una controversia con el opositor. En esos escenarios, un escrito sin encuadre técnico suele ser rechazado aunque se tenga razón de fondo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si presento una contestación mal fundada sin abogado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La autoridad resuelve con los elementos que constan en el expediente. Una contestación mal fundada ocupa la oportunidad procesal sin aprovecharla: deja constancia en el expediente de que el solicitante contestó sin argumentos técnicos sólidos, y el plazo no se recupera. En la práctica, puede ser equivalente a no contestar, pero con un escrito presentado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo pedir asesoría puntual sin contratar el servicio completo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. En Juristam la asesoría inicial de $45 (virtual) o $85 (presencial) sirve exactamente para eso: revisar la oposición, tu posición y si el caso tiene argumentos sólidos. Si después decides presentar por tu cuenta, te quedas con el análisis. Si decides contratar el servicio completo, los $45 se descuentan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué necesito saber antes de contestar sin abogado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cuatro cosas: (1) qué derecho invoca el opositor y cómo lo acreditó; (2) en qué clases y productos se produce el conflicto; (3) qué pruebas tienes tú para sostener la diferenciación o el uso propio; y (4) cuál es el fundamento normativo correcto para tu caso. Sin esas cuatro respuestas, la contestación es un escrito a ciegas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El SENADI me ayuda a redactar la contestación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El SENADI tramita y examina, pero no asesora sobre estrategia ni sobre cómo redactar el escrito. La institución verifica requisitos formales y de fondo, pero no te dice si tu argumento está bien encuadrado ni qué prueba necesitas. La responsabilidad de la defensa técnica recae sobre el solicitante."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Un escrito de contestación con un modelo de internet sirve?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En casos muy simples, un modelo bien adaptado puede funcionar. En casos con conflicto real, un modelo genérico suele dejar fuera el argumento específico que decide el caso, y puede exponer puntos débiles que la contraparte aprovecha. Además, la jurisprudencia andina que circula por internet suele estar mal citada: una cita que el examinador no encuentra debilita el escrito."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si me equivoco en el plazo o en la presentación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El plazo de contestación es perentorio y no se prorroga en la práctica administrativa ordinaria. Si se vence sin presentar, la vía de contestación se cierra. Si se presenta mal, el escrito queda en el expediente pero la oportunidad procesal se consumió. Corregirlo después es difícil o imposible."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta hacerlo sin abogado vs. contratar el servicio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sin abogado, el costo es la tasa oficial del SENADI más el tiempo de preparación. Contratando el servicio, el costo es desde $400 en honorarios más la tasa oficial, con la asesoría inicial de $45 descontable. La diferencia real no es el costo: es la diferencia entre presentar un escrito que puede prosperar y uno que se cae por defectos técnicos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo cambiar de estrategia después de presentar sin abogado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El escrito de contestación fija la posición procesal. Después se puede complementar con providencias, prueba adicional o recursos, pero no se puede borrar lo presentado. Por eso conviene decidir bien antes de presentar, incluso si se va a presentar sin abogado. La diferencia entre 'decidí hacerlo solo' y 'me apresuré' importa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Vale la pena la asesoría de $45 aunque después conteste solo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, especialmente en este caso. La asesoría te da: análisis del expediente, identificación de los argumentos aplicables, evaluación de si conviene contestar o hay una mejor salida, y una hoja de ruta para la presentación. Con eso, presentar solo se vuelve viable en casos simples. Y si el caso es complejo, te lo decimos antes de que pierdas el plazo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si contrato el servicio completo y la oposición se rechaza?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El registro avanza y la marca queda protegida. En Juristam no presentamos una contestación que no se sostiene: si al revisar el caso vemos que la defensa no tiene probabilidades reales, te lo decimos y evaluamos alternativas antes de gastar. La garantía es que no vas a pagar un proceso que se sabe inviable."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

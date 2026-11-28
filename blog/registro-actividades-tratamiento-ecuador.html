@@ -36,247 +36,262 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Protección de datos personales",
+    "Ley Orgánica de Protección de Datos Personales",
+    "Superintendencia de Protección de Datos Personales",
+    "Vulneraciones de seguridad de datos personales",
+    "Delegado de protección de datos",
+    "Registro de actividades de tratamiento",
+    "Procedimiento administrativo sancionador",
+    "Código Orgánico Administrativo"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Protección de Datos Personales y Cumplimiento Normativo",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Cumplimiento de la Ley Orgánica de Protección de Datos Personales, gestión y notificación de vulneraciones de seguridad, atención de solicitudes de titulares, delegado de protección de datos, registro de actividades de tratamiento y defensa ante la Superintendencia de Protección de Datos Personales"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html",
+   "name": "Registro de actividades de tratamiento: no solo si tiene 100+",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "Tener menos de cien trabajadores no lo exime: basta que el tratamiento no sea ocasional."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Registro de datos: son tres, no uno",
+   "description": "Tener menos de cien trabajadores no lo exime: basta que el tratamiento no sea ocasional.",
+   "url": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html",
+   "datePublished": "2026-10-27T00:00:00-05:00",
+   "dateModified": "2026-10-27T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "registro de actividades de tratamiento Ecuador",
+    "Registro Nacional de Protección de Datos Personales",
+    "Art. 38 Reglamento LOPDP",
+    "contrato con encargado del tratamiento",
+    "responsables conjuntos datos personales",
+    "diez días Registro Nacional datos",
+    "bases legitimadoras tratamiento datos"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Protección de datos personales",
-        "Ley Orgánica de Protección de Datos Personales",
-        "Superintendencia de Protección de Datos Personales",
-        "Vulneraciones de seguridad de datos personales",
-        "Delegado de protección de datos",
-        "Registro de actividades de tratamiento",
-        "Procedimiento administrativo sancionador",
-        "Código Orgánico Administrativo"
-      ]
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Protección de Datos Personales — Arts. 4, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 43, 46, 47, 67, 68, 69, 70, 71, 72, 73"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Protección de Datos Personales y Cumplimiento Normativo",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Cumplimiento de la Ley Orgánica de Protección de Datos Personales, gestión y notificación de vulneraciones de seguridad, atención de solicitudes de titulares, delegado de protección de datos, registro de actividades de tratamiento y defensa ante la Superintendencia de Protección de Datos Personales"
+     "@type": "Legislation",
+     "name": "Reglamento General a la Ley Orgánica de Protección de Datos Personales — Arts. 12, 13, 14, 15, 16, 24, 25, 26, 27, 28, 36, 38, 39, 48 a 60, 87, 89, 90"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 224, 229, 252"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html",
-      "name": "Registro de actividades de tratamiento: no solo si tiene 100+",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "Tener menos de cien trabajadores no lo exime: basta que el tratamiento no sea ocasional."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Registro de datos: son tres, no uno",
-      "description": "Tener menos de cien trabajadores no lo exime: basta que el tratamiento no sea ocasional.",
-      "url": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html",
-      "datePublished": "2026-10-27T00:00:00-05:00",
-      "dateModified": "2026-10-27T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "registro de actividades de tratamiento Ecuador",
-        "Registro Nacional de Protección de Datos Personales",
-        "Art. 38 Reglamento LOPDP",
-        "contrato con encargado del tratamiento",
-        "responsables conjuntos datos personales",
-        "diez días Registro Nacional datos",
-        "bases legitimadoras tratamiento datos"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Ley Orgánica de Protección de Datos Personales — Arts. 4, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 43, 46, 47, 67, 68, 69, 70, 71, 72, 73"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Reglamento General a la Ley Orgánica de Protección de Datos Personales — Arts. 12, 13, 14, 15, 16, 24, 25, 26, 27, 28, 36, 38, 39, 48 a 60, 87, 89, 90"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 224, 229, 252"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución SPDP-SPD-2025-0022-R de 16 de julio de 2025 — metodología para el cálculo de multas"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Corporativo",
-      "name": "Registro de actividades de tratamiento: no solo si tiene 100+"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Protección de datos",
-          "item": "https://juristam.net/blog/proteccion-datos-personales-empresas-ecuador.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Registro de actividades",
-          "item": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Mi empresa está obligada a llevar el registro de actividades de tratamiento?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 38 del Reglamento obliga al responsable del tratamiento que cuente con cien o más trabajadores. Pero el Art. 39 extiende la obligación a quien tenga menos de cien si cumple alguna de tres condiciones: que el tratamiento pueda entrañar riesgo para los derechos y libertades de los titulares de acuerdo con el análisis de riesgos, amenazas y vulnerabilidades; que no se trate de un tratamiento ocasional; o que incluya categorías especiales de datos personales. Basta una sola, y la segunda alcanza a cualquier empresa con una base de clientes que se use de forma recurrente. Ver el límite de cien trabajadores."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿El registro de actividades es el mismo que el Registro Nacional?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No, son dos obligaciones distintas. El registro de actividades de tratamiento es interno: lo lleva la empresa por escrito o electrónicamente según el Art. 38 del Reglamento, y lo pone a disposición de la Autoridad cuando esta lo solicite. El Registro Nacional de Protección de Datos Personales es externo y público, está a cargo de la Superintendencia según el Art. 84 del Reglamento, y recibe el reporte que el Art. 51 de la Ley exige al responsable. Hay además un tercero: el Art. 44 del Reglamento obliga al encargado del tratamiento a mantener su propio registro cuando el responsable está obligado. Ver los tres registros."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto tiempo tengo para reportar mis bases al Registro Nacional?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 86 del Reglamento dispone que el reporte de bases de datos o tratamiento en el Registro Nacional deberá realizarse dentro del término de diez días contados a partir del día siguiente al inicio del tratamiento. No hay un plazo general de adecuación. Y el Art. 85 añade que el reporte se realiza de manera independiente por cada base de datos o tratamiento, de modo que no es un trámite único por empresa. No mantener actualizado el Registro Nacional es infracción grave por el Art. 68 numeral 10 de la Ley, y no consignar en él lo dispuesto lo es por el numeral 11. Ver el Registro Nacional."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Reportar al Registro Nacional significa entregar mi base de clientes?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. El Art. 85 del Reglamento lo dice expresamente: la obligación de reportar y actualizar no implica el registro de los datos contenidos en la base de datos o que son objeto del tratamiento. Lo que se declara son los nueve puntos del Art. 51 de la Ley: identificación de la base o del tratamiento, datos del responsable y del encargado, características y finalidad, naturaleza de los datos, destinatarios, modo de interrelacionar la información, medios para implementar los principios y derechos, requisitos y herramientas de seguridad, y tiempo de conservación."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué tiene que contener el registro de actividades?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 38 del Reglamento fija nueve contenidos: nombre y datos de contacto del responsable, del responsable conjunto en su caso y del delegado de protección de datos; los fines del tratamiento; las categorías de destinatarios a los que se han comunicado o se comunicarán los datos; la identificación de los titulares y las categorías de datos; el uso de perfiles en su caso; las transferencias a organismos de un tercer país o a una organización internacional en su caso; la descripción de las bases legitimadoras que facultan el tratamiento; los plazos de retención previstos para la supresión o la revisión de la necesidad de conservar; y una descripción general de las medidas técnicas, jurídicas, administrativas y organizativas. Ver los nueve contenidos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Mi proveedor maneja la base de clientes. ¿Qué necesito con él?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Un contrato escrito. El Art. 41 del Reglamento exige que la relación entre responsable y encargado se rija por contrato escrito que detalle las instrucciones encomendadas y, al menos, siete aspectos: objeto, duración, naturaleza, finalidad del tratamiento, categoría de los datos personales, identificación de los titulares y obligaciones y responsabilidades del encargado. El mismo artículo exige que el encargado establezca medidas técnicas y organizativas equiparables a las del responsable previo a brindar el servicio. No suscribir esos contratos es infracción grave por el Art. 68 numeral 9 de la Ley, y elegir un encargado que no ofrezca garantías suficientes es infracción leve por el Art. 67 numeral 4. Ver el registro del encargado."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué pasa si mi proveedor usa los datos para algo que yo no le pedí?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 43 del Reglamento establece que el encargado del tratamiento que, por cualquier causa, determine los fines y los medios del tratamiento se considerará responsable del tratamiento en lo que respecta a ese tratamiento. Para seguir siendo encargado debe actuar a nombre y por cuenta del responsable y conforme a las instrucciones documentadas. Eso convierte al contrato del Art. 41 en la pieza que define la posición de cada uno. El mismo artículo añade que si el encargado considera que una instrucción es ilegal debe informarlo al responsable sin demora injustificada para que se corrija."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Dos empresas usamos la misma base. ¿Quién responde?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Las dos. El Art. 37 del Reglamento considera responsables conjuntos a quienes determinan conjuntamente los mismos fines y medios del tratamiento, y les exige definir sus respectivas tareas y responsabilidades de forma transparente a través de un contrato. Pero añade que ese acuerdo no impedirá que el titular ejerza sus derechos contra cualquiera de los responsables conjuntos, y que estos son responsables solidarios ante la autoridad de control y los titulares. Cada uno es además sujeto del régimen sancionador en forma diferenciada según las responsabilidades adquiridas, y los acuerdos deben compartirse con los titulares cuando estos lo requieran. Ver responsables conjuntos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Para qué me sirve el registro en la práctica?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Para tres cosas concretas. Primero, contestar una solicitud de un titular dentro de los quince días, porque el numeral 8 del Art. 38 ya tiene escritos los plazos de retención y el numeral 7 las bases legitimadoras, que es lo que sostiene o descarta una negativa. Segundo, responder un requerimiento de la Superintendencia sin improvisar, porque el registro responde de una sola vez casi todas sus preguntas. Y tercero, cumplir el deber de demostrar del Art. 36 del Reglamento, que exige probar que las medidas de protección se aplicaron, no solo afirmarlo. Ver para qué sirve de verdad."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto cuesta no tenerlo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No mantener actualizado el Registro Nacional y no consignar en él lo dispuesto son infracciones graves por los numerales 10 y 11 del Art. 68 de la Ley, con multa del 0,7% al 1% del volumen de negocio del ejercicio inmediatamente anterior según el Art. 72. La ausencia del registro interno no tiene un numeral con su nombre, pero se traduce en otras infracciones: el Art. 68 numeral 1 por no implementar medidas administrativas, técnicas, físicas, organizativas y jurídicas, el numeral 4 por no utilizar metodologías de análisis y gestión de riesgos, y el Art. 67 numeral 1 cada vez que no se pueda atender una petición del titular en plazo. Ver lo que cuesta no tenerlo."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Resolución SPDP-SPD-2025-0022-R de 16 de julio de 2025 — metodología para el cálculo de multas"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Corporativo",
+   "name": "Registro de actividades de tratamiento: no solo si tiene 100+"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Protección de datos",
+     "item": "https://juristam.net/blog/proteccion-datos-personales-empresas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Registro de actividades",
+     "item": "https://juristam.net/blog/registro-actividades-tratamiento-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Mi empresa está obligada a llevar el registro de actividades de tratamiento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 38 del Reglamento obliga al responsable del tratamiento que cuente con cien o más trabajadores. Pero el Art. 39 extiende la obligación a quien tenga menos de cien si cumple alguna de tres condiciones: que el tratamiento pueda entrañar riesgo para los derechos y libertades de los titulares de acuerdo con el análisis de riesgos, amenazas y vulnerabilidades; que no se trate de un tratamiento ocasional; o que incluya categorías especiales de datos personales. Basta una sola, y la segunda alcanza a cualquier empresa con una base de clientes que se use de forma recurrente. Ver el límite de cien trabajadores."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El registro de actividades es el mismo que el Registro Nacional?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, son dos obligaciones distintas. El registro de actividades de tratamiento es interno: lo lleva la empresa por escrito o electrónicamente según el Art. 38 del Reglamento, y lo pone a disposición de la Autoridad cuando esta lo solicite. El Registro Nacional de Protección de Datos Personales es externo y público, está a cargo de la Superintendencia según el Art. 84 del Reglamento, y recibe el reporte que el Art. 51 de la Ley exige al responsable. Hay además un tercero: el Art. 44 del Reglamento obliga al encargado del tratamiento a mantener su propio registro cuando el responsable está obligado. Ver los tres registros."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tiempo tengo para reportar mis bases al Registro Nacional?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 86 del Reglamento dispone que el reporte de bases de datos o tratamiento en el Registro Nacional deberá realizarse dentro del término de diez días contados a partir del día siguiente al inicio del tratamiento. No hay un plazo general de adecuación. Y el Art. 85 añade que el reporte se realiza de manera independiente por cada base de datos o tratamiento, de modo que no es un trámite único por empresa. No mantener actualizado el Registro Nacional es infracción grave por el Art. 68 numeral 10 de la Ley, y no consignar en él lo dispuesto lo es por el numeral 11. Ver el Registro Nacional."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Reportar al Registro Nacional significa entregar mi base de clientes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El Art. 85 del Reglamento lo dice expresamente: la obligación de reportar y actualizar no implica el registro de los datos contenidos en la base de datos o que son objeto del tratamiento. Lo que se declara son los nueve puntos del Art. 51 de la Ley: identificación de la base o del tratamiento, datos del responsable y del encargado, características y finalidad, naturaleza de los datos, destinatarios, modo de interrelacionar la información, medios para implementar los principios y derechos, requisitos y herramientas de seguridad, y tiempo de conservación."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué tiene que contener el registro de actividades?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 38 del Reglamento fija nueve contenidos: nombre y datos de contacto del responsable, del responsable conjunto en su caso y del delegado de protección de datos; los fines del tratamiento; las categorías de destinatarios a los que se han comunicado o se comunicarán los datos; la identificación de los titulares y las categorías de datos; el uso de perfiles en su caso; las transferencias a organismos de un tercer país o a una organización internacional en su caso; la descripción de las bases legitimadoras que facultan el tratamiento; los plazos de retención previstos para la supresión o la revisión de la necesidad de conservar; y una descripción general de las medidas técnicas, jurídicas, administrativas y organizativas. Ver los nueve contenidos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mi proveedor maneja la base de clientes. ¿Qué necesito con él?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Un contrato escrito. El Art. 41 del Reglamento exige que la relación entre responsable y encargado se rija por contrato escrito que detalle las instrucciones encomendadas y, al menos, siete aspectos: objeto, duración, naturaleza, finalidad del tratamiento, categoría de los datos personales, identificación de los titulares y obligaciones y responsabilidades del encargado. El mismo artículo exige que el encargado establezca medidas técnicas y organizativas equiparables a las del responsable previo a brindar el servicio. No suscribir esos contratos es infracción grave por el Art. 68 numeral 9 de la Ley, y elegir un encargado que no ofrezca garantías suficientes es infracción leve por el Art. 67 numeral 4. Ver el registro del encargado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si mi proveedor usa los datos para algo que yo no le pedí?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 43 del Reglamento establece que el encargado del tratamiento que, por cualquier causa, determine los fines y los medios del tratamiento se considerará responsable del tratamiento en lo que respecta a ese tratamiento. Para seguir siendo encargado debe actuar a nombre y por cuenta del responsable y conforme a las instrucciones documentadas. Eso convierte al contrato del Art. 41 en la pieza que define la posición de cada uno. El mismo artículo añade que si el encargado considera que una instrucción es ilegal debe informarlo al responsable sin demora injustificada para que se corrija."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Dos empresas usamos la misma base. ¿Quién responde?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Las dos. El Art. 37 del Reglamento considera responsables conjuntos a quienes determinan conjuntamente los mismos fines y medios del tratamiento, y les exige definir sus respectivas tareas y responsabilidades de forma transparente a través de un contrato. Pero añade que ese acuerdo no impedirá que el titular ejerza sus derechos contra cualquiera de los responsables conjuntos, y que estos son responsables solidarios ante la autoridad de control y los titulares. Cada uno es además sujeto del régimen sancionador en forma diferenciada según las responsabilidades adquiridas, y los acuerdos deben compartirse con los titulares cuando estos lo requieran. Ver responsables conjuntos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Para qué me sirve el registro en la práctica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Para tres cosas concretas. Primero, contestar una solicitud de un titular dentro de los quince días, porque el numeral 8 del Art. 38 ya tiene escritos los plazos de retención y el numeral 7 las bases legitimadoras, que es lo que sostiene o descarta una negativa. Segundo, responder un requerimiento de la Superintendencia sin improvisar, porque el registro responde de una sola vez casi todas sus preguntas. Y tercero, cumplir el deber de demostrar del Art. 36 del Reglamento, que exige probar que las medidas de protección se aplicaron, no solo afirmarlo. Ver para qué sirve de verdad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta no tenerlo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No mantener actualizado el Registro Nacional y no consignar en él lo dispuesto son infracciones graves por los numerales 10 y 11 del Art. 68 de la Ley, con multa del 0,7% al 1% del volumen de negocio del ejercicio inmediatamente anterior según el Art. 72. La ausencia del registro interno no tiene un numeral con su nombre, pero se traduce en otras infracciones: el Art. 68 numeral 1 por no implementar medidas administrativas, técnicas, físicas, organizativas y jurídicas, el numeral 4 por no utilizar metodologías de análisis y gestión de riesgos, y el Art. 67 numeral 1 cada vez que no se pueda atender una petición del titular en plazo. Ver lo que cuesta no tenerlo."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

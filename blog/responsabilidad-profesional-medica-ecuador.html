@@ -36,102 +36,302 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Responsabilidad civil médica",
+    "Responsabilidad penal médica",
+    "Responsabilidad administrativa",
+    "Lex artis",
+    "Nexo causal",
+    "Cuantificación del daño",
+    "Mala práctica profesional"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Defensa en procesos por responsabilidad civil, penal y administrativa médica, análisis de exposición patrimonial, diseño de estrategias de cobertura y coordinación de defensas paralelas"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html",
+   "name": "Responsabilidad profesional médica en Ecuador: civil, penal y administrativa",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Responsabilidad médica: las tres vías corren a la vez",
+   "description": "Las tres vías de responsabilidad médica, cuándo se activa cada una, qué prueba cada parte, cómo se cuantifica el daño y qué estrategia de defensa corresponde.",
+   "url": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html",
+   "datePublished": "2026-10-03",
+   "dateModified": "2026-10-03",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "responsabilidad médica Ecuador",
+    "responsabilidad civil médica",
+    "responsabilidad penal médica",
+    "lex artis",
+    "mala práctica profesional",
+    "nexo causal",
+    "cuantificación daño médico"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-rapida",
+     ".faq-answer",
+     ".callout-danger",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Responsabilidad civil médica","Responsabilidad penal médica","Responsabilidad administrativa","Lex artis","Nexo causal","Cuantificación del daño","Mala práctica profesional"]
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador — Art. 2229 (Responsabilidad extracontractual)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Defensa en procesos por responsabilidad civil, penal y administrativa médica, análisis de exposición patrimonial, diseño de estrategias de cobertura y coordinación de defensas paralelas"
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador — Arts. 1572 y 1573 (Culpa y dolo)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador — Art. 2214 (Responsabilidad por hecho propio)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html",
-      "name": "Responsabilidad profesional médica en Ecuador: civil, penal y administrativa",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Responsabilidad médica: las tres vías corren a la vez",
-      "description": "Las tres vías de responsabilidad médica, cuándo se activa cada una, qué prueba cada parte, cómo se cuantifica el daño y qué estrategia de defensa corresponde.",
-      "url": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html",
-      "datePublished": "2026-10-03",
-      "dateModified": "2026-10-03",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["responsabilidad médica Ecuador","responsabilidad civil médica","responsabilidad penal médica","lex artis","mala práctica profesional","nexo causal","cuantificación daño médico"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-rapida",".faq-answer",".callout-danger","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Código Civil del Ecuador — Art. 2229 (Responsabilidad extracontractual)"},
-        {"@type": "Legislation","name": "Código Civil del Ecuador — Arts. 1572 y 1573 (Culpa y dolo)"},
-        {"@type": "Legislation","name": "Código Civil del Ecuador — Art. 2214 (Responsabilidad por hecho propio)"},
-        {"@type": "Legislation","name": "Código Orgánico Integral Penal (COIP) — Art. 146 (Homicidio culposo por mala práctica profesional)"},
-        {"@type": "Legislation","name": "Código Orgánico Integral Penal (COIP) — Art. 152 (Lesiones)"},
-        {"@type": "Legislation","name": "Código Orgánico General de Procesos (COGEP) — Art. 64 (Constitución en mora)"},
-        {"@type": "Legislation","name": "Corte Nacional de Justicia — Sentencia de casación en Juicio No. 17230-2018-15527 (28-feb-2024)"},
-        {"@type": "Legislation","name": "Ley Orgánica de Salud — Art. 204 (Responsabilidad)"},
-        {"@type": "Legislation","name": "Resolución 01-2014 de la Corte Nacional de Justicia (jurisprudencia obligatoria sobre el Art. 146 del COIP)"},
-        {"@type": "Legislation","name": "Corte Constitucional del Ecuador — Sentencia 6-21-IN/25, 15 de agosto de 2025"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html#webpage"},
-      "articleSection": ["Derecho Médico","Responsabilidad Profesional","Lex Artis"]
+     "@type": "Legislation",
+     "name": "Código Orgánico Integral Penal (COIP) — Art. 146 (Homicidio culposo por mala práctica profesional)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Derecho Médico","item": "https://juristam.net/blog/derecho-medico-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Responsabilidad profesional médica","item": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico Integral Penal (COIP) — Art. 152 (Lesiones)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Qué es la responsabilidad profesional médica?","acceptedAnswer": {"@type": "Answer","text": "Es el conjunto de consecuencias jurídicas que se derivan del ejercicio de la medicina cuando se causa un daño imputable a negligencia, impericia o imprudencia. Se manifiesta en tres vías: civil (indemnización del daño), penal (sanción por infracción al deber objetivo de cuidado) y administrativa (sanción por incumplimiento sanitario). Las tres pueden activarse en paralelo por un mismo hecho."}},
-        {"@type": "Question","name": "¿Cuál es la diferencia entre responsabilidad civil y penal médica?","acceptedAnswer": {"@type": "Answer","text": "La civil busca indemnizar el daño causado y se tramita ante la justicia ordinaria con base en el Código Civil. La penal busca sancionar la infracción al deber objetivo de cuidado y se tramita ante la Fiscalía con base en el COIP. La civil requiere solo acreditar daño y nexo causal con el acto médico; la penal exige además demostrar negligencia, impericia o imprudencia que configure la infracción al deber de cuidado."}},
-        {"@type": "Question","name": "¿Qué es el nexo causal en responsabilidad médica?","acceptedAnswer": {"@type": "Answer","text": "Es el vínculo directo y demostrable entre la conducta del profesional y el daño producido. Sin nexo causal no hay responsabilidad, ni civil ni penal. En medicina, acreditar el nexo causal requiere análisis técnico porque el daño puede tener múltiples causas concurrentes: la enfermedad de base, la evolución natural, factores externos, la propia condición del paciente."}},
-        {"@type": "Question","name": "¿Qué se entiende por negligencia, impericia e imprudencia?","acceptedAnswer": {"@type": "Answer","text": "Negligencia es omitir lo que se debía hacer (no pedir un examen necesario, no seguir el protocolo). Impericia es hacer lo que no se sabe hacer bien (actuar fuera de la propia competencia o sin la destreza exigible). Imprudencia es hacer más de lo que corresponde o actuar sin las precauciones debidas. Las tres configuran la infracción al deber objetivo de cuidado que sostiene la responsabilidad penal y agravan la civil."}},
-        {"@type": "Question", "name": "¿Qué es la lex artis y cómo se determina?","acceptedAnswer": {"@type": "Answer","text": "Es el estándar de diligencia de la profesión: protocolos, guías clínicas, literatura científica, práctica habitual de la especialidad y criterios de expertos. Se determina caso por caso, considerando la complejidad del acto médico, la disponibilidad de recursos, las circunstancias concretas y el estado del conocimiento al momento del hecho. La infracción a la lex artis es el núcleo de la responsabilidad profesional."}},
-        {"@type": "Question","name": "¿Cómo se cuantifica el daño en responsabilidad civil médica?","acceptedAnswer": {"@type": "Answer","text": "Se cuantifican tres rubros: daño emergente (gastos derivados del daño), lucro cesante (ingresos dejados de percibir) y daño moral (afectación a la dignidad, integridad y proyecto de vida). El cálculo del lucro cesante se extiende desde el hecho dañoso hasta la citación con la demanda, no hasta la sentencia, según criterio de la Corte Nacional de Justicia en sentencia del 28 de febrero de 2024."}},
-        {"@type": "Question","name": "¿Puedo ser procesado penalmente aunque no haya actuado con dolo?","acceptedAnswer": {"@type": "Answer","text": "Sí. El COIP Art. 146 tipifica el homicidio culposo por mala práctica profesional. Es un delito culposo, es decir, no requiere intención de causar el daño. Requiere que se haya infringido el deber objetivo de cuidado y que exista nexo causal con el resultado. La infracción al deber de cuidado puede ser por negligencia, impericia o imprudencia."}},
-        {"@type": "Question","name": "¿Qué pasa si actúo conforme a los protocolos pero el resultado es adverso?","acceptedAnswer": {"@type": "Answer","text": "No hay responsabilidad penal sin infracción al deber objetivo de cuidado. Si el médico actuó conforme a la lex artis de su especialidad, documentó adecuadamente el acto médico y el consentimiento, y el resultado adverso es una complicación previsible no imputable a negligencia, la responsabilidad penal no se configura. Puede subsistir responsabilidad civil por daño moral si el consentimiento fue defectuoso, porque el deber de información es autónomo del resultado clínico."}},
-        {"@type": "Question","name": "¿Qué cubre un seguro de responsabilidad civil médica?","acceptedAnswer": {"@type": "Answer","text": "Depende de la póliza. Las coberturas típicas incluyen indemnización por daño civil, defensa jurídica en procesos civiles, honorarios de defensa penal, y en algunos casos daño moral. Las exclusiones más comunes son: procedimientos estéticos no terapéuticos, actos realizados fuera de la especialidad, tratamientos experimentales sin autorización, y actos dolosos."}},
-        {"@type": "Question","name": "¿Cómo se defiende un médico en un proceso por mala práctica?","acceptedAnswer": {"@type": "Answer","text": "La defensa se construye sobre tres pilares: documentación del acto médico (historia clínica completa, consentimiento específico, notas de evolución), prueba de conformidad con la lex artis (protocolos, guías, peritaje técnico), y refutación del nexo causal (análisis de causas alternativas, evolución natural de la enfermedad, factores externos). La defensa técnica requiere abogado especializado y peritos de la misma especialidad."}},
-        {"@type": "Question","name": "¿Puede un mismo hecho generar las tres responsabilidades?","acceptedAnswer": {"@type": "Answer","text": "Sí. Un mismo hecho clínico puede activar responsabilidad civil (demanda por indemnización), penal (investigación fiscal) y administrativa (sanción por la autoridad sanitaria). Las tres vías son independientes: pueden tramitarse en paralelo, con abogados y estrategias distintas. Coordinar las tres defensas es parte central de la estrategia."}},
-        {"@type": "Question","name": "¿Cuánto cuesta la defensa en un proceso por responsabilidad médica?","acceptedAnswer": {"@type": "Answer","text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la evaluación de exposición, el análisis de la documentación y la recomendación de estrategia. Se descuenta del servicio completo. La defensa en un proceso penal o civil tiene un costo desde $400 según complejidad, y puede incluir honorarios de peritos y análisis técnico."}}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico General de Procesos (COGEP) — Art. 64 (Constitución en mora)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Corte Nacional de Justicia — Sentencia de casación en Juicio No. 17230-2018-15527 (28-feb-2024)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Salud — Art. 204 (Responsabilidad)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Resolución 01-2014 de la Corte Nacional de Justicia (jurisprudencia obligatoria sobre el Art. 146 del COIP)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Corte Constitucional del Ecuador — Sentencia 6-21-IN/25, 15 de agosto de 2025"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Derecho Médico",
+    "Responsabilidad Profesional",
+    "Lex Artis"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Médico",
+     "item": "https://juristam.net/blog/derecho-medico-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Responsabilidad profesional médica",
+     "item": "https://juristam.net/blog/responsabilidad-profesional-medica-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es la responsabilidad profesional médica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es el conjunto de consecuencias jurídicas que se derivan del ejercicio de la medicina cuando se causa un daño imputable a negligencia, impericia o imprudencia. Se manifiesta en tres vías: civil (indemnización del daño), penal (sanción por infracción al deber objetivo de cuidado) y administrativa (sanción por incumplimiento sanitario). Las tres pueden activarse en paralelo por un mismo hecho."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuál es la diferencia entre responsabilidad civil y penal médica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La civil busca indemnizar el daño causado y se tramita ante la justicia ordinaria con base en el Código Civil. La penal busca sancionar la infracción al deber objetivo de cuidado y se tramita ante la Fiscalía con base en el COIP. La civil requiere solo acreditar daño y nexo causal con el acto médico; la penal exige además demostrar negligencia, impericia o imprudencia que configure la infracción al deber de cuidado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es el nexo causal en responsabilidad médica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es el vínculo directo y demostrable entre la conducta del profesional y el daño producido. Sin nexo causal no hay responsabilidad, ni civil ni penal. En medicina, acreditar el nexo causal requiere análisis técnico porque el daño puede tener múltiples causas concurrentes: la enfermedad de base, la evolución natural, factores externos, la propia condición del paciente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué se entiende por negligencia, impericia e imprudencia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Negligencia es omitir lo que se debía hacer (no pedir un examen necesario, no seguir el protocolo). Impericia es hacer lo que no se sabe hacer bien (actuar fuera de la propia competencia o sin la destreza exigible). Imprudencia es hacer más de lo que corresponde o actuar sin las precauciones debidas. Las tres configuran la infracción al deber objetivo de cuidado que sostiene la responsabilidad penal y agravan la civil."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es la lex artis y cómo se determina?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es el estándar de diligencia de la profesión: protocolos, guías clínicas, literatura científica, práctica habitual de la especialidad y criterios de expertos. Se determina caso por caso, considerando la complejidad del acto médico, la disponibilidad de recursos, las circunstancias concretas y el estado del conocimiento al momento del hecho. La infracción a la lex artis es el núcleo de la responsabilidad profesional."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se cuantifica el daño en responsabilidad civil médica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Se cuantifican tres rubros: daño emergente (gastos derivados del daño), lucro cesante (ingresos dejados de percibir) y daño moral (afectación a la dignidad, integridad y proyecto de vida). El cálculo del lucro cesante se extiende desde el hecho dañoso hasta la citación con la demanda, no hasta la sentencia, según criterio de la Corte Nacional de Justicia en sentencia del 28 de febrero de 2024."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo ser procesado penalmente aunque no haya actuado con dolo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El COIP Art. 146 tipifica el homicidio culposo por mala práctica profesional. Es un delito culposo, es decir, no requiere intención de causar el daño. Requiere que se haya infringido el deber objetivo de cuidado y que exista nexo causal con el resultado. La infracción al deber de cuidado puede ser por negligencia, impericia o imprudencia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si actúo conforme a los protocolos pero el resultado es adverso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No hay responsabilidad penal sin infracción al deber objetivo de cuidado. Si el médico actuó conforme a la lex artis de su especialidad, documentó adecuadamente el acto médico y el consentimiento, y el resultado adverso es una complicación previsible no imputable a negligencia, la responsabilidad penal no se configura. Puede subsistir responsabilidad civil por daño moral si el consentimiento fue defectuoso, porque el deber de información es autónomo del resultado clínico."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué cubre un seguro de responsabilidad civil médica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de la póliza. Las coberturas típicas incluyen indemnización por daño civil, defensa jurídica en procesos civiles, honorarios de defensa penal, y en algunos casos daño moral. Las exclusiones más comunes son: procedimientos estéticos no terapéuticos, actos realizados fuera de la especialidad, tratamientos experimentales sin autorización, y actos dolosos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se defiende un médico en un proceso por mala práctica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La defensa se construye sobre tres pilares: documentación del acto médico (historia clínica completa, consentimiento específico, notas de evolución), prueba de conformidad con la lex artis (protocolos, guías, peritaje técnico), y refutación del nexo causal (análisis de causas alternativas, evolución natural de la enfermedad, factores externos). La defensa técnica requiere abogado especializado y peritos de la misma especialidad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puede un mismo hecho generar las tres responsabilidades?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Un mismo hecho clínico puede activar responsabilidad civil (demanda por indemnización), penal (investigación fiscal) y administrativa (sanción por la autoridad sanitaria). Las tres vías son independientes: pueden tramitarse en paralelo, con abogados y estrategias distintas. Coordinar las tres defensas es parte central de la estrategia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta la defensa en un proceso por responsabilidad médica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la evaluación de exposición, el análisis de la documentación y la recomendación de estrategia. Se descuenta del servicio completo. La defensa en un proceso penal o civil tiene un costo desde $400 según complejidad, y puede incluir honorarios de peritos y análisis técnico."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

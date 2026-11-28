@@ -41,116 +41,158 @@
 
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish",
+    "email": "legal@juristam.net"
+   },
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish",
-        "email": "legal@juristam.net"
-      }
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://juristam.net" },
-        { "@type": "ListItem", "position": 2, "name": "Guías", "item": "https://juristam.net/blog/" },
-        { "@type": "ListItem", "position": 3, "name": "Laboral", "item": "https://juristam.net/blog/categoria-laboral.html" },
-        { "@type": "ListItem", "position": 4, "name": "Trabajo doméstico: qué pasa cuando muere el empleador", "item": "https://juristam.net/blog/trabajo-domestico-muerte-empleador-ecuador.html" }
-      ]
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "inLanguage": "es-EC",
-      "wordCount": 3801,
-      "@id": "https://juristam.net/blog/trabajo-domestico-muerte-empleador-ecuador.html#article",
-      "headline": "Murió el empleador: qué pasa con los derechos de la empleada",
-      "description": "Si trabajas en casa de familia en Ecuador y murió tu empleador, tus derechos no desaparecen. La Corte Nacional establece que debes demandar a los herederos — no al familiar que te siguió usando. Aquí está cómo hacerlo.",
-      "datePublished": "2026-04-18T00:00:00-05:00",
-      "dateModified": "2026-04-18T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": { "@id": "https://juristam.net/#organization" },
-      "articleSection": "Laboral",
-      "keywords": [
-        "trabajo doméstico Ecuador muerte empleador",
-        "empleada doméstica derechos Ecuador",
-        "qué pasa si muere mi empleador Ecuador",
-        "trabajo doméstico herederos Ecuador",
-        "jubilación patronal empleada doméstica Ecuador",
-        "derechos trabajadora doméstica Ecuador",
-        "me despidieron del trabajo doméstico Ecuador",
-        "liquidación empleada doméstica Ecuador",
-        "contrato doméstico muerte empleador Ecuador",
-        "Art 267 Código del Trabajo Ecuador",
-        "Corte Nacional trabajo doméstico Ecuador"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", ".tldr", "h2", ".faq-answer"]
-      }
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Qué pasa con mi contrato de trabajo doméstico si muere el empleador en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El contrato no termina automáticamente. El Art. 267 del Código del Trabajo establece que si fallece el empleador, el contrato doméstico se entiende subsistente con los herederos. Tus derechos laborales acumulados — liquidación, décimos, indemnización, jubilación patronal — no desaparecen con la muerte del empleador. Deben ser pagados por los herederos del fallecido. En Juristam evaluamos tu caso — 0994859814."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo demandar al familiar que siguió usando mis servicios después de que murió el empleador en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No directamente. La Corte Nacional de Justicia en la resolución R2-2013-J1004-2009 estableció que el contrato laboral doméstico no se transfiere automáticamente a un familiar que no tiene calidad de heredero. Si un familiar siguió recibiendo tus servicios después de la muerte del empleador, debes demandar a los herederos legales del fallecido — no al familiar como persona natural. Hacerlo mal puede hacer que pierdas el caso aunque tengas la razón. En Juristam evaluamos tu situación — 0994859814."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Tengo derecho a jubilación patronal como empleada doméstica en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. Si prestaste servicios durante 25 años o más de forma continua o interrumpida con el mismo empleador, tienes derecho a jubilación patronal vitalicia según el Art. 216 del Código del Trabajo. Este derecho es imprescriptible — no importa cuántos años hayan pasado desde que terminó la relación laboral, puedes reclamarlo. Si el empleador falleció, el reclamo se dirige contra sus herederos. En Juristam evaluamos tu caso — 0994859814."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto me deben pagar si me despidieron del trabajo doméstico en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Si fue despido intempestivo tienes derecho a: indemnización de un mes de sueldo por cada año de servicio (Art. 188 Código del Trabajo), bonificación por desahucio del 25% de la última remuneración por año de servicio, décimos proporcionales, vacaciones no gozadas, y jubilación patronal si tienes 25 años o más de servicio. El monto exacto depende de los años trabajados y el sueldo. En Juristam hacemos el cálculo y evaluamos si la liquidación que te dieron fue correcta — 0994859814."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué documentos necesito para reclamar mis derechos como trabajadora doméstica en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Idealmente: contrato de trabajo si lo tienes, roles de pago o comprobantes de sueldo, historial de aportes al IESS, cualquier mensaje o comunicación que pruebe la relación laboral, y testigos que puedan confirmar que prestabas servicios. Si no tienes contrato escrito no te preocupes — la ley presume la existencia de la relación laboral doméstica aunque no haya documento firmado. En Juristam evaluamos con lo que tengas — 0994859814."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto tiempo tengo para reclamar mis derechos laborales como empleada doméstica en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La acción laboral prescribe en 3 años contados desde que la obligación se hizo exigible. Pasado ese plazo el empleador puede alegar prescripción y el juez puede rechazar la demanda. La única excepción es la jubilación patronal por 25 años de servicio — ese derecho es imprescriptible. No esperes. Cada mes que pasa acorta el tiempo para reclamar. En Juristam revisamos tu caso hoy — 0994859814."
-          }
-        }
-      ]
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Laboral",
+     "item": "https://juristam.net/blog/categoria-laboral.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Trabajo doméstico: qué pasa cuando muere el empleador",
+     "item": "https://juristam.net/blog/trabajo-domestico-muerte-empleador-ecuador.html"
     }
-  ]
+   ]
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "inLanguage": "es-EC",
+   "wordCount": 3801,
+   "@id": "https://juristam.net/blog/trabajo-domestico-muerte-empleador-ecuador.html#article",
+   "headline": "Murió el empleador: qué pasa con los derechos de la empleada",
+   "description": "Si trabajas en casa de familia en Ecuador y murió tu empleador, tus derechos no desaparecen. La Corte Nacional establece que debes demandar a los herederos — no al familiar que te siguió usando. Aquí está cómo hacerlo.",
+   "datePublished": "2026-04-18T00:00:00-05:00",
+   "dateModified": "2026-04-18T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "articleSection": "Laboral",
+   "keywords": [
+    "trabajo doméstico Ecuador muerte empleador",
+    "empleada doméstica derechos Ecuador",
+    "qué pasa si muere mi empleador Ecuador",
+    "trabajo doméstico herederos Ecuador",
+    "jubilación patronal empleada doméstica Ecuador",
+    "derechos trabajadora doméstica Ecuador",
+    "me despidieron del trabajo doméstico Ecuador",
+    "liquidación empleada doméstica Ecuador",
+    "contrato doméstico muerte empleador Ecuador",
+    "Art 267 Código del Trabajo Ecuador",
+    "Corte Nacional trabajo doméstico Ecuador"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".tldr",
+     "h2",
+     ".faq-answer"
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa con mi contrato de trabajo doméstico si muere el empleador en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El contrato no termina automáticamente. El Art. 267 del Código del Trabajo establece que si fallece el empleador, el contrato doméstico se entiende subsistente con los herederos. Tus derechos laborales acumulados — liquidación, décimos, indemnización, jubilación patronal — no desaparecen con la muerte del empleador. Deben ser pagados por los herederos del fallecido. En Juristam evaluamos tu caso — 0994859814."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo demandar al familiar que siguió usando mis servicios después de que murió el empleador en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No directamente. La Corte Nacional de Justicia en la resolución R2-2013-J1004-2009 estableció que el contrato laboral doméstico no se transfiere automáticamente a un familiar que no tiene calidad de heredero. Si un familiar siguió recibiendo tus servicios después de la muerte del empleador, debes demandar a los herederos legales del fallecido — no al familiar como persona natural. Hacerlo mal puede hacer que pierdas el caso aunque tengas la razón. En Juristam evaluamos tu situación — 0994859814."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Tengo derecho a jubilación patronal como empleada doméstica en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Si prestaste servicios durante 25 años o más de forma continua o interrumpida con el mismo empleador, tienes derecho a jubilación patronal vitalicia según el Art. 216 del Código del Trabajo. Este derecho es imprescriptible — no importa cuántos años hayan pasado desde que terminó la relación laboral, puedes reclamarlo. Si el empleador falleció, el reclamo se dirige contra sus herederos. En Juristam evaluamos tu caso — 0994859814."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto me deben pagar si me despidieron del trabajo doméstico en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si fue despido intempestivo tienes derecho a: indemnización de un mes de sueldo por cada año de servicio (Art. 188 Código del Trabajo), bonificación por desahucio del 25% de la última remuneración por año de servicio, décimos proporcionales, vacaciones no gozadas, y jubilación patronal si tienes 25 años o más de servicio. El monto exacto depende de los años trabajados y el sueldo. En Juristam hacemos el cálculo y evaluamos si la liquidación que te dieron fue correcta — 0994859814."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué documentos necesito para reclamar mis derechos como trabajadora doméstica en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Idealmente: contrato de trabajo si lo tienes, roles de pago o comprobantes de sueldo, historial de aportes al IESS, cualquier mensaje o comunicación que pruebe la relación laboral, y testigos que puedan confirmar que prestabas servicios. Si no tienes contrato escrito no te preocupes — la ley presume la existencia de la relación laboral doméstica aunque no haya documento firmado. En Juristam evaluamos con lo que tengas — 0994859814."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tiempo tengo para reclamar mis derechos laborales como empleada doméstica en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La acción laboral prescribe en 3 años contados desde que la obligación se hizo exigible. Pasado ese plazo el empleador puede alegar prescripción y el juez puede rechazar la demanda. La única excepción es la jubilación patronal por 25 años de servicio — ese derecho es imprescriptible. No esperes. Cada mes que pasa acorta el tiempo para reclamar. En Juristam revisamos tu caso hoy — 0994859814."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 

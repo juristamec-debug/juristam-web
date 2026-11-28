@@ -36,100 +36,296 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "LOPDP",
+    "Datos de salud",
+    "Datos sensibles",
+    "Historia clínica electrónica",
+    "Consentimiento de datos",
+    "Superintendencia de Protección de Datos"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Auditoría de cumplimiento LOPDP para profesionales de la salud, diseño de políticas de tratamiento de datos, revisión de consentimientos y defensa ante reclamaciones administrativas"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html",
+   "name": "Protección de datos de salud en Ecuador: obligaciones bajo la LOPDP",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Datos de salud: lo que la LOPDP obliga a toda clínica",
+   "description": "Los datos de salud son sensibles. Qué exige la LOPDP, cómo se documenta el consentimiento específico, qué significa custodia, acceso restringido y trazabilidad, y qué sanciones existen.",
+   "url": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html",
+   "datePublished": "2026-10-03",
+   "dateModified": "2026-10-03",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "protección datos salud Ecuador",
+    "LOPDP salud",
+    "datos sensibles",
+    "historia clínica electrónica",
+    "consentimiento datos",
+    "Superintendencia Protección Datos"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-rapida",
+     ".faq-answer",
+     ".callout-danger",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["LOPDP","Datos de salud","Datos sensibles","Historia clínica electrónica","Consentimiento de datos","Superintendencia de Protección de Datos"]
+     "@type": "Legislation",
+     "name": "Constitución del Ecuador — Art. 362 (Confidencialidad de información de los pacientes)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Auditoría de cumplimiento LOPDP para profesionales de la salud, diseño de políticas de tratamiento de datos, revisión de consentimientos y defensa ante reclamaciones administrativas"
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Protección de Datos Personales (LOPDP) — Arts. 7, 26, 27 y 37"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Reglamento General a la LOPDP (2023)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html",
-      "name": "Protección de datos de salud en Ecuador: obligaciones bajo la LOPDP",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Datos de salud: lo que la LOPDP obliga a toda clínica",
-      "description": "Los datos de salud son sensibles. Qué exige la LOPDP, cómo se documenta el consentimiento específico, qué significa custodia, acceso restringido y trazabilidad, y qué sanciones existen.",
-      "url": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html",
-      "datePublished": "2026-10-03",
-      "dateModified": "2026-10-03",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["protección datos salud Ecuador","LOPDP salud","datos sensibles","historia clínica electrónica","consentimiento datos","Superintendencia Protección Datos"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-rapida",".faq-answer",".callout-danger","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Constitución del Ecuador — Art. 362 (Confidencialidad de información de los pacientes)"},
-        {"@type": "Legislation","name": "Ley Orgánica de Protección de Datos Personales (LOPDP) — Arts. 7, 26, 27 y 37"},
-        {"@type": "Legislation","name": "Reglamento General a la LOPDP (2023)"},
-        {"@type": "Legislation","name": "Ley Orgánica de Salud — Art. 203 (Historia clínica)"},
-        {"@type": "Legislation","name": "Ley Orgánica de Salud — Art. 204 (Responsabilidad)"},
-        {"@type": "Legislation","name": "Código Orgánico Integral Penal (COIP) — Art. 178 (Revelación de secreto)"},
-        {"@type": "Legislation","name": "Código Orgánico Integral Penal (COIP) — Art. 229 (Apropiación de datos)"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html#webpage"},
-      "articleSection": ["Derecho Médico","Protección de Datos","LOPDP"]
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Salud — Art. 203 (Historia clínica)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Derecho Médico","item": "https://juristam.net/blog/derecho-medico-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Protección de datos de salud","item": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Salud — Art. 204 (Responsabilidad)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Qué son los datos de salud según la LOPDP?","acceptedAnswer": {"@type": "Answer","text": "Son datos personales sensibles que comprenden información sobre el estado físico o mental del titular, información genética, exámenes, muestras biológicas, historial médico, tratamiento clínico y estado fisiológico. La LOPDP los cataloga como categoría especial y les aplica un régimen reforzado de protección."}},
-        {"@type": "Question","name": "¿Por qué se consideran datos sensibles?","acceptedAnswer": {"@type": "Answer","text": "Porque su tratamiento indebido puede causar discriminación, afectación a la intimidad, daño reputacional o perjuicio económico al titular. La LOPDP prohíbe su tratamiento salvo excepciones específicas (consentimiento explícito del titular o razones de interés público esencial en salud) y exige medidas de seguridad reforzadas."}},
-        {"@type": "Question","name": "¿Qué obligaciones tiene el profesional de la salud bajo la LOPDP?","acceptedAnswer": {"@type": "Answer","text": "Obtener consentimiento explícito del titular para el tratamiento de sus datos, respetar la finalidad informada, garantizar custodia, asegurar acceso restringido, mantener trazabilidad de quién accede y cuándo, atender los derechos del titular (acceso, rectificación, eliminación, oposición), y notificar brechas de seguridad."}},
-        {"@type": "Question","name": "¿Qué significa custodia en el contexto de datos de salud?","acceptedAnswer": {"@type": "Answer","text": "Significa que el profesional y el establecimiento deben asegurar que los datos estén protegidos técnica y organizativamente contra accesos no autorizados, pérdidas, alteraciones o filtraciones. Incluye medidas físicas (archivos cerrados), técnicas (cifrado, control de acceso) y organizativas (protocolos, capacitación del personal)."}},
-        {"@type": "Question","name": "¿Qué es la trazabilidad y por qué importa?","acceptedAnswer": {"@type": "Answer","text": "Es la capacidad de determinar quién accedió a un dato, cuándo y para qué. La LOPDP la exige como parte del principio de responsabilidad demostrada. En historia clínica significa poder auditar cada acceso: quién abrió el expediente, desde qué dispositivo, en qué momento y con qué justificación."}},
-        {"@type": "Question","name": "¿Necesito consentimiento de datos para atender a un paciente?","acceptedAnswer": {"@type": "Answer","text": "Para el acto clínico, no. El Art. 31 numeral 1 de la LOPDP permite tratar datos de salud sin consentimiento previo cuando sea necesario para diagnóstico médico, prestación de asistencia o tratamiento de tipo sanitario o social, o gestión de los servicios de asistencia sanitaria, siempre que lo haga un profesional sujeto a secreto profesional o bajo su responsabilidad. Lo que sí necesita consentimiento explícito con finalidad determinada es todo lo que sale de ahí: recordatorios por canales abiertos, envío a aseguradoras, fotos en redes, docencia, investigación y cualquier cesión a terceros."}},
-        {"@type": "Question","name": "¿Puedo compartir información de pacientes con otros médicos tratantes?","acceptedAnswer": {"@type": "Answer","text": "Sí, cuando sea necesario para la atención del paciente, conforme al secreto médico y bajo el principio de necesidad. La información debe limitarse a lo estrictamente necesario, el receptor debe estar sujeto al mismo deber de confidencialidad, y el intercambio debe quedar documentado en la historia clínica."}},
-        {"@type": "Question","name": "¿Puedo usar WhatsApp para compartir información clínica?","acceptedAnswer": {"@type": "Answer","text": "No es recomendable. WhatsApp no ofrece las garantías técnicas que la LOPDP exige para datos sensibles: no hay cifrado extremo a extremo auditable, no hay trazabilidad de accesos, y los archivos quedan almacenados en servidores de terceros sin control del profesional. Compartir historias clínicas por WhatsApp es una infracción con sanción administrativa y, en casos graves, penal."}},
-        {"@type": "Question","name": "¿Qué pasa si mi consultorio sufre una brecha de datos?","acceptedAnswer": {"@type": "Answer","text": "Hay tres plazos distintos y corren desde que usted tuvo constancia del hecho. A la Autoridad de Protección de Datos Personales y a ARCOTEL: tan pronto sea posible y a más tardar en el término de cinco días (Art. 43); si notifica después, la notificación debe ir acompañada de los motivos de la dilación. Al paciente afectado: término de tres días, cuando la brecha conlleve riesgo a sus derechos fundamentales (Art. 46). Y si la brecha la sufre su proveedor de sistemas, él tiene dos días para avisarle a usted (Art. 43). No notificar es infracción grave (Art. 68, numerales 7 y 8). Notificar a tiempo y ejecutar medidas de respuesta, en cambio, la ley los considera expresamente atenuantes."}},
-        {"@type": "Question","name": "¿Cuáles son las sanciones por mal manejo de datos de salud?","acceptedAnswer": {"@type": "Answer","text": "La LOPDP prevé sanciones administrativas que van desde multas económicas hasta la suspensión del tratamiento de datos. En casos graves hay además consecuencias penales: violación a la intimidad (COIP Art. 178, uno a tres años), revelación de secreto (Art. 179, seis meses a un año) y revelación ilegal de base de datos (Art. 229, uno a tres años, agravada a tres a cinco cuando el autor es servidor público). El detalle de las sanciones está desarrollado en sanciones por mal manejo de datos de salud."}},
-        {"@type": "Question","name": "¿Cómo se articula el consentimiento de datos con el consentimiento clínico?","acceptedAnswer": {"@type": "Answer","text": "El consentimiento clínico autoriza el procedimiento; el consentimiento de datos autoriza el tratamiento de la información que se genera. Pueden estar en un mismo documento si se distinguen claramente ambas finalidades. El consentimiento de datos debe ser explícito, informado y libre, conforme a los requisitos de la LOPDP."}},
-        {"@type": "Question","name": "¿Los datos anonimizados están sujetos a la LOPDP?","acceptedAnswer": {"@type": "Answer","text": "En datos de salud, sí, y es una particularidad ecuatoriana que sorprende a quien viene de leer normativa europea. El Art. 31 numeral 3 de la LOPDP dispone que todo tratamiento de datos de salud anonimizados debe ser autorizado previamente por la Autoridad de Protección de Datos Personales, con un protocolo técnico y un informe previo favorable de la Autoridad Sanitaria. Para investigación, el Art. 32 repite la exigencia. Los datos seudonimizados, con mayor razón, siguen siendo datos personales con el régimen completo."}},
-        {"@type": "Question","name": "¿Cuánto cuesta la auditoría de cumplimiento LOPDP para profesionales de la salud?","acceptedAnswer": {"@type": "Answer","text": "La evaluación inicial de $45 (virtual) o $85 (presencial) incluye la revisión de sus políticas de tratamiento de datos, el análisis de sus consentimientos de datos y la identificación de los vacíos frente a la LOPDP. Se descuenta del servicio completo. La implementación completa de un sistema de cumplimiento desde $350."}}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico Integral Penal (COIP) — Art. 178 (Revelación de secreto)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Orgánico Integral Penal (COIP) — Art. 229 (Apropiación de datos)"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Derecho Médico",
+    "Protección de Datos",
+    "LOPDP"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Médico",
+     "item": "https://juristam.net/blog/derecho-medico-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Protección de datos de salud",
+     "item": "https://juristam.net/blog/proteccion-datos-salud-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué son los datos de salud según la LOPDP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Son datos personales sensibles que comprenden información sobre el estado físico o mental del titular, información genética, exámenes, muestras biológicas, historial médico, tratamiento clínico y estado fisiológico. La LOPDP los cataloga como categoría especial y les aplica un régimen reforzado de protección."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Por qué se consideran datos sensibles?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Porque su tratamiento indebido puede causar discriminación, afectación a la intimidad, daño reputacional o perjuicio económico al titular. La LOPDP prohíbe su tratamiento salvo excepciones específicas (consentimiento explícito del titular o razones de interés público esencial en salud) y exige medidas de seguridad reforzadas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué obligaciones tiene el profesional de la salud bajo la LOPDP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Obtener consentimiento explícito del titular para el tratamiento de sus datos, respetar la finalidad informada, garantizar custodia, asegurar acceso restringido, mantener trazabilidad de quién accede y cuándo, atender los derechos del titular (acceso, rectificación, eliminación, oposición), y notificar brechas de seguridad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué significa custodia en el contexto de datos de salud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Significa que el profesional y el establecimiento deben asegurar que los datos estén protegidos técnica y organizativamente contra accesos no autorizados, pérdidas, alteraciones o filtraciones. Incluye medidas físicas (archivos cerrados), técnicas (cifrado, control de acceso) y organizativas (protocolos, capacitación del personal)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es la trazabilidad y por qué importa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es la capacidad de determinar quién accedió a un dato, cuándo y para qué. La LOPDP la exige como parte del principio de responsabilidad demostrada. En historia clínica significa poder auditar cada acceso: quién abrió el expediente, desde qué dispositivo, en qué momento y con qué justificación."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Necesito consentimiento de datos para atender a un paciente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Para el acto clínico, no. El Art. 31 numeral 1 de la LOPDP permite tratar datos de salud sin consentimiento previo cuando sea necesario para diagnóstico médico, prestación de asistencia o tratamiento de tipo sanitario o social, o gestión de los servicios de asistencia sanitaria, siempre que lo haga un profesional sujeto a secreto profesional o bajo su responsabilidad. Lo que sí necesita consentimiento explícito con finalidad determinada es todo lo que sale de ahí: recordatorios por canales abiertos, envío a aseguradoras, fotos en redes, docencia, investigación y cualquier cesión a terceros."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo compartir información de pacientes con otros médicos tratantes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, cuando sea necesario para la atención del paciente, conforme al secreto médico y bajo el principio de necesidad. La información debe limitarse a lo estrictamente necesario, el receptor debe estar sujeto al mismo deber de confidencialidad, y el intercambio debe quedar documentado en la historia clínica."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo usar WhatsApp para compartir información clínica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No es recomendable. WhatsApp no ofrece las garantías técnicas que la LOPDP exige para datos sensibles: no hay cifrado extremo a extremo auditable, no hay trazabilidad de accesos, y los archivos quedan almacenados en servidores de terceros sin control del profesional. Compartir historias clínicas por WhatsApp es una infracción con sanción administrativa y, en casos graves, penal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si mi consultorio sufre una brecha de datos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hay tres plazos distintos y corren desde que usted tuvo constancia del hecho. A la Autoridad de Protección de Datos Personales y a ARCOTEL: tan pronto sea posible y a más tardar en el término de cinco días (Art. 43); si notifica después, la notificación debe ir acompañada de los motivos de la dilación. Al paciente afectado: término de tres días, cuando la brecha conlleve riesgo a sus derechos fundamentales (Art. 46). Y si la brecha la sufre su proveedor de sistemas, él tiene dos días para avisarle a usted (Art. 43). No notificar es infracción grave (Art. 68, numerales 7 y 8). Notificar a tiempo y ejecutar medidas de respuesta, en cambio, la ley los considera expresamente atenuantes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuáles son las sanciones por mal manejo de datos de salud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La LOPDP prevé sanciones administrativas que van desde multas económicas hasta la suspensión del tratamiento de datos. En casos graves hay además consecuencias penales: violación a la intimidad (COIP Art. 178, uno a tres años), revelación de secreto (Art. 179, seis meses a un año) y revelación ilegal de base de datos (Art. 229, uno a tres años, agravada a tres a cinco cuando el autor es servidor público). El detalle de las sanciones está desarrollado en sanciones por mal manejo de datos de salud."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se articula el consentimiento de datos con el consentimiento clínico?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El consentimiento clínico autoriza el procedimiento; el consentimiento de datos autoriza el tratamiento de la información que se genera. Pueden estar en un mismo documento si se distinguen claramente ambas finalidades. El consentimiento de datos debe ser explícito, informado y libre, conforme a los requisitos de la LOPDP."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Los datos anonimizados están sujetos a la LOPDP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En datos de salud, sí, y es una particularidad ecuatoriana que sorprende a quien viene de leer normativa europea. El Art. 31 numeral 3 de la LOPDP dispone que todo tratamiento de datos de salud anonimizados debe ser autorizado previamente por la Autoridad de Protección de Datos Personales, con un protocolo técnico y un informe previo favorable de la Autoridad Sanitaria. Para investigación, el Art. 32 repite la exigencia. Los datos seudonimizados, con mayor razón, siguen siendo datos personales con el régimen completo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta la auditoría de cumplimiento LOPDP para profesionales de la salud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La evaluación inicial de $45 (virtual) o $85 (presencial) incluye la revisión de sus políticas de tratamiento de datos, el análisis de sus consentimientos de datos y la identificación de los vacíos frente a la LOPDP. Se descuenta del servicio completo. La implementación completa de un sistema de cumplimiento desde $350."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

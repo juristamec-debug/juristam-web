@@ -36,247 +36,262 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Clausura de establecimientos",
+    "Intendencia General de Policía",
+    "Permiso Anual de Funcionamiento",
+    "Procedimiento administrativo sancionador",
+    "Código Orgánico Administrativo",
+    "Horarios de funcionamiento de locales",
+    "Licencia Única Anual de Funcionamiento",
+    "Registro de turismo"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Defensa frente a clausuras administrativas",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Defensa en procedimientos sancionadores de las Intendencias de Policía, levantamiento de clausuras de establecimientos, peticiones de suspensión del acto administrativo e impugnación de sanciones"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html",
+   "name": "Le sellaron el local: la Intendencia cierra antes de sancionar",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "El Art. 43 permite cerrar durante la inspección, antes de la sanción. Solo los tres días del Art. 229 lo frenan."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Sello de la Intendencia: tienes tres días",
+   "description": "El Art. 43 permite cerrar durante la inspección, antes de la sanción. Solo los tres días del Art. 229 lo frenan.",
+   "url": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html",
+   "datePublished": "2026-11-01T00:00:00-05:00",
+   "dateModified": "2026-11-01T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "clausura local Intendencia Ecuador",
+    "me sellaron el local Ecuador",
+    "horario bares discotecas Ecuador",
+    "Permiso Anual de Funcionamiento Intendencia",
+    "Acuerdo Ministerial 0069 locales",
+    "levantar sello clausura Ecuador",
+    "horario licorerías Ecuador"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Clausura de establecimientos",
-        "Intendencia General de Policía",
-        "Permiso Anual de Funcionamiento",
-        "Procedimiento administrativo sancionador",
-        "Código Orgánico Administrativo",
-        "Horarios de funcionamiento de locales",
-        "Licencia Única Anual de Funcionamiento",
-        "Registro de turismo"
-      ]
+     "@type": "Legislation",
+     "name": "Reglamento para la intervención de los intendentes generales de policía, subintendentes y comisarios — Acuerdo Ministerial 0069, Registro Oficial 475 de 25 de abril de 2019"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Defensa frente a clausuras administrativas",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Defensa en procedimientos sancionadores de las Intendencias de Policía, levantamiento de clausuras de establecimientos, peticiones de suspensión del acto administrativo e impugnación de sanciones"
+     "@type": "Legislation",
+     "name": "Acuerdo Ministerial 0067 del Ministerio de Gobierno — reforma al Acuerdo Ministerial 0069"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 105, 219, 224, 229, 244, 245, 246, 248, 252, 253"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html",
-      "name": "Le sellaron el local: la Intendencia cierra antes de sancionar",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "El Art. 43 permite cerrar durante la inspección, antes de la sanción. Solo los tres días del Art. 229 lo frenan."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Sello de la Intendencia: tienes tres días",
-      "description": "El Art. 43 permite cerrar durante la inspección, antes de la sanción. Solo los tres días del Art. 229 lo frenan.",
-      "url": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html",
-      "datePublished": "2026-11-01T00:00:00-05:00",
-      "dateModified": "2026-11-01T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "clausura local Intendencia Ecuador",
-        "me sellaron el local Ecuador",
-        "horario bares discotecas Ecuador",
-        "Permiso Anual de Funcionamiento Intendencia",
-        "Acuerdo Ministerial 0069 locales",
-        "levantar sello clausura Ecuador",
-        "horario licorerías Ecuador"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Reglamento para la intervención de los intendentes generales de policía, subintendentes y comisarios — Acuerdo Ministerial 0069, Registro Oficial 475 de 25 de abril de 2019"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Acuerdo Ministerial 0067 del Ministerio de Gobierno — reforma al Acuerdo Ministerial 0069"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 105, 219, 224, 229, 244, 245, 246, 248, 252, 253"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Ley de Turismo — Arts. 8 y 52"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Administrativo",
-      "name": "Le sellaron el local: la Intendencia cierra antes de sancionar"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Derecho Administrativo",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Clausura por la Intendencia",
-          "item": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Me sellaron el local. ¿Eso ya es la sanción?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Probablemente no. El Art. 43 del reglamento de intervención de los intendentes generales de policía faculta al órgano instructor a ordenar la clausura temporal e inmediata del establecimiento cuando la inspección arroje indicios de infracción, para asegurar la eficacia de la eventual resolución, y el sello se coloca en las puertas de entrada. Esa medida puede extenderse hasta la resolución final del procedimiento, de modo que el local puede permanecer cerrado semanas antes de que exista una sanción. Lo único que la frena antes son los tres días del Art. 229 del Código Orgánico Administrativo. Ver los tres días."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto puede durar la clausura?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende del nivel de la infracción. El reglamento sanciona las infracciones leves con suspensión de la actividad y clausura de hasta diez días, las graves con hasta quince y las muy graves con hasta treinta. Y el Art. 25 reserva la clausura definitiva con revocatoria del Permiso Anual de Funcionamiento para los casos más severos: reiteración de muy graves dentro de tres meses, haber sido declarado autor o cómplice de delitos cometidos dentro del local, vender licor sin registro sanitario y permitir armas en el establecimiento. El Art. 28 precisa que los días se cuentan desde el día siguiente al de la infracción e incluyen fines de semana y feriados. Ver los tres niveles."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuál es el horario legal de mi local?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende de la categoría. Según el Acuerdo Ministerial 0067, que reformó el reglamento, los centros de diversión para mayores de 18 años de la categoría 2 —bares, discotecas, cantinas, galleras, karaokes, salas de recepciones y billares con venta de alcohol— funcionan de lunes a domingo de 12h00 a 03h00. Las licorerías de la categoría 3 van de 14h00 a 01h00, y los depósitos al por mayor de 06h00 a 22h00. Los locales de alimentos preparados de la categoría 4 —restaurantes, cafeterías, picanterías, panaderías, comida rápida— de 06h00 a 02h00, con excepción de los establecimientos de comida rápida y los paraderos de carretera, que pueden funcionar 24 horas pero con prohibición de expender alcohol. Las tiendas y abacerías de la categoría 6 de 06h00 a 00h00, y las ubicadas en gasolineras 24 horas. Ver la tabla de horarios."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Incumplí el horario una vez. ¿Qué me pueden poner?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Incumplir el horario de funcionamiento está tipificado entre las infracciones graves del Art. 21 del reglamento, que se sancionan con suspensión de la actividad y clausura del establecimiento de hasta quince días. Y el mismo artículo incluye entre las graves la reiteración de una infracción leve dentro de un año, mientras que el Art. 23 incluye entre las muy graves la reiteración de una grave dentro de seis meses. Es decir: la repetición escala el nivel y los días de cierre."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Tengo registro de turismo. ¿La Intendencia puede clausurarme por horario?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ahí hay una defensa concreta. El Acuerdo Ministerial 0067 dispone, respecto de los locales de categoría 4, que aquellos que cuenten con permisos turísticos se regirán al horario establecido por el ente rector. Y el mismo acuerdo recoge en sus considerandos el oficio del Ministro de Turismo, que sostuvo que los establecimientos turísticos registrados responden a la autoridad de la Ley de Turismo y sus reglamentos y no del Acuerdo 069 y sus reformas, y pidió que se aclarara a las Intendencias del país que el control de horarios y demás aspectos operativos de esos establecimientos es de competencia única del Ministerio de Turismo. Un acto dictado sin competencia por razón de la materia es nulo por el Art. 105 numeral 3 del Código Orgánico Administrativo. Ver la excepción turística."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cómo hago para reabrir mientras se discute el caso?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Pidiendo la suspensión del acto dentro del término de tres días. El Art. 229 del Código Orgánico Administrativo dispone que la interposición de cualquier recurso administrativo o judicial no suspende la ejecución del acto impugnado, salvo que la persona interesada lo solicite dentro de ese término, petición que será resuelta en un término igual. Procede cuando la ejecución pueda causar perjuicios de imposible o difícil reparación, cuando la impugnación se funde en una causa de nulidad de pleno derecho, o cuando aparezcan nuevos documentos de valor esencial. La falta de resolución expresa se entiende como negativa tácita, y de la negativa expresa o tácita no cabe recurso alguno. Ver cómo se pide."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Si corrijo lo que me señalaron, ¿me rebajan la sanción?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En las infracciones leves, sí. El Art. 20 del reglamento reduce la sanción en un tercio cuando el infractor corrige la conducta y acredita ese hecho en el expediente. Y el Art. 253 del Código Orgánico Administrativo establece con alcance general que, si el inculpado corrige su conducta y acredita este hecho en el expediente, puede obtener las reducciones o exenciones previstas en el ordenamiento jurídico; el mismo artículo añade que el cumplimiento voluntario de la sanción en cualquier momento anterior a la resolución implica la terminación del procedimiento. La clave está en la palabra acreditar: hay que probarlo con documentos fechados dentro del expediente, antes de la resolución. Ver la reducción de un tercio."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué puedo alegar contra la clausura?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cuatro defensas de forma pueden cerrar el caso sin discutir los hechos. La tipicidad: el Art. 18 del reglamento exige que las infracciones estén expresamente tipificadas y prohíbe la aplicación analógica y la interpretación extensiva. La separación de funciones: el Art. 30 asigna la instrucción a la Comisaría de Policía, el Art. 31 la sanción a la Intendencia o Subintendencia, y el Art. 32 prohíbe que ambas potestades recaigan en la misma autoridad, garantía que el Art. 248 del Código Orgánico Administrativo repite. La carga de la prueba: el Art. 37 la pone en el órgano instructor, salvo los eximentes. Y la competencia, cuando el local tiene registro de turismo. Ver los vicios."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Tengo que pagar algo para que me quiten el sello?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. El Art. 44 del reglamento dispone que el sello se retira únicamente mediante acta, y que esa acta requiere la presentación del comprobante de pago de la tasa de recuperación de costos. Si la tasa no se paga dentro de tres meses, la Intendencia reporta el caso a la Dirección de Gestión Financiera, y el impago impide obtener el Permiso Anual de Funcionamiento hasta que la deuda se cubra. El Art. 45 agrega que las Intendencias llevan un registro de sellos, reportan su uso dentro de treinta días y pueden declarar un sello irrecuperable si la tasa no se paga en seis meses. Ver cómo se levanta el sello."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Me llegó un expediente por algo de hace dos años. ¿Todavía pueden sancionarme?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hay que calcularlo. El Art. 27 del reglamento remite expresamente a los Arts. 245 y 246 del Código Orgánico Administrativo. El Art. 245 fija la prescripción del ejercicio de la potestad sancionadora en un año para las infracciones leves y las sanciones que por ellas se impongan, tres años para las graves y cinco para las muy graves. El Art. 246 establece que las sanciones administrativas prescriben en el mismo plazo de caducidad de la potestad sancionadora cuando no ha existido resolución, y también por el transcurso del tiempo desde que el acto causó estado. Y el Art. 244 regula la caducidad cuando la administración no concluye el procedimiento en el plazo previsto, con certificación a solicitud del inculpado. Ver la prescripción."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Ley de Turismo — Arts. 8 y 52"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Administrativo",
+   "name": "Le sellaron el local: la Intendencia cierra antes de sancionar"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Administrativo",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Clausura por la Intendencia",
+     "item": "https://juristam.net/blog/clausura-intendencia-local-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Me sellaron el local. ¿Eso ya es la sanción?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Probablemente no. El Art. 43 del reglamento de intervención de los intendentes generales de policía faculta al órgano instructor a ordenar la clausura temporal e inmediata del establecimiento cuando la inspección arroje indicios de infracción, para asegurar la eficacia de la eventual resolución, y el sello se coloca en las puertas de entrada. Esa medida puede extenderse hasta la resolución final del procedimiento, de modo que el local puede permanecer cerrado semanas antes de que exista una sanción. Lo único que la frena antes son los tres días del Art. 229 del Código Orgánico Administrativo. Ver los tres días."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto puede durar la clausura?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende del nivel de la infracción. El reglamento sanciona las infracciones leves con suspensión de la actividad y clausura de hasta diez días, las graves con hasta quince y las muy graves con hasta treinta. Y el Art. 25 reserva la clausura definitiva con revocatoria del Permiso Anual de Funcionamiento para los casos más severos: reiteración de muy graves dentro de tres meses, haber sido declarado autor o cómplice de delitos cometidos dentro del local, vender licor sin registro sanitario y permitir armas en el establecimiento. El Art. 28 precisa que los días se cuentan desde el día siguiente al de la infracción e incluyen fines de semana y feriados. Ver los tres niveles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuál es el horario legal de mi local?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de la categoría. Según el Acuerdo Ministerial 0067, que reformó el reglamento, los centros de diversión para mayores de 18 años de la categoría 2 —bares, discotecas, cantinas, galleras, karaokes, salas de recepciones y billares con venta de alcohol— funcionan de lunes a domingo de 12h00 a 03h00. Las licorerías de la categoría 3 van de 14h00 a 01h00, y los depósitos al por mayor de 06h00 a 22h00. Los locales de alimentos preparados de la categoría 4 —restaurantes, cafeterías, picanterías, panaderías, comida rápida— de 06h00 a 02h00, con excepción de los establecimientos de comida rápida y los paraderos de carretera, que pueden funcionar 24 horas pero con prohibición de expender alcohol. Las tiendas y abacerías de la categoría 6 de 06h00 a 00h00, y las ubicadas en gasolineras 24 horas. Ver la tabla de horarios."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Incumplí el horario una vez. ¿Qué me pueden poner?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Incumplir el horario de funcionamiento está tipificado entre las infracciones graves del Art. 21 del reglamento, que se sancionan con suspensión de la actividad y clausura del establecimiento de hasta quince días. Y el mismo artículo incluye entre las graves la reiteración de una infracción leve dentro de un año, mientras que el Art. 23 incluye entre las muy graves la reiteración de una grave dentro de seis meses. Es decir: la repetición escala el nivel y los días de cierre."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Tengo registro de turismo. ¿La Intendencia puede clausurarme por horario?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ahí hay una defensa concreta. El Acuerdo Ministerial 0067 dispone, respecto de los locales de categoría 4, que aquellos que cuenten con permisos turísticos se regirán al horario establecido por el ente rector. Y el mismo acuerdo recoge en sus considerandos el oficio del Ministro de Turismo, que sostuvo que los establecimientos turísticos registrados responden a la autoridad de la Ley de Turismo y sus reglamentos y no del Acuerdo 069 y sus reformas, y pidió que se aclarara a las Intendencias del país que el control de horarios y demás aspectos operativos de esos establecimientos es de competencia única del Ministerio de Turismo. Un acto dictado sin competencia por razón de la materia es nulo por el Art. 105 numeral 3 del Código Orgánico Administrativo. Ver la excepción turística."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo hago para reabrir mientras se discute el caso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pidiendo la suspensión del acto dentro del término de tres días. El Art. 229 del Código Orgánico Administrativo dispone que la interposición de cualquier recurso administrativo o judicial no suspende la ejecución del acto impugnado, salvo que la persona interesada lo solicite dentro de ese término, petición que será resuelta en un término igual. Procede cuando la ejecución pueda causar perjuicios de imposible o difícil reparación, cuando la impugnación se funde en una causa de nulidad de pleno derecho, o cuando aparezcan nuevos documentos de valor esencial. La falta de resolución expresa se entiende como negativa tácita, y de la negativa expresa o tácita no cabe recurso alguno. Ver cómo se pide."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Si corrijo lo que me señalaron, ¿me rebajan la sanción?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En las infracciones leves, sí. El Art. 20 del reglamento reduce la sanción en un tercio cuando el infractor corrige la conducta y acredita ese hecho en el expediente. Y el Art. 253 del Código Orgánico Administrativo establece con alcance general que, si el inculpado corrige su conducta y acredita este hecho en el expediente, puede obtener las reducciones o exenciones previstas en el ordenamiento jurídico; el mismo artículo añade que el cumplimiento voluntario de la sanción en cualquier momento anterior a la resolución implica la terminación del procedimiento. La clave está en la palabra acreditar: hay que probarlo con documentos fechados dentro del expediente, antes de la resolución. Ver la reducción de un tercio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué puedo alegar contra la clausura?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cuatro defensas de forma pueden cerrar el caso sin discutir los hechos. La tipicidad: el Art. 18 del reglamento exige que las infracciones estén expresamente tipificadas y prohíbe la aplicación analógica y la interpretación extensiva. La separación de funciones: el Art. 30 asigna la instrucción a la Comisaría de Policía, el Art. 31 la sanción a la Intendencia o Subintendencia, y el Art. 32 prohíbe que ambas potestades recaigan en la misma autoridad, garantía que el Art. 248 del Código Orgánico Administrativo repite. La carga de la prueba: el Art. 37 la pone en el órgano instructor, salvo los eximentes. Y la competencia, cuando el local tiene registro de turismo. Ver los vicios."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Tengo que pagar algo para que me quiten el sello?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El Art. 44 del reglamento dispone que el sello se retira únicamente mediante acta, y que esa acta requiere la presentación del comprobante de pago de la tasa de recuperación de costos. Si la tasa no se paga dentro de tres meses, la Intendencia reporta el caso a la Dirección de Gestión Financiera, y el impago impide obtener el Permiso Anual de Funcionamiento hasta que la deuda se cubra. El Art. 45 agrega que las Intendencias llevan un registro de sellos, reportan su uso dentro de treinta días y pueden declarar un sello irrecuperable si la tasa no se paga en seis meses. Ver cómo se levanta el sello."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Me llegó un expediente por algo de hace dos años. ¿Todavía pueden sancionarme?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hay que calcularlo. El Art. 27 del reglamento remite expresamente a los Arts. 245 y 246 del Código Orgánico Administrativo. El Art. 245 fija la prescripción del ejercicio de la potestad sancionadora en un año para las infracciones leves y las sanciones que por ellas se impongan, tres años para las graves y cinco para las muy graves. El Art. 246 establece que las sanciones administrativas prescriben en el mismo plazo de caducidad de la potestad sancionadora cuando no ha existido resolución, y también por el transcurso del tiempo desde que el acto causó estado. Y el Art. 244 regula la caducidad cuando la administración no concluye el procedimiento en el plazo previsto, con certificación a solicitud del inculpado. Ver la prescripción."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

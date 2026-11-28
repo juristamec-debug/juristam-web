@@ -36,96 +36,269 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Cobro judicial de deudas",
+    "Procedimiento monitorio",
+    "Embargo de bienes",
+    "Medidas cautelares",
+    "Prescripción de deudas",
+    "Cheque sin fondos",
+    "Pagaré",
+    "Letra de cambio"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Cobro Judicial de Deudas",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Cobro judicial de deudas, procedimiento monitorio, medidas cautelares, embargo de bienes, ejecución de títulos ejecutivos"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html",
+   "name": "Me deben plata y no me pagan: las 2 vías para cobrar judicialmente en Ecuador",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Me deben plata y no me pagan: las dos vías para cobrar",
+   "description": "Monitorio hasta USD 24.100 sin título, o juicio ejecutivo con documento. Cuál te toca según lo que tengas.",
+   "url": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html",
+   "datePublished": "2026-10-17",
+   "dateModified": "2026-10-17",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "cobrar deuda Ecuador",
+    "procedimiento monitorio Ecuador",
+    "embargo de bienes Ecuador",
+    "medidas cautelares Ecuador",
+    "prescripción deuda Ecuador",
+    "cheque sin fondos Ecuador",
+    "pagaré Ecuador",
+    "letra de cambio Ecuador"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Cobro judicial de deudas","Procedimiento monitorio","Embargo de bienes","Medidas cautelares","Prescripción de deudas","Cheque sin fondos","Pagaré","Letra de cambio"]
+     "@type": "Legislation",
+     "name": "Código Orgánico General de Procesos (COGEP) — Arts. 64, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 347, 351, 356, 357, 358, 359, 360, 363, 365"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Cobro Judicial de Deudas",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Cobro judicial de deudas, procedimiento monitorio, medidas cautelares, embargo de bienes, ejecución de títulos ejecutivos"
+     "@type": "Legislation",
+     "name": "Código Civil — Arts. 1634, 2392, 2393, 2414, 2415, 2418"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Código de Comercio (RO-S 497, 29-may-2019) — Arts. 114, 187"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html",
-      "name": "Me deben plata y no me pagan: las 2 vías para cobrar judicialmente en Ecuador",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Me deben plata y no me pagan: las dos vías para cobrar",
-      "description": "Monitorio hasta USD 24.100 sin título, o juicio ejecutivo con documento. Cuál te toca según lo que tengas.",
-      "url": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html",
-      "datePublished": "2026-10-17",
-      "dateModified": "2026-10-17",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["cobrar deuda Ecuador","procedimiento monitorio Ecuador","embargo de bienes Ecuador","medidas cautelares Ecuador","prescripción deuda Ecuador","cheque sin fondos Ecuador","pagaré Ecuador","letra de cambio Ecuador"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".resp-directa",".faq-answer",".respuesta-rapida",".callout-danger","h2","h3"]},
-      "citation": [
-        {"@type": "Legislation","name": "Código Orgánico General de Procesos (COGEP) — Arts. 64, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 347, 351, 356, 357, 358, 359, 360, 363, 365"},
-        {"@type": "Legislation","name": "Código Civil — Arts. 1634, 2392, 2393, 2414, 2415, 2418"},
-        {"@type": "Legislation","name": "Código de Comercio (RO-S 497, 29-may-2019) — Arts. 114, 187"},
-        {"@type": "Legislation","name": "Código Orgánico Monetario y Financiero — Arts. 354, 493, 499, 516, 517"},
-        {"@type": "Legislation","name": "Código Orgánico Integral Penal (COIP) — Art. 186"},
-        {"@type": "Legislation","name": "Código del Trabajo — Art. 91"},
-        {"@type": "Legislation","name": "Ley Orgánica de Defensa del Consumidor"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html#webpage"},
-      "articleSection": ["Derecho Civil","Cobro de Deudas","Procedimiento Monitorio"]
+     "@type": "Legislation",
+     "name": "Código Orgánico Monetario y Financiero — Arts. 354, 493, 499, 516, 517"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Derecho Civil","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 4,"name": "Cobro de deudas","item": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico Integral Penal (COIP) — Art. 186"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Cuánto tiempo tengo para cobrar una deuda en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "La acción ejecutiva (pagaré, letra de cambio, cheque) prescribe en 5 años y, cumplidos esos 5 años, se convierte en ordinaria y dura otros 5; la acción ordinaria prescribe en 10 años (Código Civil, Art. 2415). El plazo corre desde que la obligación se hizo exigible y se interrumpe con la citación de la demanda. Si la demanda se cita dentro de los seis meses de presentada, la interrupción se retrotrae a la fecha de presentación (COGEP, Art. 64 num. 4)."}},
-        {"@type": "Question","name": "¿Qué es el procedimiento monitorio y cuándo puedo usarlo?","acceptedAnswer": {"@type": "Answer","text": "El procedimiento monitorio es una vía rápida para cobrar deudas determinadas de dinero, líquidas, exigibles y de plazo vencido, cuyo monto no exceda de 50 salarios básicos unificados y que no consten en título ejecutivo (COGEP, Art. 356). Con el salario básico de 2026 (USD 482), el tope es USD 24.100."}},
-        {"@type": "Question","name": "¿Puedo embargar las cuentas o bienes de mi deudor antes de demandarlo?","acceptedAnswer": {"@type": "Answer","text": "Sí, mediante providencias preventivas (COGEP, Arts. 124 a 133). Debe probar la existencia del crédito y que los bienes del deudor no alcanzan a cubrir la deuda o pueden desaparecer, ocultarse o ser enajenados. Presentada la solicitud, el juez convoca audiencia dentro del término de 48 horas (Art. 127) y puede ordenar el secuestro, la retención, la prohibición de enajenar inmuebles o el arraigo. Si obtuvo la medida antes de demandar y no presenta la demanda principal en 15 días, la medida caduca (Art. 133)."}},
-        {"@type": "Question","name": "¿Qué pasa si el deudor no tiene bienes?","acceptedAnswer": {"@type": "Answer","text": "El juez tiene la facultad de acceder de oficio a los registros públicos para buscar bienes del ejecutado (COGEP, Art. 365). Si no se encuentran bienes, el proceso puede quedar sin ejecución efectiva, pero la deuda no desaparece: el título ejecutivo sigue vigente y puede ejecutarse si el deudor adquiere bienes en el futuro."}},
-        {"@type": "Question","name": "¿Puedo cobrar un préstamo a un amigo si no firmamos papeles?","acceptedAnswer": {"@type": "Answer","text": "Sí, pero es más difícil. Puede usar el procedimiento monitorio si prueba la deuda con un documento firmado o marcado por el deudor, con facturas o comprobantes de entrega, con documentos electrónicos como transferencias identificadas o mensajes, o incluso con un documento creado por usted mismo si acompaña prueba que haga creíble la relación previa (COGEP, Art. 356, numerales 1 y 2). Los testigos no figuran en ese catálogo. Si no tiene ningún documento, la vía es un juicio ordinario, con mayor carga probatoria y más tiempo."}},
-        {"@type": "Question","name": "¿Qué puedo hacer si me dieron un cheque sin fondos?","acceptedAnswer": {"@type": "Answer","text": "El cheque protestado por falta o insuficiencia de fondos constituye título ejecutivo, siempre que el protesto se haya hecho dentro del plazo de presentación de 20 días (Código Orgánico Monetario y Financiero, Libro I, Arts. 493 y 516). La denuncia penal ya no procede: girar un cheque sin fondos dejó de ser delito en Ecuador el 24 de marzo de 2009 y el COIP no reintrodujo esa figura. Lo que sí ocurre son sanciones bancarias automáticas: multa del 10% sobre el valor del cheque, retención de los depósitos posteriores, cancelación de la cuenta corriente si no se paga en 60 días e ingreso a la base de personas inhabilitadas. Además, el sigilo bancario no se aplica al tenedor legítimo del cheque, que puede pedir los datos del titular de la cuenta cerrada (COMYF, Art. 354, num. 2). La vía penal solo reaparece como estafa (COIP, Art. 186) cuando se prueba dolo previo, típicamente cheques girados sobre una cuenta ya cerrada con notificación al titular."}},
-        {"@type": "Question","name": "¿Un pagaré mal hecho sirve para cobrar?","acceptedAnswer": {"@type": "Answer","text": "No. El Código de Comercio vigente exige que la letra de cambio y el pagaré contengan todos los requisitos legales al momento de su creación: Art. 114 para la letra de cambio y Art. 187 para el pagaré a la orden (Registro Oficial Suplemento 497, 29 de mayo de 2019; la numeración anterior de Arts. 410 y 486 está derogada). Si falta la fecha de emisión, el vencimiento o la firma, el título es nulo y no puede ejecutarse. Ecuador no incorporó la Ley Uniforme de Ginebra que permite completar títulos incompletos."}},
-        {"@type": "Question","name": "¿Necesito un abogado para cobrar judicialmente en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "Sí. El procedimiento monitorio, las medidas cautelares, el embargo y la ejecución requieren patrocinio de un abogado. Además, la estrategia procesal (qué vía elegir, qué medidas pedir, cómo probar la deuda) determina el éxito del cobro. Un error en la demanda puede hacer perder tiempo, dinero y la oportunidad de cobrar."}},
-        {"@type": "Question","name": "¿Cuánto cuesta la asesoría para cobro de deudas?","acceptedAnswer": {"@type": "Answer","text": "La revisión inicial de $45 (virtual) o $85 (presencial) incluye el análisis de la deuda, la viabilidad del cobro, la vía procesal recomendada y las medidas cautelares aplicables. Se descuenta del servicio completo. El acompañamiento completo tiene un costo desde $400, según el monto y la complejidad."}}
-      ]
+     "@type": "Legislation",
+     "name": "Código del Trabajo — Art. 91"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Defensa del Consumidor"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Derecho Civil",
+    "Cobro de Deudas",
+    "Procedimiento Monitorio"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Civil",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Cobro de deudas",
+     "item": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tiempo tengo para cobrar una deuda en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La acción ejecutiva (pagaré, letra de cambio, cheque) prescribe en 5 años y, cumplidos esos 5 años, se convierte en ordinaria y dura otros 5; la acción ordinaria prescribe en 10 años (Código Civil, Art. 2415). El plazo corre desde que la obligación se hizo exigible y se interrumpe con la citación de la demanda. Si la demanda se cita dentro de los seis meses de presentada, la interrupción se retrotrae a la fecha de presentación (COGEP, Art. 64 num. 4)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es el procedimiento monitorio y cuándo puedo usarlo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El procedimiento monitorio es una vía rápida para cobrar deudas determinadas de dinero, líquidas, exigibles y de plazo vencido, cuyo monto no exceda de 50 salarios básicos unificados y que no consten en título ejecutivo (COGEP, Art. 356). Con el salario básico de 2026 (USD 482), el tope es USD 24.100."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo embargar las cuentas o bienes de mi deudor antes de demandarlo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, mediante providencias preventivas (COGEP, Arts. 124 a 133). Debe probar la existencia del crédito y que los bienes del deudor no alcanzan a cubrir la deuda o pueden desaparecer, ocultarse o ser enajenados. Presentada la solicitud, el juez convoca audiencia dentro del término de 48 horas (Art. 127) y puede ordenar el secuestro, la retención, la prohibición de enajenar inmuebles o el arraigo. Si obtuvo la medida antes de demandar y no presenta la demanda principal en 15 días, la medida caduca (Art. 133)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si el deudor no tiene bienes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El juez tiene la facultad de acceder de oficio a los registros públicos para buscar bienes del ejecutado (COGEP, Art. 365). Si no se encuentran bienes, el proceso puede quedar sin ejecución efectiva, pero la deuda no desaparece: el título ejecutivo sigue vigente y puede ejecutarse si el deudor adquiere bienes en el futuro."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo cobrar un préstamo a un amigo si no firmamos papeles?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, pero es más difícil. Puede usar el procedimiento monitorio si prueba la deuda con un documento firmado o marcado por el deudor, con facturas o comprobantes de entrega, con documentos electrónicos como transferencias identificadas o mensajes, o incluso con un documento creado por usted mismo si acompaña prueba que haga creíble la relación previa (COGEP, Art. 356, numerales 1 y 2). Los testigos no figuran en ese catálogo. Si no tiene ningún documento, la vía es un juicio ordinario, con mayor carga probatoria y más tiempo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué puedo hacer si me dieron un cheque sin fondos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El cheque protestado por falta o insuficiencia de fondos constituye título ejecutivo, siempre que el protesto se haya hecho dentro del plazo de presentación de 20 días (Código Orgánico Monetario y Financiero, Libro I, Arts. 493 y 516). La denuncia penal ya no procede: girar un cheque sin fondos dejó de ser delito en Ecuador el 24 de marzo de 2009 y el COIP no reintrodujo esa figura. Lo que sí ocurre son sanciones bancarias automáticas: multa del 10% sobre el valor del cheque, retención de los depósitos posteriores, cancelación de la cuenta corriente si no se paga en 60 días e ingreso a la base de personas inhabilitadas. Además, el sigilo bancario no se aplica al tenedor legítimo del cheque, que puede pedir los datos del titular de la cuenta cerrada (COMYF, Art. 354, num. 2). La vía penal solo reaparece como estafa (COIP, Art. 186) cuando se prueba dolo previo, típicamente cheques girados sobre una cuenta ya cerrada con notificación al titular."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Un pagaré mal hecho sirve para cobrar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El Código de Comercio vigente exige que la letra de cambio y el pagaré contengan todos los requisitos legales al momento de su creación: Art. 114 para la letra de cambio y Art. 187 para el pagaré a la orden (Registro Oficial Suplemento 497, 29 de mayo de 2019; la numeración anterior de Arts. 410 y 486 está derogada). Si falta la fecha de emisión, el vencimiento o la firma, el título es nulo y no puede ejecutarse. Ecuador no incorporó la Ley Uniforme de Ginebra que permite completar títulos incompletos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Necesito un abogado para cobrar judicialmente en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El procedimiento monitorio, las medidas cautelares, el embargo y la ejecución requieren patrocinio de un abogado. Además, la estrategia procesal (qué vía elegir, qué medidas pedir, cómo probar la deuda) determina el éxito del cobro. Un error en la demanda puede hacer perder tiempo, dinero y la oportunidad de cobrar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta la asesoría para cobro de deudas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La revisión inicial de $45 (virtual) o $85 (presencial) incluye el análisis de la deuda, la viabilidad del cobro, la vía procesal recomendada y las medidas cautelares aplicables. Se descuenta del servicio completo. El acompañamiento completo tiene un costo desde $400, según el monto y la complejidad."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

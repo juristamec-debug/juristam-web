@@ -36,247 +36,262 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Protección de datos personales",
+    "Ley Orgánica de Protección de Datos Personales",
+    "Superintendencia de Protección de Datos Personales",
+    "Vulneraciones de seguridad de datos personales",
+    "Delegado de protección de datos",
+    "Registro de actividades de tratamiento",
+    "Procedimiento administrativo sancionador",
+    "Código Orgánico Administrativo"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Protección de Datos Personales y Cumplimiento Normativo",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Cumplimiento de la Ley Orgánica de Protección de Datos Personales, gestión y notificación de vulneraciones de seguridad, atención de solicitudes de titulares, delegado de protección de datos, registro de actividades de tratamiento y defensa ante la Superintendencia de Protección de Datos Personales"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html",
+   "name": "Delegado de protección de datos: su socio no puede serlo",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "No designarlo es infracción grave sobre tu facturación. Y el designado responde hasta penalmente."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Delegado de datos: tu socio o gerente no puede serlo",
+   "description": "No designarlo es infracción grave sobre tu facturación. Y el designado responde hasta penalmente.",
+   "url": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html",
+   "datePublished": "2026-10-27T00:00:00-05:00",
+   "dateModified": "2026-10-27T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "delegado de protección de datos Ecuador",
+    "quién puede ser delegado de protección de datos",
+    "requisitos delegado protección de datos",
+    "impedimentos delegado datos personales",
+    "delegado de datos externo Ecuador",
+    "no designar delegado infracción grave",
+    "DPO Ecuador LOPDP"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Protección de datos personales",
-        "Ley Orgánica de Protección de Datos Personales",
-        "Superintendencia de Protección de Datos Personales",
-        "Vulneraciones de seguridad de datos personales",
-        "Delegado de protección de datos",
-        "Registro de actividades de tratamiento",
-        "Procedimiento administrativo sancionador",
-        "Código Orgánico Administrativo"
-      ]
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Protección de Datos Personales — Arts. 4, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 43, 46, 47, 67, 68, 69, 70, 71, 72, 73"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Protección de Datos Personales y Cumplimiento Normativo",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Cumplimiento de la Ley Orgánica de Protección de Datos Personales, gestión y notificación de vulneraciones de seguridad, atención de solicitudes de titulares, delegado de protección de datos, registro de actividades de tratamiento y defensa ante la Superintendencia de Protección de Datos Personales"
+     "@type": "Legislation",
+     "name": "Reglamento General a la Ley Orgánica de Protección de Datos Personales — Arts. 12, 13, 14, 15, 16, 24, 25, 26, 27, 28, 36, 38, 39, 48 a 60, 87, 89, 90"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 224, 229, 252"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html",
-      "name": "Delegado de protección de datos: su socio no puede serlo",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "No designarlo es infracción grave sobre tu facturación. Y el designado responde hasta penalmente."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Delegado de datos: tu socio o gerente no puede serlo",
-      "description": "No designarlo es infracción grave sobre tu facturación. Y el designado responde hasta penalmente.",
-      "url": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html",
-      "datePublished": "2026-10-27T00:00:00-05:00",
-      "dateModified": "2026-10-27T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "delegado de protección de datos Ecuador",
-        "quién puede ser delegado de protección de datos",
-        "requisitos delegado protección de datos",
-        "impedimentos delegado datos personales",
-        "delegado de datos externo Ecuador",
-        "no designar delegado infracción grave",
-        "DPO Ecuador LOPDP"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Ley Orgánica de Protección de Datos Personales — Arts. 4, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 43, 46, 47, 67, 68, 69, 70, 71, 72, 73"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Reglamento General a la Ley Orgánica de Protección de Datos Personales — Arts. 12, 13, 14, 15, 16, 24, 25, 26, 27, 28, 36, 38, 39, 48 a 60, 87, 89, 90"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 224, 229, 252"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución SPDP-SPD-2025-0022-R de 16 de julio de 2025 — metodología para el cálculo de multas"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Corporativo",
-      "name": "Delegado de protección de datos: su socio no puede serlo"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Protección de datos",
-          "item": "https://juristam.net/blog/proteccion-datos-personales-empresas-ecuador.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Delegado de protección de datos",
-          "item": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Mi empresa está obligada a tener un delegado de protección de datos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 48 de la Ley Orgánica de Protección de Datos Personales obliga en cuatro casos: cuando el tratamiento lo lleva a cabo quien conforma el sector público según el Art. 225 de la Constitución; cuando las actividades requieren un control permanente y sistematizado por su volumen, naturaleza, alcance o finalidades del tratamiento; cuando se refiere al tratamiento a gran escala de categorías especiales de datos; y en el cuarto supuesto relativo a datos no reservados ni secretos de seguridad nacional y defensa del Estado. El segundo es el que alcanza a la mayoría de empresas privadas, y el Art. 53 del Reglamento explica cómo se mide. Ver si está obligado."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puede ser mi socio el delegado de protección de datos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. El Art. 56 numeral 2 del Reglamento prohíbe expresamente que sean delegados los socios o accionistas del responsable y del encargado, sin importar el tamaño de la participación. El numeral 1 excluye además a quienes forman parte de los órganos de administración y control, es decir gerente general, gerentes, directorio y comisarios. Y el numeral 3 alcanza a los cónyuges de los administradores, directores o comisarios y a sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad. Ver quién no puede ser delegado."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puede ser mi encargado de sistemas?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Solo si cumple los cuatro requisitos del Art. 55 del Reglamento: estar en goce de los derechos políticos, ser mayor de edad, tener título de tercer nivel en Derecho, Sistemas de Información, de Comunicación o de Tecnologías, y acreditar experiencia profesional de por lo menos cinco años. El tercer requisito es el que descarta a la mayoría de los perfiles técnicos sin titulación de tercer nivel, y el cuarto al profesional recién titulado. Y además no debe estar impedido por el Art. 56."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué pasa si no designo delegado estando obligado?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 68 numeral 12 de la Ley califica como infracción grave no designar al delegado de protección de datos personales cuando corresponde. La multa de las infracciones graves, según el Art. 72, va del 0,7% al 1% del volumen de negocio del ejercicio económico inmediatamente anterior para organizaciones privadas, base que el Art. 73 define como el importe de la venta de productos y de la prestación de servicios, previa deducción del Impuesto al Valor Agregado y otros impuestos directamente relacionados. Por ser grave, el Art. 66 numeral 2 obliga a la Autoridad a aplicar primero medidas correctivas y a sancionar solo si se cumplen de forma tardía, parcial o defectuosa. Ver lo que cuesta no designarlo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿El delegado tiene que ser empleado de la empresa?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. El Art. 49 del Reglamento dispone que el delegado podrá ser contratado por el responsable del tratamiento bajo la figura de relación de dependencia o a través de un contrato de prestación de servicios, y que en cualquiera de los dos casos deberá respetarse y garantizarse que los servicios se presten de manera independiente. En las instituciones del sector público el delegado es designado por la máxima autoridad institucional. Ver interno o externo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿El delegado responde personalmente si algo sale mal?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. El Art. 49 de la Ley cierra señalando que, en caso de incumplimiento de sus funciones, el delegado de protección de datos personales responderá administrativa, civil y penalmente, de conformidad con la ley. Por eso el nombramiento debe delimitar el alcance de la función y la empresa debe cumplir las siete obligaciones de soporte del Art. 50 de la Ley, entre ellas facilitar el acceso a los datos y a todos los recursos necesarios y garantizar la relación directa con el más alto nivel ejecutivo y de decisión. Ver la responsabilidad del delegado."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo despedir al delegado si no estoy de acuerdo con lo que dice?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 51 del Reglamento dispone que el responsable y el encargado deberán respetar el trabajo que ejecute el delegado y que no se aplicarán sanciones por el hecho de desempeñar y cumplir sus funciones. Si el delegado es sancionado o removido por motivo de la ejecución de sus funciones, podrá poner ese hecho en conocimiento de la Autoridad de Protección de Datos Personales, que valorará las circunstancias en las que se produjo la desvinculación o sanción y validará las sanciones que correspondan, sin perjuicio de las acciones legales o judiciales del delegado perjudicado. El Art. 50 numeral 4 de la Ley lo repite como obligación del responsable. Ver la prohibición de sancionarlo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Tengo varias empresas. ¿Necesito un delegado para cada una?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 50 del Reglamento permite a los grupos empresariales designar a un único delegado de protección de datos personales, con dos condiciones: en la medida en que pueda ejecutar sus actividades y sin que esto genere conflicto de intereses. Las dos condiciones son sustantivas, no formales: un solo delegado para un grupo con muchas compañías y operaciones distintas puede no estar en condiciones de ejecutar sus funciones en todas, y un delegado vinculado a una de las empresas del grupo puede tener conflicto frente a las demás."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "No estoy obligado. ¿Igual me conviene designarlo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 52 del Reglamento contempla justamente ese caso: los responsables o encargados que no se encuentren dentro de las categorías de obligados podrán designar delegado de manera voluntaria, como un mecanismo de buena práctica y como parte de las medidas de responsabilidad proactiva. Para una empresa que está en la zona gris del segundo supuesto del Art. 48, designar voluntariamente cierra la discusión. El mismo artículo permite además designar un delegado suplente, que actuará en caso de ausencia o impedimento temporal o definitivo del primero."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Tengo que publicar quién es mi delegado?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, cuando corresponda. El Art. 12 de la Ley, que regula el derecho a la información del titular, incluye entre sus catorce puntos la identidad y los datos de contacto del delegado de protección de datos cuando corresponda. Y el Art. 50 numeral 6 reconoce al titular el derecho de contactar al delegado en relación con el tratamiento de sus datos a fin de ejercer sus derechos, lo que supone que ese canal exista y esté disponible. El plazo para atender esas solicitudes es de quince días, y está explicado en la guía de solicitudes de titulares."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Resolución SPDP-SPD-2025-0022-R de 16 de julio de 2025 — metodología para el cálculo de multas"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Corporativo",
+   "name": "Delegado de protección de datos: su socio no puede serlo"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Protección de datos",
+     "item": "https://juristam.net/blog/proteccion-datos-personales-empresas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Delegado de protección de datos",
+     "item": "https://juristam.net/blog/delegado-proteccion-datos-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Mi empresa está obligada a tener un delegado de protección de datos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 48 de la Ley Orgánica de Protección de Datos Personales obliga en cuatro casos: cuando el tratamiento lo lleva a cabo quien conforma el sector público según el Art. 225 de la Constitución; cuando las actividades requieren un control permanente y sistematizado por su volumen, naturaleza, alcance o finalidades del tratamiento; cuando se refiere al tratamiento a gran escala de categorías especiales de datos; y en el cuarto supuesto relativo a datos no reservados ni secretos de seguridad nacional y defensa del Estado. El segundo es el que alcanza a la mayoría de empresas privadas, y el Art. 53 del Reglamento explica cómo se mide. Ver si está obligado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puede ser mi socio el delegado de protección de datos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El Art. 56 numeral 2 del Reglamento prohíbe expresamente que sean delegados los socios o accionistas del responsable y del encargado, sin importar el tamaño de la participación. El numeral 1 excluye además a quienes forman parte de los órganos de administración y control, es decir gerente general, gerentes, directorio y comisarios. Y el numeral 3 alcanza a los cónyuges de los administradores, directores o comisarios y a sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad. Ver quién no puede ser delegado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puede ser mi encargado de sistemas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Solo si cumple los cuatro requisitos del Art. 55 del Reglamento: estar en goce de los derechos políticos, ser mayor de edad, tener título de tercer nivel en Derecho, Sistemas de Información, de Comunicación o de Tecnologías, y acreditar experiencia profesional de por lo menos cinco años. El tercer requisito es el que descarta a la mayoría de los perfiles técnicos sin titulación de tercer nivel, y el cuarto al profesional recién titulado. Y además no debe estar impedido por el Art. 56."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si no designo delegado estando obligado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 68 numeral 12 de la Ley califica como infracción grave no designar al delegado de protección de datos personales cuando corresponde. La multa de las infracciones graves, según el Art. 72, va del 0,7% al 1% del volumen de negocio del ejercicio económico inmediatamente anterior para organizaciones privadas, base que el Art. 73 define como el importe de la venta de productos y de la prestación de servicios, previa deducción del Impuesto al Valor Agregado y otros impuestos directamente relacionados. Por ser grave, el Art. 66 numeral 2 obliga a la Autoridad a aplicar primero medidas correctivas y a sancionar solo si se cumplen de forma tardía, parcial o defectuosa. Ver lo que cuesta no designarlo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El delegado tiene que ser empleado de la empresa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El Art. 49 del Reglamento dispone que el delegado podrá ser contratado por el responsable del tratamiento bajo la figura de relación de dependencia o a través de un contrato de prestación de servicios, y que en cualquiera de los dos casos deberá respetarse y garantizarse que los servicios se presten de manera independiente. En las instituciones del sector público el delegado es designado por la máxima autoridad institucional. Ver interno o externo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El delegado responde personalmente si algo sale mal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El Art. 49 de la Ley cierra señalando que, en caso de incumplimiento de sus funciones, el delegado de protección de datos personales responderá administrativa, civil y penalmente, de conformidad con la ley. Por eso el nombramiento debe delimitar el alcance de la función y la empresa debe cumplir las siete obligaciones de soporte del Art. 50 de la Ley, entre ellas facilitar el acceso a los datos y a todos los recursos necesarios y garantizar la relación directa con el más alto nivel ejecutivo y de decisión. Ver la responsabilidad del delegado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo despedir al delegado si no estoy de acuerdo con lo que dice?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 51 del Reglamento dispone que el responsable y el encargado deberán respetar el trabajo que ejecute el delegado y que no se aplicarán sanciones por el hecho de desempeñar y cumplir sus funciones. Si el delegado es sancionado o removido por motivo de la ejecución de sus funciones, podrá poner ese hecho en conocimiento de la Autoridad de Protección de Datos Personales, que valorará las circunstancias en las que se produjo la desvinculación o sanción y validará las sanciones que correspondan, sin perjuicio de las acciones legales o judiciales del delegado perjudicado. El Art. 50 numeral 4 de la Ley lo repite como obligación del responsable. Ver la prohibición de sancionarlo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Tengo varias empresas. ¿Necesito un delegado para cada una?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 50 del Reglamento permite a los grupos empresariales designar a un único delegado de protección de datos personales, con dos condiciones: en la medida en que pueda ejecutar sus actividades y sin que esto genere conflicto de intereses. Las dos condiciones son sustantivas, no formales: un solo delegado para un grupo con muchas compañías y operaciones distintas puede no estar en condiciones de ejecutar sus funciones en todas, y un delegado vinculado a una de las empresas del grupo puede tener conflicto frente a las demás."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "No estoy obligado. ¿Igual me conviene designarlo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 52 del Reglamento contempla justamente ese caso: los responsables o encargados que no se encuentren dentro de las categorías de obligados podrán designar delegado de manera voluntaria, como un mecanismo de buena práctica y como parte de las medidas de responsabilidad proactiva. Para una empresa que está en la zona gris del segundo supuesto del Art. 48, designar voluntariamente cierra la discusión. El mismo artículo permite además designar un delegado suplente, que actuará en caso de ausencia o impedimento temporal o definitivo del primero."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Tengo que publicar quién es mi delegado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, cuando corresponda. El Art. 12 de la Ley, que regula el derecho a la información del titular, incluye entre sus catorce puntos la identidad y los datos de contacto del delegado de protección de datos cuando corresponda. Y el Art. 50 numeral 6 reconoce al titular el derecho de contactar al delegado en relación con el tratamiento de sus datos a fin de ejercer sus derechos, lo que supone que ese canal exista y esté disponible. El plazo para atender esas solicitudes es de quince días, y está explicado en la guía de solicitudes de titulares."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

@@ -34,244 +34,261 @@
 <meta name="twitter:image" content="https://juristam.net/assets/img/juristam-og-1200.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Inspección del Ministerio del Trabajo",
+    "Facultad sancionadora del Ministerio del Trabajo",
+    "Justificación documental en el término de diez días",
+    "Graduación de multas por número de trabajadores",
+    "Sanciones especiales por registro de contratos y actas de finiquito",
+    "Registro del reglamento interno de trabajo",
+    "Reincidencia y duplo de la multa",
+    "Coactiva de multas laborales"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Lotizaciones, fraccionamientos y venta de lotes",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Asesoría y patrocinio al empleador en procesos de inspección del Ministerio del Trabajo: justificación documental dentro del término, audiencia ante el inspector, cálculo y reducción de la multa, impugnación de la resolución sancionatoria y defensa en coactiva."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html#w",
+   "url": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html",
+   "name": "Vender lotes sin permiso: multa de 50 a 100 salarios básicos",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "Más suspensión del proyecto y derrocamiento a su costa. Y el comprador no puede inscribir lo que pagó."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html#a",
+   "inLanguage": "es-EC",
+   "headline": "Vender lotes sin permiso: 50 a 100 salarios básicos",
+   "description": "Más suspensión del proyecto y derrocamiento a su costa. Y el comprador no puede inscribir lo que pagó.",
+   "url": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html",
+   "datePublished": "2026-11-09T00:00:00-05:00",
+   "dateModified": "2026-11-09T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": "vender lotes sin permiso Ecuador, lotización sin autorización, compré un lote y no me lo inscriben, fraccionamiento sin aprobación municipal, comercializar lotes sin permisos, habilitación del suelo Ecuador",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Inspección del Ministerio del Trabajo",
-        "Facultad sancionadora del Ministerio del Trabajo",
-        "Justificación documental en el término de diez días",
-        "Graduación de multas por número de trabajadores",
-        "Sanciones especiales por registro de contratos y actas de finiquito",
-        "Registro del reglamento interno de trabajo",
-        "Reincidencia y duplo de la multa",
-        "Coactiva de multas laborales"
-      ]
-    },
-    {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Lotizaciones, fraccionamientos y venta de lotes",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Asesoría y patrocinio al empleador en procesos de inspección del Ministerio del Trabajo: justificación documental dentro del término, audiencia ante el inspector, cálculo y reducción de la multa, impugnación de la resolución sancionatoria y defensa en coactiva."
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html#w",
-      "url": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html",
-      "name": "Vender lotes sin permiso: multa de 50 a 100 salarios básicos",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "Más suspensión del proyecto y derrocamiento a su costa. Y el comprador no puede inscribir lo que pagó."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html#a",
-      "inLanguage": "es-EC",
-      "headline": "Vender lotes sin permiso: 50 a 100 salarios básicos",
-      "description": "Más suspensión del proyecto y derrocamiento a su costa. Y el comprador no puede inscribir lo que pagó.",
-      "url": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html",
-      "datePublished": "2026-11-09T00:00:00-05:00",
-      "dateModified": "2026-11-09T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": "vender lotes sin permiso Ecuador, lotización sin autorización, compré un lote y no me lo inscriben, fraccionamiento sin aprobación municipal, comercializar lotes sin permisos, habilitación del suelo Ecuador",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Ley Orgánica de Ordenamiento Territorial, Uso y Gestión de Suelo del Ecuador, Arts. 57, 68, 77, 112, 113 y 114"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@id": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html#w"
-      },
-      "articleSection": "Derecho Inmobiliario",
-      "wordCount": 4309,
-      "about": [
-        {
-          "@type": "Thing",
-          "name": "Fraccionamiento del suelo"
-        },
-        {
-          "@type": "Thing",
-          "name": "Venta de lotes sin autorización"
-        },
-        {
-          "@type": "Thing",
-          "name": "Habilitación del suelo"
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Derecho Inmobiliario",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Venta de lotes sin permisos",
-          "item": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html"
-        }
-      ],
-      "@id": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html#b"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Es ilegal vender lotes sin permiso municipal en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Es una infracción grave. La Ley de Ordenamiento Territorial la tipifica así: «comercializar lotes en urbanizaciones o fraccionamientos o cualquier edificación que no cuente con los respectivos permisos o autorizaciones, sin perjuicio de las responsabilidades civiles y penales del caso». Y el verbo es comercializar, no vender: ofrecer, reservar o recibir abonos ya cae en el supuesto."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿De cuánto es la multa?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La ley fija las infracciones graves «entre cincuenta y cien salarios básicos unificados de los trabajadores en general». Como está expresada en salarios y no en dólares, el valor exacto depende del salario básico vigente al momento de sancionar. Además puede imponerse la suspensión temporal o permanente del proyecto, el derrocamiento «a costa del infractor» y el decomiso del beneficio obtenido."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Compré un lote y no me lo pueden inscribir. ¿Por qué?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Lo más probable es que el fraccionamiento nunca fuera autorizado. La ley define el fraccionamiento como el proceso por el cual un predio se subdivide «a través de una autorización del Gobierno Autónomo Descentralizado municipal o metropolitano, que viabiliza el registro e individualización» de los lotes resultantes. Sin esa autorización no hay predio independiente que inscribir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Entonces, ¿perdí mi dinero?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No necesariamente, pero lo que tiene es distinto de lo que creyó comprar: un derecho frente al vendedor, no la propiedad del lote. Ese contrato se puede exigir, resolver con indemnización o usar para presionar la regularización. Cuál de esos caminos conviene depende de si el fraccionamiento es regularizable y de qué firmó."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Una promesa de compraventa me protege?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Obliga al vendedor y es exigible, pero no crea el lote: no sustituye la autorización municipal. Lo que conviene revisar con cuidado es si el vendedor se comprometió a obtener la aprobación del fraccionamiento y en qué plazo, porque ese compromiso incumplido es el eje de cualquier reclamo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo lotizar mi finca para vender?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende de la clasificación del suelo. La ley dice que en el suelo rural de producción y en el de protección «se encuentra restringida la construcción y el fraccionamiento», y del segundo añade que «no es un suelo apto para recibir actividades de ningún tipo». En suelo urbano o rural de expansión urbana sí es posible, con la autorización y las cargas correspondientes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Voy a repartir el terreno entre mis hijos. ¿También necesito permiso?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La partición sigue requiriendo autorización para individualizar los predios, pero hay una diferencia importante en las cargas: las tierras rurales que se fraccionen con fines de partición hereditaria, donación o venta están exceptuadas de la entrega obligatoria de áreas verdes y equipamiento comunitario, «siempre y cuando no se destinen para urbanización y lotización»."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué cargas asume el que urbaniza?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La ley reformó el COOTAD para dejarlo expreso: el urbanizador «deberá realizar las obras de urbanización, habilitación de vías, áreas verdes y comunitarias», y esas áreas «deberán ser entregadas, por una sola vez, en forma de cesión gratuita y obligatoria» al municipio. Y en cualquier fraccionamiento de suelo urbano o de expansión urbana se exige dotar a los predios de infraestructura básica y vías de acceso."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Hay casos en que la compraventa sea directamente nula?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. Sobre los terrenos sujetos al derecho de adquisición preferente del municipio, el propietario debe notificarle el objeto, el precio y las condiciones antes de escriturar. Si no lo hace, o si vende por un precio distinto al comunicado, la ley dispone que eso «producirá la nulidad del contrato». Esa afectación se inscribe en el Registro, así que aparece en el certificado de gravámenes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto cuesta revisar mi caso con un abogado?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La asesoría inicial es de 60 minutos por videollamada desde cualquier ciudad del Ecuador, o presencial en nuestra oficina de Guayaquil. El abogado revisa el certificado del Registro, la promesa y los comprobantes antes de la reunión, de modo que la hora se usa en decidir si el caso se regulariza o se reclama. Escríbanos por WhatsApp y le indicamos el valor y la disponibilidad."
-          }
-        }
-      ],
-      "@id": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html#f"
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Ordenamiento Territorial, Uso y Gestión de Suelo del Ecuador, Arts. 57, 68, 77, 112, 113 y 114"
     }
-  ]
-}</script>
+   ],
+   "mainEntityOfPage": {
+    "@id": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html#w"
+   },
+   "articleSection": "Derecho Inmobiliario",
+   "wordCount": 4309,
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Fraccionamiento del suelo"
+    },
+    {
+     "@type": "Thing",
+     "name": "Venta de lotes sin autorización"
+    },
+    {
+     "@type": "Thing",
+     "name": "Habilitación del suelo"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Inmobiliario",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Venta de lotes sin permisos",
+     "item": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html"
+    }
+   ],
+   "@id": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html#b"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Es ilegal vender lotes sin permiso municipal en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es una infracción grave. La Ley de Ordenamiento Territorial la tipifica así: «comercializar lotes en urbanizaciones o fraccionamientos o cualquier edificación que no cuente con los respectivos permisos o autorizaciones, sin perjuicio de las responsabilidades civiles y penales del caso». Y el verbo es comercializar, no vender: ofrecer, reservar o recibir abonos ya cae en el supuesto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿De cuánto es la multa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La ley fija las infracciones graves «entre cincuenta y cien salarios básicos unificados de los trabajadores en general». Como está expresada en salarios y no en dólares, el valor exacto depende del salario básico vigente al momento de sancionar. Además puede imponerse la suspensión temporal o permanente del proyecto, el derrocamiento «a costa del infractor» y el decomiso del beneficio obtenido."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Compré un lote y no me lo pueden inscribir. ¿Por qué?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Lo más probable es que el fraccionamiento nunca fuera autorizado. La ley define el fraccionamiento como el proceso por el cual un predio se subdivide «a través de una autorización del Gobierno Autónomo Descentralizado municipal o metropolitano, que viabiliza el registro e individualización» de los lotes resultantes. Sin esa autorización no hay predio independiente que inscribir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Entonces, ¿perdí mi dinero?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No necesariamente, pero lo que tiene es distinto de lo que creyó comprar: un derecho frente al vendedor, no la propiedad del lote. Ese contrato se puede exigir, resolver con indemnización o usar para presionar la regularización. Cuál de esos caminos conviene depende de si el fraccionamiento es regularizable y de qué firmó."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Una promesa de compraventa me protege?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Obliga al vendedor y es exigible, pero no crea el lote: no sustituye la autorización municipal. Lo que conviene revisar con cuidado es si el vendedor se comprometió a obtener la aprobación del fraccionamiento y en qué plazo, porque ese compromiso incumplido es el eje de cualquier reclamo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo lotizar mi finca para vender?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de la clasificación del suelo. La ley dice que en el suelo rural de producción y en el de protección «se encuentra restringida la construcción y el fraccionamiento», y del segundo añade que «no es un suelo apto para recibir actividades de ningún tipo». En suelo urbano o rural de expansión urbana sí es posible, con la autorización y las cargas correspondientes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Voy a repartir el terreno entre mis hijos. ¿También necesito permiso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La partición sigue requiriendo autorización para individualizar los predios, pero hay una diferencia importante en las cargas: las tierras rurales que se fraccionen con fines de partición hereditaria, donación o venta están exceptuadas de la entrega obligatoria de áreas verdes y equipamiento comunitario, «siempre y cuando no se destinen para urbanización y lotización»."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué cargas asume el que urbaniza?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La ley reformó el COOTAD para dejarlo expreso: el urbanizador «deberá realizar las obras de urbanización, habilitación de vías, áreas verdes y comunitarias», y esas áreas «deberán ser entregadas, por una sola vez, en forma de cesión gratuita y obligatoria» al municipio. Y en cualquier fraccionamiento de suelo urbano o de expansión urbana se exige dotar a los predios de infraestructura básica y vías de acceso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Hay casos en que la compraventa sea directamente nula?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Sobre los terrenos sujetos al derecho de adquisición preferente del municipio, el propietario debe notificarle el objeto, el precio y las condiciones antes de escriturar. Si no lo hace, o si vende por un precio distinto al comunicado, la ley dispone que eso «producirá la nulidad del contrato». Esa afectación se inscribe en el Registro, así que aparece en el certificado de gravámenes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta revisar mi caso con un abogado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La asesoría inicial es de 60 minutos por videollamada desde cualquier ciudad del Ecuador, o presencial en nuestra oficina de Guayaquil. El abogado revisa el certificado del Registro, la promesa y los comprobantes antes de la reunión, de modo que la hora se usa en decidir si el caso se regulariza o se reclama. Escríbanos por WhatsApp y le indicamos el valor y la disponibilidad."
+     }
+    }
+   ],
+   "@id": "https://juristam.net/blog/vender-lotes-sin-permiso-ecuador.html#f"
+  }
+ ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 <style>
 :root{--primary:#9a6aff;--primary-dark:#7c3aed;--primary-light:#efe8ff;--primary-deep:#1e0a4e;--text:#1a1a2e;--text-secondary:#4a4a6a;--white:#fff;--danger:#dc2626;--danger-light:#fef2f2;--warning:#d97706;--warning-light:#fffbeb;--success:#059669;--success-light:#ecfdf5;--gray-light:#f9f9fb;--border:#e8e8f0;--gold:#c9a96e;}

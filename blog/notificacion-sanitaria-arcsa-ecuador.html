@@ -36,251 +36,266 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Derecho sanitario",
+    "Procedimiento administrativo sancionador",
+    "ARCSA",
+    "ACESS",
+    "Clausura de establecimientos",
+    "Medidas provisionales de protección",
+    "Código Orgánico Administrativo",
+    "Permiso de funcionamiento sanitario"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Defensa en Sanciones Sanitarias y ARCSA",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Defensa en procedimientos sancionatorios de ARCSA, impugnación de sanciones sanitarias, levantamiento de clausura, retención y decomiso de producto, permisos de funcionamiento"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html",
+   "name": "Notificación sanitaria de ARCSA: requisitos y plazos",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "A la tercera el trámite se cae y hay que empezar de cero. Y once categorías están exceptuadas."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Notificación sanitaria: solo dos oportunidades de corregir",
+   "description": "A la tercera el trámite se cae y hay que empezar de cero. Y once categorías están exceptuadas.",
+   "url": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html",
+   "datePublished": "2026-10-26T00:00:00-05:00",
+   "dateModified": "2026-10-26T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "sanciones ARCSA",
+    "clausura ARCSA",
+    "impugnar sanción ARCSA",
+    "medidas provisionales de protección",
+    "Código Orgánico Administrativo Art 181",
+    "caducidad potestad sancionadora",
+    "permiso de funcionamiento ARCSA 2026"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Derecho sanitario",
-        "Procedimiento administrativo sancionador",
-        "ARCSA",
-        "ACESS",
-        "Clausura de establecimientos",
-        "Medidas provisionales de protección",
-        "Código Orgánico Administrativo",
-        "Permiso de funcionamiento sanitario"
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 180, 181, 182, 203, 204, 219, 224, 244, 245, 251, 252, 257, 259, 260"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Defensa en Sanciones Sanitarias y ARCSA",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Defensa en procedimientos sancionatorios de ARCSA, impugnación de sanciones sanitarias, levantamiento de clausura, retención y decomiso de producto, permisos de funcionamiento"
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Salud — Arts. 217, 240, 247, 254"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Resolución ARCSA-DE-2023-001-AKRG (Registro Oficial 238, 26-ene-2023) — permiso de funcionamiento sanitario"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html",
-      "name": "Notificación sanitaria de ARCSA: requisitos y plazos",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "A la tercera el trámite se cae y hay que empezar de cero. Y once categorías están exceptuadas."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Notificación sanitaria: solo dos oportunidades de corregir",
-      "description": "A la tercera el trámite se cae y hay que empezar de cero. Y once categorías están exceptuadas.",
-      "url": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html",
-      "datePublished": "2026-10-26T00:00:00-05:00",
-      "dateModified": "2026-10-26T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "sanciones ARCSA",
-        "clausura ARCSA",
-        "impugnar sanción ARCSA",
-        "medidas provisionales de protección",
-        "Código Orgánico Administrativo Art 181",
-        "caducidad potestad sancionadora",
-        "permiso de funcionamiento ARCSA 2026"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 180, 181, 182, 203, 204, 219, 224, 244, 245, 251, 252, 257, 259, 260"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Ley Orgánica de Salud — Arts. 217, 240, 247, 254"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución ARCSA-DE-2023-001-AKRG (Registro Oficial 238, 26-ene-2023) — permiso de funcionamiento sanitario"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución ARCSA-ARCSA-2026-0007-R (10-mar-2026) — tasas de permisos de funcionamiento"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Corte Constitucional del Ecuador — sentencias 591-15-EP/20, 2242-18-EP/23, 1050-19-EP/24 y 232-21-EP/25"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Sanitario",
-      "name": "Notificación sanitaria de ARCSA: requisitos y plazos"
+     "@type": "Legislation",
+     "name": "Resolución ARCSA-ARCSA-2026-0007-R (10-mar-2026) — tasas de permisos de funcionamiento"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Sanciones de ARCSA",
-          "item": "https://juristam.net/blog/sanciones-arcsa-ecuador.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Notificación sanitaria",
-          "item": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Cuánto se demora sacar la notificación sanitaria?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Los plazos de la normativa son estos: diez días término para pagar la orden de pago una vez emitida (Art. 27), diez días término para que ARCSA revise la solicitud (Arts. 28 y 29), quince días para corregir observaciones si el producto es nacional o veinte si es extranjero, y diez días más para que el técnico revise esas correcciones (Art. 30). Sin observaciones, el trámite se resuelve en los primeros diez días de revisión. Con observaciones, el tiempo real depende de cuánto tarde usted en responder, porque el reloj de la corrección es suyo. Ver el trámite paso a paso."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuántas veces puedo corregir mi solicitud?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Dos. Los Arts. 28 y 29 de la normativa técnica lo dicen con la misma fórmula para productos nacionales y extranjeros: se podrá realizar hasta dos rectificaciones a la solicitud inicial, acorde a las observaciones realizadas, caso contrario se dará de baja dicho proceso. No son dos rondas de preguntas: son el total de oportunidades del expediente. Por eso la primera respuesta a las observaciones debe resolverlas todas, no solo las más sencillas."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué pasa si no pago la orden de pago a tiempo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Se pierde el trámite. El Art. 27 dispone que una vez emitida la orden de pago el usuario dispone de diez días término para cancelar el importe, y que de lo contrario se cancelará dicha solicitud de forma definitiva del sistema y el usuario deberá iniciar un nuevo proceso para la obtención del certificado. No hay reactivación ni prórroga: se vuelve a cargar todo y se vuelve a pagar."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Mi producto necesita notificación sanitaria?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende. El Art. 137 de la Ley Orgánica de Salud la exige para alimentos procesados, aditivos alimentarios, cosméticos, productos higiénicos, nutracéuticos, homeopáticos y plaguicidas de uso doméstico e industrial, fabricados en el país o en el exterior. Pero el Art. 19 de la normativa técnica exceptúa once categorías, entre ellas los productos primarios de origen vegetal o animal no transformados, los huevos en estado natural y la miel de abeja, los granos secos salvo el arroz precocido, los frutos secos con cáscara, la panadería de venta directa que se consume en 24 horas y los alimentos elaborados en líneas certificadas con BPM. Ver quién la necesita y quién no."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Necesito una notificación por cada presentación de mi producto?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No necesariamente. El Art. 24 de la normativa técnica permite obtener una misma notificación sanitaria en seis casos: mismo producto con diferentes marcas cuando el titular lo autorice, mismo producto con diferente contenido neto, mismo producto nacional elaborado en distintas plantas del país, mismo producto extranjero elaborado en distintas plantas y países, mismo producto con envases de diferente naturaleza química con la misma forma de conservación, y productos con la misma fórmula que solo difieran en aditivos, saborizantes o colorantes sin variar más del 1% de la fórmula aprobada. Ver cuándo una sola notificación cubre varios productos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué documentos piden para un producto importado?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 34 exige siete documentos generales: la autorización del fabricante extranjero o propietario del producto que certifique al solicitante para registrar y comercializar en Ecuador, el certificado de libre venta o sanitario o de exportación del país de origen, la descripción general del proceso de producción, la descripción e interpretación del código de lote, las especificaciones físicas y químicas del envase primario, y la etiqueta original junto con el proyecto de etiqueta. Los dos primeros deben estar apostillados o autenticados por el cónsul del Ecuador en el país de origen. Y si el producto cuenta únicamente con etiqueta para comercializarse en Ecuador, no se requiere la etiqueta original."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Los documentos en otro idioma hay que traducirlos con traductor juramentado?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La normativa no lo exige. El Art. 35 dispone que los documentos técnicos y certificados legales redactados en otro idioma deben presentarse con la traducción al idioma castellano o inglés, y añade que se considerará por principio de buena fe que esa traducción es una fiel interpretación del idioma original. Lo que sí requiere formalidad consular o apostilla son la autorización del fabricante y el certificado de libre venta, por mandato del Art. 34."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto cuesta el trámite?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 26 establece que el sistema emite la orden de pago de acuerdo a la categoría que consta en el permiso de funcionamiento otorgado por la Agencia y según el tarifario vigente, de modo que el valor depende de su categoría y no es una tabla fija. La Resolución ARCSA-ARCSA-2026-0007-R, de 10 de marzo de 2026, calcula las tasas como el salario básico unificado por 2,4% y por un coeficiente según actividad y tamaño: 30 para empresa, 20 para mediana, 15 para pequeña y cero para microempresa, artesanal y organizaciones de economía popular y solidaria. Ver cuánto cuesta y de qué depende."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Tengo certificado de BPM. ¿Igual necesito notificación sanitaria?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 138 de la Ley Orgánica de Salud dispone que cuando se hubiere otorgado certificado de buenas prácticas o uno rigurosamente superior, no será exigible notificación o registro sanitario, según corresponda, ni permiso de funcionamiento, excepto cuando se trate de aquellos productos señalados en el inciso segundo del artículo anterior. En la misma línea, el Art. 19 literal k de la normativa técnica exceptúa de notificación a los alimentos procesados elaborados e inscritos en líneas de producción certificadas con BPM. Para una planta con muchos productos esa vía puede ser más económica que notificar uno por uno."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué pasa si vendo sin notificación sanitaria?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 140 de la Ley Orgánica de Salud prohíbe la importación, comercialización y expendio de productos procesados para uso y consumo humano que no cuenten con la notificación o registro sanitario previo. Y el Art. 248 sanciona el incumplimiento de los artículos 137, 140 y primer inciso del 141, entre otros, con multa de diez salarios básicos unificados, decomiso y clausura temporal o definitiva del establecimiento: con el salario básico de 2026, USD 4.820. Si ya le retuvieron mercadería por esto, vea ARCSA retuvo mi importación; si le cerraron el local, ARCSA me clausuró el local; y el cuadro completo, en la guía de sanciones de ARCSA."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Corte Constitucional del Ecuador — sentencias 591-15-EP/20, 2242-18-EP/23, 1050-19-EP/24 y 232-21-EP/25"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Sanitario",
+   "name": "Notificación sanitaria de ARCSA: requisitos y plazos"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Sanciones de ARCSA",
+     "item": "https://juristam.net/blog/sanciones-arcsa-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Notificación sanitaria",
+     "item": "https://juristam.net/blog/notificacion-sanitaria-arcsa-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cuánto se demora sacar la notificación sanitaria?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los plazos de la normativa son estos: diez días término para pagar la orden de pago una vez emitida (Art. 27), diez días término para que ARCSA revise la solicitud (Arts. 28 y 29), quince días para corregir observaciones si el producto es nacional o veinte si es extranjero, y diez días más para que el técnico revise esas correcciones (Art. 30). Sin observaciones, el trámite se resuelve en los primeros diez días de revisión. Con observaciones, el tiempo real depende de cuánto tarde usted en responder, porque el reloj de la corrección es suyo. Ver el trámite paso a paso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuántas veces puedo corregir mi solicitud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dos. Los Arts. 28 y 29 de la normativa técnica lo dicen con la misma fórmula para productos nacionales y extranjeros: se podrá realizar hasta dos rectificaciones a la solicitud inicial, acorde a las observaciones realizadas, caso contrario se dará de baja dicho proceso. No son dos rondas de preguntas: son el total de oportunidades del expediente. Por eso la primera respuesta a las observaciones debe resolverlas todas, no solo las más sencillas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si no pago la orden de pago a tiempo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Se pierde el trámite. El Art. 27 dispone que una vez emitida la orden de pago el usuario dispone de diez días término para cancelar el importe, y que de lo contrario se cancelará dicha solicitud de forma definitiva del sistema y el usuario deberá iniciar un nuevo proceso para la obtención del certificado. No hay reactivación ni prórroga: se vuelve a cargar todo y se vuelve a pagar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Mi producto necesita notificación sanitaria?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende. El Art. 137 de la Ley Orgánica de Salud la exige para alimentos procesados, aditivos alimentarios, cosméticos, productos higiénicos, nutracéuticos, homeopáticos y plaguicidas de uso doméstico e industrial, fabricados en el país o en el exterior. Pero el Art. 19 de la normativa técnica exceptúa once categorías, entre ellas los productos primarios de origen vegetal o animal no transformados, los huevos en estado natural y la miel de abeja, los granos secos salvo el arroz precocido, los frutos secos con cáscara, la panadería de venta directa que se consume en 24 horas y los alimentos elaborados en líneas certificadas con BPM. Ver quién la necesita y quién no."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Necesito una notificación por cada presentación de mi producto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No necesariamente. El Art. 24 de la normativa técnica permite obtener una misma notificación sanitaria en seis casos: mismo producto con diferentes marcas cuando el titular lo autorice, mismo producto con diferente contenido neto, mismo producto nacional elaborado en distintas plantas del país, mismo producto extranjero elaborado en distintas plantas y países, mismo producto con envases de diferente naturaleza química con la misma forma de conservación, y productos con la misma fórmula que solo difieran en aditivos, saborizantes o colorantes sin variar más del 1% de la fórmula aprobada. Ver cuándo una sola notificación cubre varios productos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué documentos piden para un producto importado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 34 exige siete documentos generales: la autorización del fabricante extranjero o propietario del producto que certifique al solicitante para registrar y comercializar en Ecuador, el certificado de libre venta o sanitario o de exportación del país de origen, la descripción general del proceso de producción, la descripción e interpretación del código de lote, las especificaciones físicas y químicas del envase primario, y la etiqueta original junto con el proyecto de etiqueta. Los dos primeros deben estar apostillados o autenticados por el cónsul del Ecuador en el país de origen. Y si el producto cuenta únicamente con etiqueta para comercializarse en Ecuador, no se requiere la etiqueta original."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Los documentos en otro idioma hay que traducirlos con traductor juramentado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La normativa no lo exige. El Art. 35 dispone que los documentos técnicos y certificados legales redactados en otro idioma deben presentarse con la traducción al idioma castellano o inglés, y añade que se considerará por principio de buena fe que esa traducción es una fiel interpretación del idioma original. Lo que sí requiere formalidad consular o apostilla son la autorización del fabricante y el certificado de libre venta, por mandato del Art. 34."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta el trámite?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 26 establece que el sistema emite la orden de pago de acuerdo a la categoría que consta en el permiso de funcionamiento otorgado por la Agencia y según el tarifario vigente, de modo que el valor depende de su categoría y no es una tabla fija. La Resolución ARCSA-ARCSA-2026-0007-R, de 10 de marzo de 2026, calcula las tasas como el salario básico unificado por 2,4% y por un coeficiente según actividad y tamaño: 30 para empresa, 20 para mediana, 15 para pequeña y cero para microempresa, artesanal y organizaciones de economía popular y solidaria. Ver cuánto cuesta y de qué depende."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Tengo certificado de BPM. ¿Igual necesito notificación sanitaria?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 138 de la Ley Orgánica de Salud dispone que cuando se hubiere otorgado certificado de buenas prácticas o uno rigurosamente superior, no será exigible notificación o registro sanitario, según corresponda, ni permiso de funcionamiento, excepto cuando se trate de aquellos productos señalados en el inciso segundo del artículo anterior. En la misma línea, el Art. 19 literal k de la normativa técnica exceptúa de notificación a los alimentos procesados elaborados e inscritos en líneas de producción certificadas con BPM. Para una planta con muchos productos esa vía puede ser más económica que notificar uno por uno."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si vendo sin notificación sanitaria?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 140 de la Ley Orgánica de Salud prohíbe la importación, comercialización y expendio de productos procesados para uso y consumo humano que no cuenten con la notificación o registro sanitario previo. Y el Art. 248 sanciona el incumplimiento de los artículos 137, 140 y primer inciso del 141, entre otros, con multa de diez salarios básicos unificados, decomiso y clausura temporal o definitiva del establecimiento: con el salario básico de 2026, USD 4.820. Si ya le retuvieron mercadería por esto, vea ARCSA retuvo mi importación; si le cerraron el local, ARCSA me clausuró el local; y el cuadro completo, en la guía de sanciones de ARCSA."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

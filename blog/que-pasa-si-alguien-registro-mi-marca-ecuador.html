@@ -36,102 +36,307 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Nulidad de registro marcario",
+    "Cancelación por falta de uso",
+    "Oposición de marca",
+    "Uso previo",
+    "Mala fe en el registro",
+    "Decisión 486 CAN",
+    "COESC"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Oposición, nulidad, cancelación por no uso, negociación y recuperación de marcas registradas por terceros",
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html",
+   "name": "Alguien registró mi marca en Ecuador: qué opciones tengo",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Alguien registró tu marca: qué puedes hacer todavía",
+   "description": "Oposición, nulidad o negociación. La vía cambia según la etapa del trámite y lo que puedas probar.",
+   "url": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html",
+   "datePublished": "2026-09-20",
+   "dateModified": "2026-09-29",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "alguien registró mi marca Ecuador",
+    "nulidad de registro marcario",
+    "cancelación por no uso",
+    "oposición de marca",
+    "uso previo",
+    "mala fe en el registro"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-rapida",
+     ".faq-answer",
+     ".callout-danger",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Nulidad de registro marcario","Cancelación por falta de uso","Oposición de marca","Uso previo","Mala fe en el registro","Decisión 486 CAN","COESC"]
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 145 (Publicación de la solicitud)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Oposición, nulidad, cancelación por no uso, negociación y recuperación de marcas registradas por terceros"
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 146 (Oposición: 30 días desde la publicación)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 147 (Legitimación para oponerse)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html",
-      "name": "Alguien registró mi marca en Ecuador: qué opciones tengo",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Alguien registró tu marca: qué puedes hacer todavía",
-      "description": "Oposición, nulidad o negociación. La vía cambia según la etapa del trámite y lo que puedas probar.",
-      "url": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html",
-      "datePublished": "2026-09-20",
-      "dateModified": "2026-09-29",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["alguien registró mi marca Ecuador","nulidad de registro marcario","cancelación por no uso","oposición de marca","uso previo","mala fe en el registro"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-rapida",".faq-answer",".callout-danger","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 145 (Publicación de la solicitud)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 146 (Oposición: 30 días desde la publicación)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 147 (Legitimación para oponerse)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 165 (Cancelación por falta de uso)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 172 (Nulidad absoluta y relativa; mala fe, 5 años)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 136 literal d) (Registro por representante o distribuidor)"},
-        {"@type": "Legislation","name": "Decisión 486 — Arts. 167 y 168 (Carga de la prueba del uso; derecho preferente)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 238 (Acción por infracción)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Tribunal de Justicia de la Comunidad Andina — conexión competitiva (Conexión competitiva)"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html#webpage"},
-      "articleSection": ["Marcas","Propiedad Intelectual","Nulidad","Uso previo"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 165 (Cancelación por falta de uso)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Alguien registró mi marca antes","item": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 172 (Nulidad absoluta y relativa; mala fe, 5 años)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Perdí la marca si otro la registró primero?","acceptedAnswer": {"@type": "Answer","text": "No necesariamente. Existen varias vías según la etapa del trámite: oposición si la solicitud sigue publicada (Art. 146, 30 días), nulidad si ya se concedió (Art. 172), cancelación por falta de uso si el titular no la usa (Art. 165), o negociación. Lo que decide en casi todas es qué uso anterior se pueda documentar."}},
-        {"@type": "Question","name": "¿Qué sirve como prueba de uso anterior?","acceptedAnswer": {"@type": "Answer","text": "Documentos con fecha: facturas de venta, publicidad, contratos, fotografías del rótulo, registros contables, publicaciones fechadas. No sirven los testimonios ni la antigüedad simplemente declarada. La fecha cierta es la que se puede contrastar."}},
-        {"@type": "Question","name": "¿Puedo cancelar un registro que nadie usa?","acceptedAnswer": {"@type": "Answer","text": "Sí. La cancelación por falta de uso (Art. 165 Decisión 486) existe precisamente para eso. Es una vía especialmente útil frente a registros oportunistas, que suelen presentarse para bloquear o negociar y nunca llegan al mercado."}},
-        {"@type": "Question","name": "¿Qué pasa si quien registró fue mi ex socio o mi distribuidor?","acceptedAnswer": {"@type": "Answer","text": "El análisis cambia y mejora. Entra la mala fe, que es causal de nulidad (Art. 172) y además está nombrada expresamente en el Art. 136 literal d) cuando quien solicitó fue un representante, un distribuidor o alguien autorizado por ti. Pero hay reloj: esa nulidad prescribe a los cinco años desde que le concedieron el registro. Se construye con contratos, correos, actas y facturas, no con el relato del conflicto."}},
-        {"@type": "Question","name": "¿Conviene contactar al que registró antes de actuar?","acceptedAnswer": {"@type": "Answer","text": "Sí, pero nunca antes de reunir y fijar la documentación propia. Avisar primero suele provocar que desaparezca evidencia todavía no asegurada. Documentar primero, comunicar después."}},
-        {"@type": "Question","name": "¿Comprar el registro es una salida razonable?","acceptedAnswer": {"@type": "Answer","text": "En muchos casos sí. Si el otro no tiene interés real en el signo, adquirir el registro o pactar una coexistencia cierra el asunto más rápido y más barato que un procedimiento. La vía formal es la transferencia de marca."}},
-        {"@type": "Question","name": "¿Puedo seguir usando mi marca mientras tanto?","acceptedAnswer": {"@type": "Answer","text": "Depende del riesgo concreto. Si el titular del registro decide actuar, el uso puede exponer a una acción por infracción. Es una decisión que conviene tomar sabiendo qué tan sólido es el derecho anterior propio."}},
-        {"@type": "Question","name": "¿Cuánto tiempo tengo para reaccionar?","acceptedAnswer": {"@type": "Answer","text": "Cada vía tiene sus propios plazos y conviene verificar el aplicable. La oposición tiene un plazo perentorio desde la publicación. Al margen del plazo formal, la demora perjudica: debilita el argumento y permite que el otro consolide su posición en el mercado."}},
-        {"@type": "Question","name": "¿Qué diferencia hay entre nulidad y cancelación?","acceptedAnswer": {"@type": "Answer","text": "La nulidad ataca un vicio al momento del registro (signo no registrable, mala fe, registro obtenido por quien no tenía derecho). La cancelación ataca un hecho posterior: que el titular no use la marca durante tres años. Y en esa vía la carga de probar el uso es de él (Art. 167), no tuya. La cancelación es a menudo la más limpia de las dos por esa sola razón. El plazo legal. Son vías distintas con requisitos distintos."}},
-        {"@type": "Question","name": "¿Qué es la nulidad por mala fe y cuándo aplica?","acceptedAnswer": {"@type": "Answer","text": "Está en el segundo párrafo del Art. 172: el registro obtenido de mala fe es nulo. Y si quien lo solicitó fue tu representante, distribuidor o alguien a quien tú autorizaste, el Art. 136 literal d) lo nombra como causal directa. Ojo con el plazo: son cinco años contados desde la concesión, no desde que te enteraste. Se acredita con la relación previa documentada (contratos, correos, actas) y es especialmente aplicable en casos de ex socios, distribuidores o empleados."}},
-        {"@type": "Question","name": "¿Puedo usar mi nombre comercial para oponerme aunque no tenga la marca registrada?","acceptedAnswer": {"@type": "Answer","text": "En ciertos casos sí, apoyado en el uso previo documentado del nombre comercial. La carga probatoria es mayor que con un registro concedido y el alcance es más limitado. Depende del caso concreto."}},
-        {"@type": "Question","name": "¿Cuánto cuesta una asesoría cuando alguien registró mi marca?","acceptedAnswer": {"@type": "Answer","text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la verificación de la etapa del trámite ajeno, el análisis de la documentación disponible y la recomendación de vía. Se descuenta del servicio completo. Las acciones por oposición, nulidad o cancelación tienen un costo desde $400 según complejidad."}}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 136 literal d) (Registro por representante o distribuidor)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Decisión 486 — Arts. 167 y 168 (Carga de la prueba del uso; derecho preferente)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 238 (Acción por infracción)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Tribunal de Justicia de la Comunidad Andina — conexión competitiva (Conexión competitiva)"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Propiedad Intelectual",
+    "Nulidad",
+    "Uso previo"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Alguien registró mi marca antes",
+     "item": "https://juristam.net/blog/que-pasa-si-alguien-registro-mi-marca-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Perdí la marca si otro la registró primero?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No necesariamente. Existen varias vías según la etapa del trámite: oposición si la solicitud sigue publicada (Art. 146, 30 días), nulidad si ya se concedió (Art. 172), cancelación por falta de uso si el titular no la usa (Art. 165), o negociación. Lo que decide en casi todas es qué uso anterior se pueda documentar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué sirve como prueba de uso anterior?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Documentos con fecha: facturas de venta, publicidad, contratos, fotografías del rótulo, registros contables, publicaciones fechadas. No sirven los testimonios ni la antigüedad simplemente declarada. La fecha cierta es la que se puede contrastar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo cancelar un registro que nadie usa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. La cancelación por falta de uso (Art. 165 Decisión 486) existe precisamente para eso. Es una vía especialmente útil frente a registros oportunistas, que suelen presentarse para bloquear o negociar y nunca llegan al mercado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si quien registró fue mi ex socio o mi distribuidor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El análisis cambia y mejora. Entra la mala fe, que es causal de nulidad (Art. 172) y además está nombrada expresamente en el Art. 136 literal d) cuando quien solicitó fue un representante, un distribuidor o alguien autorizado por ti. Pero hay reloj: esa nulidad prescribe a los cinco años desde que le concedieron el registro. Se construye con contratos, correos, actas y facturas, no con el relato del conflicto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Conviene contactar al que registró antes de actuar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, pero nunca antes de reunir y fijar la documentación propia. Avisar primero suele provocar que desaparezca evidencia todavía no asegurada. Documentar primero, comunicar después."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Comprar el registro es una salida razonable?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En muchos casos sí. Si el otro no tiene interés real en el signo, adquirir el registro o pactar una coexistencia cierra el asunto más rápido y más barato que un procedimiento. La vía formal es la transferencia de marca."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo seguir usando mi marca mientras tanto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende del riesgo concreto. Si el titular del registro decide actuar, el uso puede exponer a una acción por infracción. Es una decisión que conviene tomar sabiendo qué tan sólido es el derecho anterior propio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tiempo tengo para reaccionar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cada vía tiene sus propios plazos y conviene verificar el aplicable. La oposición tiene un plazo perentorio desde la publicación. Al margen del plazo formal, la demora perjudica: debilita el argumento y permite que el otro consolide su posición en el mercado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué diferencia hay entre nulidad y cancelación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La nulidad ataca un vicio al momento del registro (signo no registrable, mala fe, registro obtenido por quien no tenía derecho). La cancelación ataca un hecho posterior: que el titular no use la marca durante tres años. Y en esa vía la carga de probar el uso es de él (Art. 167), no tuya. La cancelación es a menudo la más limpia de las dos por esa sola razón. El plazo legal. Son vías distintas con requisitos distintos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es la nulidad por mala fe y cuándo aplica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Está en el segundo párrafo del Art. 172: el registro obtenido de mala fe es nulo. Y si quien lo solicitó fue tu representante, distribuidor o alguien a quien tú autorizaste, el Art. 136 literal d) lo nombra como causal directa. Ojo con el plazo: son cinco años contados desde la concesión, no desde que te enteraste. Se acredita con la relación previa documentada (contratos, correos, actas) y es especialmente aplicable en casos de ex socios, distribuidores o empleados."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo usar mi nombre comercial para oponerme aunque no tenga la marca registrada?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En ciertos casos sí, apoyado en el uso previo documentado del nombre comercial. La carga probatoria es mayor que con un registro concedido y el alcance es más limitado. Depende del caso concreto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta una asesoría cuando alguien registró mi marca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la verificación de la etapa del trámite ajeno, el análisis de la documentación disponible y la recomendación de vía. Se descuenta del servicio completo. Las acciones por oposición, nulidad o cancelación tienen un costo desde $400 según complejidad."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

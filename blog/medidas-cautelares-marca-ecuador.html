@@ -36,100 +36,299 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Medidas cautelares en materia de marcas",
+    "Contracautela",
+    "Infracción de marca",
+    "Requisitos de la medida cautelar",
+    "Prueba de la infracción",
+    "Decisión 486 CAN",
+    "COESC"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Medidas cautelares por infracción de marca, cese de uso, acciones por infracción y defensa marcaria",
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html",
+   "name": "Medidas cautelares por infracción de marca en Ecuador",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Medidas cautelares: parar la copia antes del juicio",
+   "description": "Se puede detener el uso sin esperar el fondo. Los tres requisitos y la garantía que te van a pedir.",
+   "url": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html",
+   "datePublished": "2026-09-20",
+   "dateModified": "2026-09-29",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "medidas cautelares marca Ecuador",
+    "cese de uso marca",
+    "caución medida cautelar",
+    "cese de uso de marca",
+    "Art. 245 Decisión 486",
+    "infracción de marca"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-rapida",
+     ".faq-answer",
+     ".callout-danger",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Medidas cautelares en materia de marcas","Contracautela","Infracción de marca","Requisitos de la medida cautelar","Prueba de la infracción","Decisión 486 CAN","COESC"]
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 238 (Acción por infracción)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Medidas cautelares por infracción de marca, cese de uso, acciones por infracción y defensa marcaria"
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 245 (Medidas cautelares)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 246 (Medidas que pueden ordenarse)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html",
-      "name": "Medidas cautelares por infracción de marca en Ecuador",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Medidas cautelares: parar la copia antes del juicio",
-      "description": "Se puede detener el uso sin esperar el fondo. Los tres requisitos y la garantía que te van a pedir.",
-      "url": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html",
-      "datePublished": "2026-09-20",
-      "dateModified": "2026-09-29",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["medidas cautelares marca Ecuador","cese de uso marca","caución medida cautelar","cese de uso de marca","Art. 245 Decisión 486","infracción de marca"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-rapida",".faq-answer",".callout-danger","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 238 (Acción por infracción)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 245 (Medidas cautelares)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 246 (Medidas que pueden ordenarse)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 243 (Criterios de indemnización de daños y perjuicios)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 244 (Prescripción de la acción por infracción)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Código Orgánico General de Procesos (COGEP) — Art. 124 (Providencias preventivas)"},
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 247 (Requisitos de la medida cautelar)"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html#webpage"},
-      "articleSection": ["Marcas","Propiedad Intelectual","Infracción","Medidas cautelares"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 243 (Criterios de indemnización de daños y perjuicios)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Medidas cautelares por infracción","item": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 244 (Prescripción de la acción por infracción)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Qué es una medida cautelar en materia de marcas?","acceptedAnswer": {"@type": "Answer","text": "Es una orden que busca detener la infracción antes de que se resuelva el fondo del asunto, porque en muchos casos el daño que causa el paso del tiempo es mayor que el del acto puntual. Las más habituales son el cese del uso, el retiro de productos de los canales y la suspensión de publicidad."}},
-        {"@type": "Question","name": "¿Qué requisitos se examinan?","acceptedAnswer": {"@type": "Answer","text": "El Art. 247 de la Decisión 486 exige tres: legitimación para actuar, existencia del derecho infringido y prueba que permita presumir razonablemente la infracción (que esperar causa un perjuicio difícil de reparar) y proporcionalidad entre lo que se pide y el daño alegado. El segundo suele ser el decisivo."}},
-        {"@type": "Question","name": "¿Qué es la contracautela?","acceptedAnswer": {"@type": "Answer","text": "Es la garantía que rinde quien solicita la medida, para responder por los perjuicios que cause si al final resulta que no correspondía. Es un costo real que hay que presupuestar desde el inicio y funciona también como filtro: obliga a evaluar con honestidad la solidez del caso."}},
-        {"@type": "Question","name": "¿Me la pueden negar por haber esperado?","acceptedAnswer": {"@type": "Answer","text": "Sí, y es la causa más frecuente de negativa. Si el titular tolera el mismo uso durante meses y recién entonces alega urgencia, el argumento se desmonta solo: quien pudo esperar seis meses puede esperar la resolución de fondo."}},
-        {"@type": "Question","name": "¿Conviene avisar al infractor antes de pedir la medida?","acceptedAnswer": {"@type": "Answer","text": "Depende, pero nunca antes de documentar. Avisar puede resolver el conflicto sin procedimiento, y también puede provocar que la evidencia (listados, publicaciones, empaques) desaparezca antes de quedar fijada. El orden seguro es notarizar primero."}},
-        {"@type": "Question","name": "¿La medida cautelar resuelve el caso?","acceptedAnswer": {"@type": "Answer","text": "No. Detiene el uso mientras se tramita, pero no declara la infracción ni concede indemnización. Esas dos cosas se discuten en el fondo, y la cuantificación del perjuicio es un análisis aparte."}},
-        {"@type": "Question","name": "¿Necesito la marca registrada para pedirla?","acceptedAnswer": {"@type": "Answer","text": "Para acreditar la existencia del derecho, que es lo que exige el Art. 247, el registro es lo que lo demuestra sin discusión. Sin registro quedan caminos apoyados en el uso previo documentado del nombre comercial, que son más exigentes y menos previsibles."}},
-        {"@type": "Question","name": "¿Qué pasa si el uso cae fuera de mis clases registradas?","acceptedAnswer": {"@type": "Answer","text": "La posición se debilita seriamente, porque tu marca protege lo que dice tu certificado y nada más. En esos casos hay que construir previamente la conexión competitiva entre los mercados, y eso cambia la estrategia completa del caso."}},
-        {"@type": "Question","name": "¿Cuánto tiempo tarda una medida cautelar en resolverse?","acceptedAnswer": {"@type": "Answer","text": "En sede administrativa ante el SENADI, la medida puede resolverse en días o semanas, precisamente porque su urgencia justifica la tramitación preferente. En sede judicial, conforme al COGEP, el trámite también es preferente pero depende de la carga del juzgado. La estrategia procesal define el foro según la urgencia."}},
-        {"@type": "Question","name": "¿Puedo pedir la cautelar si mi marca está en trámite?","acceptedAnswer": {"@type": "Answer","text": "Cuesta acreditar la existencia del derecho, porque todavía no hay título concedido. En la práctica se puede preparar la solicitud y asegurar la prueba para presentarla en cuanto el registro se conceda. Existen vías alternativas apoyadas en el uso previo, pero son menos previsibles."}},
-        {"@type": "Question","name": "¿Qué pasa si el infractor alega que el uso es anterior a mi registro?","acceptedAnswer": {"@type": "Answer","text": "Ese alegato se examina en el fondo, no impide la cautelar. Si el tercero tiene un uso previo documentado y de buena fe, puede plantear una acción de nulidad o una defensa de uso anterior. La cautelar es provisional y se revisa al resolver el fondo."}},
-        {"@type": "Question","name": "¿Cuánto cuesta una asesoría para evaluar una medida cautelar?","acceptedAnswer": {"@type": "Answer","text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la evaluación del registro, la documentación disponible y la viabilidad de la cautelar. Se descuenta del servicio completo. Las acciones por infracción tienen un costo desde $400 según complejidad, y la contracautela se presupuesta aparte."}}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Orgánico General de Procesos (COGEP) — Art. 124 (Providencias preventivas)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 247 (Requisitos de la medida cautelar)"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Propiedad Intelectual",
+    "Infracción",
+    "Medidas cautelares"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Medidas cautelares por infracción",
+     "item": "https://juristam.net/blog/medidas-cautelares-marca-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es una medida cautelar en materia de marcas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es una orden que busca detener la infracción antes de que se resuelva el fondo del asunto, porque en muchos casos el daño que causa el paso del tiempo es mayor que el del acto puntual. Las más habituales son el cese del uso, el retiro de productos de los canales y la suspensión de publicidad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué requisitos se examinan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 247 de la Decisión 486 exige tres: legitimación para actuar, existencia del derecho infringido y prueba que permita presumir razonablemente la infracción (que esperar causa un perjuicio difícil de reparar) y proporcionalidad entre lo que se pide y el daño alegado. El segundo suele ser el decisivo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es la contracautela?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es la garantía que rinde quien solicita la medida, para responder por los perjuicios que cause si al final resulta que no correspondía. Es un costo real que hay que presupuestar desde el inicio y funciona también como filtro: obliga a evaluar con honestidad la solidez del caso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Me la pueden negar por haber esperado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, y es la causa más frecuente de negativa. Si el titular tolera el mismo uso durante meses y recién entonces alega urgencia, el argumento se desmonta solo: quien pudo esperar seis meses puede esperar la resolución de fondo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Conviene avisar al infractor antes de pedir la medida?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende, pero nunca antes de documentar. Avisar puede resolver el conflicto sin procedimiento, y también puede provocar que la evidencia (listados, publicaciones, empaques) desaparezca antes de quedar fijada. El orden seguro es notarizar primero."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La medida cautelar resuelve el caso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Detiene el uso mientras se tramita, pero no declara la infracción ni concede indemnización. Esas dos cosas se discuten en el fondo, y la cuantificación del perjuicio es un análisis aparte."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Necesito la marca registrada para pedirla?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Para acreditar la existencia del derecho, que es lo que exige el Art. 247, el registro es lo que lo demuestra sin discusión. Sin registro quedan caminos apoyados en el uso previo documentado del nombre comercial, que son más exigentes y menos previsibles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si el uso cae fuera de mis clases registradas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La posición se debilita seriamente, porque tu marca protege lo que dice tu certificado y nada más. En esos casos hay que construir previamente la conexión competitiva entre los mercados, y eso cambia la estrategia completa del caso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tiempo tarda una medida cautelar en resolverse?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En sede administrativa ante el SENADI, la medida puede resolverse en días o semanas, precisamente porque su urgencia justifica la tramitación preferente. En sede judicial, conforme al COGEP, el trámite también es preferente pero depende de la carga del juzgado. La estrategia procesal define el foro según la urgencia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo pedir la cautelar si mi marca está en trámite?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cuesta acreditar la existencia del derecho, porque todavía no hay título concedido. En la práctica se puede preparar la solicitud y asegurar la prueba para presentarla en cuanto el registro se conceda. Existen vías alternativas apoyadas en el uso previo, pero son menos previsibles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si el infractor alega que el uso es anterior a mi registro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ese alegato se examina en el fondo, no impide la cautelar. Si el tercero tiene un uso previo documentado y de buena fe, puede plantear una acción de nulidad o una defensa de uso anterior. La cautelar es provisional y se revisa al resolver el fondo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta una asesoría para evaluar una medida cautelar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la evaluación del registro, la documentación disponible y la viabilidad de la cautelar. Se descuenta del servicio completo. Las acciones por infracción tienen un costo desde $400 según complejidad, y la contracautela se presupuesta aparte."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

@@ -34,95 +34,276 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Búsqueda de anterioridad",
+    "Registro de marcas en Ecuador",
+    "Clases de Niza",
+    "Conexión competitiva",
+    "Confundibilidad marcaria",
+    "Decisión 486 CAN",
+    "COESC"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Búsqueda de anterioridad y registro estratégico de marcas ante el SENADI",
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html",
+   "name": "Búsqueda de anterioridad de marca en Ecuador: por qué decide todo",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "El buscador del SENADI no te dice si hay confundibilidad",
+   "description": "Muestra registros, pero no analiza confundibilidad, que es lo que hace caer las solicitudes.",
+   "url": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html",
+   "datePublished": "2026-05-12",
+   "dateModified": "2026-09-21",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "búsqueda de anterioridad",
+    "búsqueda de antecedentes marca Ecuador",
+    "SENADI",
+    "clases de Niza",
+    "confundibilidad marcaria",
+    "conexión competitiva",
+    "principio de primer registro",
+    "estrategia marcaria"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-directa",
+     ".faq-answer",
+     "h2",
+     ".callout-danger"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Búsqueda de anterioridad","Registro de marcas en Ecuador","Clases de Niza","Conexión competitiva","Confundibilidad marcaria","Decisión 486 CAN","COESC"]
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 136 (Riesgo de confusión)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Búsqueda de anterioridad y registro estratégico de marcas ante el SENADI"
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 137 (Competencia desleal)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 150 (Distintividad adquirida)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html",
-      "name": "Búsqueda de anterioridad de marca en Ecuador: por qué decide todo",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "El buscador del SENADI no te dice si hay confundibilidad",
-      "description": "Muestra registros, pero no analiza confundibilidad, que es lo que hace caer las solicitudes.",
-      "url": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html",
-      "datePublished": "2026-05-12",
-      "dateModified": "2026-09-21",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["búsqueda de anterioridad","búsqueda de antecedentes marca Ecuador","SENADI","clases de Niza","confundibilidad marcaria","conexión competitiva","principio de primer registro","estrategia marcaria"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-directa",".faq-answer","h2",".callout-danger"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 136 (Riesgo de confusión)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 137 (Competencia desleal)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 150 (Distintividad adquirida)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 224 (Nombre comercial)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 172 (Nulidad por mala fe)"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html#webpage"},
-      "articleSection": ["Marcas","Propiedad Intelectual","SENADI","Búsqueda de anterioridad"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 224 (Nombre comercial)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Búsqueda de anterioridad de marca","item": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿La búsqueda de anterioridad es obligatoria en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "No es obligatoria por ley, pero es indispensable en la práctica. Presentar una solicitud sin búsqueda técnica previa expone la marca a una oposición predecible y a perder meses de trámite y las tasas pagadas."}},
-        {"@type": "Question","name": "¿Puedo hacer la búsqueda yo mismo en el portal del SENADI?","acceptedAnswer": {"@type": "Answer","text": "El portal del SENADI es público y gratuito. Pero el portal muestra registros, no analiza confundibilidad. La búsqueda técnica cruza similitud visual, fonética e ideológica, conexión competitiva entre clases y jurisprudencia andina. Ese análisis no lo hace el portal."}},
-        {"@type": "Question","name": "¿Cuánto cuesta una búsqueda de anterioridad con Juristam?","acceptedAnswer": {"@type": "Answer","text": "La búsqueda completa con análisis de confundibilidad se realiza dentro de la asesoría inicial de $45 (virtual) o $85 (presencial). Si decides contratar el registro completo, esos $45 se descuentan del precio final."}},
-        {"@type": "Question","name": "¿Cuánto tarda una búsqueda de anterioridad?","acceptedAnswer": {"@type": "Answer","text": "Con Juristam, entre 1 y 2 días hábiles. El resultado incluye análisis de confundibilidad en los tres planos (visual, fonético, ideológico) y evaluación de riesgo de oposición."}},
-        {"@type": "Question","name": "¿Si la búsqueda está limpia, seguro aprueban mi registro?","acceptedAnswer": {"@type": "Answer","text": "La búsqueda reduce el riesgo, pero el SENADI realiza su propio examen de registrabilidad y de confundibilidad. Puede objetar el signo por causales absolutas (arts. 135 y 136 de la Decisión 486) aunque la búsqueda no haya encontrado antecedentes similares."}},
-        {"@type": "Question","name": "¿Qué pasa si la búsqueda encuentra una marca similar a la mía?","acceptedAnswer": {"@type": "Answer","text": "Hay cuatro vías: modificar el signo, cambiar la estrategia de clases, buscar coexistencia con el titular anterior, o valorar si existe realmente riesgo de confusión aplicando los criterios del Tribunal Andino. En la asesoría evaluamos el escenario concreto."}},
-        {"@type": "Question","name": "¿La búsqueda debe hacerse solo en la clase que voy a registrar?","acceptedAnswer": {"@type": "Answer","text": "No solo. La jurisprudencia andina aplica el criterio de conexión competitiva: puede haber riesgo de confusión entre clases distintas si el consumidor atribuye los productos o servicios al mismo origen empresarial. Por eso hay que ampliar la búsqueda a clases relacionadas."}},
-        {"@type": "Question","name": "¿Sirve buscar en Google o en registros de otros países?","acceptedAnswer": {"@type": "Answer","text": "Google no reemplaza la base del SENADI: solo detecta uso público, no registros vigentes. Búsquedas internacionales (OMPI, USPTO, EUIPO) aportan contexto pero no determinan la situación en Ecuador. La referencia válida para el examen del SENADI es la base nacional."}},
-        {"@type": "Question","name": "¿Cuánto cuesta NO hacer la búsqueda de anterioridad?","acceptedAnswer": {"@type": "Answer","text": "Una solicitud que cae por una oposición predecible arrastra las tasas oficiales pagadas, el costo del proceso completo y, en el peor escenario, obliga a un rebranding. Corregir el error puede costar entre 3 y 15 veces más que la asesoría previa."}},
-        {"@type": "Question","name": "¿Puedo hacer la búsqueda después de presentar la solicitud?","acceptedAnswer": {"@type": "Answer","text": "Técnicamente sí, pero ya es tarde para modificar la clase y la fecha de presentación queda fijada. Bajo el principio de primer registro, presentar sin búsqueda es asumir un riesgo que se pudo mitigar antes de pagar tasas."}}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 172 (Nulidad por mala fe)"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Propiedad Intelectual",
+    "SENADI",
+    "Búsqueda de anterioridad"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Búsqueda de anterioridad de marca",
+     "item": "https://juristam.net/blog/busqueda-anterioridad-marca-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿La búsqueda de anterioridad es obligatoria en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No es obligatoria por ley, pero es indispensable en la práctica. Presentar una solicitud sin búsqueda técnica previa expone la marca a una oposición predecible y a perder meses de trámite y las tasas pagadas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo hacer la búsqueda yo mismo en el portal del SENADI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El portal del SENADI es público y gratuito. Pero el portal muestra registros, no analiza confundibilidad. La búsqueda técnica cruza similitud visual, fonética e ideológica, conexión competitiva entre clases y jurisprudencia andina. Ese análisis no lo hace el portal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta una búsqueda de anterioridad con Juristam?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La búsqueda completa con análisis de confundibilidad se realiza dentro de la asesoría inicial de $45 (virtual) o $85 (presencial). Si decides contratar el registro completo, esos $45 se descuentan del precio final."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tarda una búsqueda de anterioridad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Con Juristam, entre 1 y 2 días hábiles. El resultado incluye análisis de confundibilidad en los tres planos (visual, fonético, ideológico) y evaluación de riesgo de oposición."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Si la búsqueda está limpia, seguro aprueban mi registro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La búsqueda reduce el riesgo, pero el SENADI realiza su propio examen de registrabilidad y de confundibilidad. Puede objetar el signo por causales absolutas (arts. 135 y 136 de la Decisión 486) aunque la búsqueda no haya encontrado antecedentes similares."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si la búsqueda encuentra una marca similar a la mía?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hay cuatro vías: modificar el signo, cambiar la estrategia de clases, buscar coexistencia con el titular anterior, o valorar si existe realmente riesgo de confusión aplicando los criterios del Tribunal Andino. En la asesoría evaluamos el escenario concreto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La búsqueda debe hacerse solo en la clase que voy a registrar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No solo. La jurisprudencia andina aplica el criterio de conexión competitiva: puede haber riesgo de confusión entre clases distintas si el consumidor atribuye los productos o servicios al mismo origen empresarial. Por eso hay que ampliar la búsqueda a clases relacionadas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Sirve buscar en Google o en registros de otros países?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google no reemplaza la base del SENADI: solo detecta uso público, no registros vigentes. Búsquedas internacionales (OMPI, USPTO, EUIPO) aportan contexto pero no determinan la situación en Ecuador. La referencia válida para el examen del SENADI es la base nacional."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta NO hacer la búsqueda de anterioridad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Una solicitud que cae por una oposición predecible arrastra las tasas oficiales pagadas, el costo del proceso completo y, en el peor escenario, obliga a un rebranding. Corregir el error puede costar entre 3 y 15 veces más que la asesoría previa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo hacer la búsqueda después de presentar la solicitud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Técnicamente sí, pero ya es tarde para modificar la clase y la fecha de presentación queda fijada. Bajo el principio de primer registro, presentar sin búsqueda es asumir un riesgo que se pudo mitigar antes de pagar tasas."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

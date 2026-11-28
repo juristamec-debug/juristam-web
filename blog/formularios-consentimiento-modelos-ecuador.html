@@ -36,99 +36,288 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Formularios de consentimiento",
+    "Redacción legal médica",
+    "Cláusulas de consentimiento",
+    "Modelos por tipo de procedimiento",
+    "Acuerdo Ministerial 5316"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Diseño de formularios de consentimiento por procedimiento, auditoría de formularios existentes, redacción de cláusulas específicas y capacitación en uso"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html",
+   "name": "Formularios de consentimiento informado en Ecuador: modelos y errores",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Consentimiento informado: el FORM.024 y sus 14 campos",
+   "description": "Los cinco bloques estructurales, las diez cláusulas indispensables, las siete que debilitan el documento y los errores de redacción más comunes.",
+   "url": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html",
+   "datePublished": "2026-10-04",
+   "dateModified": "2026-10-04",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "formularios consentimiento Ecuador",
+    "modelo consentimiento informado",
+    "cláusulas consentimiento",
+    "redacción consentimiento médico",
+    "errores formulario consentimiento"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-rapida",
+     ".faq-answer",
+     ".callout-danger",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Formularios de consentimiento","Redacción legal médica","Cláusulas de consentimiento","Modelos por tipo de procedimiento","Acuerdo Ministerial 5316"]
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Salud — Art. 7"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Diseño de formularios de consentimiento por procedimiento, auditoría de formularios existentes, redacción de cláusulas específicas y capacitación en uso"
+     "@type": "Legislation",
+     "name": "Ley de Derechos y Amparo del Paciente (Ley 77, RO Supl. 626, 3-II-1995) — Arts. 5, 6 y 7"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Acuerdo Ministerial 5316 (Consentimiento informado en práctica asistencial)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html",
-      "name": "Formularios de consentimiento informado en Ecuador: modelos y errores",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Consentimiento informado: el FORM.024 y sus 14 campos",
-      "description": "Los cinco bloques estructurales, las diez cláusulas indispensables, las siete que debilitan el documento y los errores de redacción más comunes.",
-      "url": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html",
-      "datePublished": "2026-10-04",
-      "dateModified": "2026-10-04",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["formularios consentimiento Ecuador","modelo consentimiento informado","cláusulas consentimiento","redacción consentimiento médico","errores formulario consentimiento"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-rapida",".faq-answer",".callout-danger","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Ley Orgánica de Salud — Art. 7"},
-        {"@type": "Legislation","name": "Ley de Derechos y Amparo del Paciente (Ley 77, RO Supl. 626, 3-II-1995) — Arts. 5, 6 y 7"},
-        {"@type": "Legislation","name": "Acuerdo Ministerial 5316 (Consentimiento informado en práctica asistencial)"},
-        {"@type": "Legislation","name": "Código Civil del Ecuador — Art. 28 (representación legal)"},
-        {"@type": "Legislation","name": "Corte Constitucional del Ecuador — Sentencias 2951-17-EP/21 y 96-21-JP/25"},
-        {"@type": "Legislation","name": "Acuerdo Ministerial 5316 — FORM.024 de la Historia Clínica Única"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html#webpage"},
-      "articleSection": ["Derecho Médico","Consentimiento Informado","Formularios"]
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador — Art. 28 (representación legal)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Derecho Médico","item": "https://juristam.net/blog/derecho-medico-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Consentimiento informado","item": "https://juristam.net/blog/consentimiento-informado-ecuador.html"},
-        {"@type": "ListItem","position": 5,"name": "Formularios y modelos","item": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Corte Constitucional del Ecuador — Sentencias 2951-17-EP/21 y 96-21-JP/25"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Qué debe tener un formulario de consentimiento informado válido?","acceptedAnswer": {"@type": "Answer","text": "Cinco bloques: identificación del procedimiento, información sobre riesgos específicos, alternativas terapéuticas, consecuencias del rechazo, y declaración y firma del paciente. Cada bloque tiene contenidos mínimos que deben estar presentes para que el formulario resista un análisis judicial."}},
-        {"@type": "Question","name": "¿Puedo usar un mismo formulario para varios procedimientos?","acceptedAnswer": {"@type": "Answer","text": "No es recomendable. Un formulario genérico que sirve para varios procedimientos no describe los riesgos específicos del acto médico concreto. La Sentencia 96-21-JP/25 de la Corte Constitucional precisó que informar de manera ininteligible vulnera el derecho del paciente igual que no informar, y el formulario oficial FORM.024 exige describir riesgos frecuentes, riesgos poco frecuentes graves y los riesgos propios de ese paciente: un formulario genérico no puede cumplir con eso."}},
-        {"@type": "Question","name": "¿Cuántas cláusulas debe tener un formulario de consentimiento?","acceptedAnswer": {"@type": "Answer","text": "No hay un número exacto, pero un formulario completo debe incluir al menos diez cláusulas indispensables: identificación del procedimiento, descripción en lenguaje comprensible, riesgos frecuentes, riesgos graves aunque infrecuentes, alternativas terapéuticas, consecuencias de no someterse al procedimiento, posibilidad de retirar el consentimiento, autorización para procedimientos adicionales si surgen, autorización para el tratamiento de datos, y declaración de comprensión del paciente."}},
-        {"@type": "Question","name": "¿Qué cláusulas debilitan un formulario de consentimiento?","acceptedAnswer": {"@type": "Answer","text": "Siete cláusulas típicas que debilitan: exención total de responsabilidad, uso de términos técnicos sin explicación, remisión a un documento externo, aceptación presunta por silencio, autorización genérica para cualquier procedimiento, renuncia al derecho de reclamar, y firma sin constancia de comprensión. Cada una de estas cláusulas puede invalidar el documento o restarle fuerza probatoria."}},
-        {"@type": "Question","name": "¿En qué idioma debe estar el formulario?","acceptedAnswer": {"@type": "Answer","text": "En español, que es el idioma oficial del Ecuador. Si el paciente no habla español como lengua materna y no comprende adecuadamente el contenido, se debe facilitar un traductor o intérprete, y dejar constancia en la historia clínica. En el caso de pacientes que hablan lenguas ancestrales, se debe coordinar con personal capacitado conforme a la normativa sanitaria."}},
-        {"@type": "Question","name": "¿Puedo usar formularios descargados de internet?","acceptedAnswer": {"@type": "Answer","text": "No es recomendable. Los formularios descargados suelen estar redactados para otros sistemas jurídicos, no cumplen con el Acuerdo Ministerial 5316, o no describen los riesgos específicos de su procedimiento. El formulario debe ser específico para el procedimiento y adaptado al sistema jurídico ecuatoriano."}},
-        {"@type": "Question","name": "¿Cómo se firma el formulario?","acceptedAnswer": {"@type": "Answer","text": "El formulario debe estar firmado por el médico que brinda la información y por el paciente (o su representante legal). La firma debe incluir nombre, número de cédula, fecha y hora. En procedimientos de mayor complejidad conviene incluir testigos. La firma debe realizarse después de que el paciente haya comprendido la información, no antes."}},
-        {"@type": "Question","name": "¿Se puede firmar el formulario el mismo día de la cirugía?","acceptedAnswer": {"@type": "Answer","text": "No es recomendable. El Acuerdo Ministerial 5316 exige antelación suficiente. La firma debe realizarse con tiempo para que el paciente pueda leer el documento, preguntar y reflexionar. Firmar minutos antes de entrar a quirófano debilita significativamente la validez del consentimiento, porque no hay evidencia de que el paciente tuvo oportunidad real de comprender."}},
-        {"@type": "Question","name": "¿Qué hago si el formulario actual no describe los riesgos específicos?","acceptedAnswer": {"@type": "Answer","text": "Debe rediseñarse. Un formulario que solo menciona 'riesgos de la cirugía' no cumple con el requisito de información específica. Cada formulario debe describir los riesgos propios del procedimiento concreto, distinguir riesgos frecuentes de raros y explicar en lenguaje comprensible las consecuencias de cada uno. El desarrollo completo está en el artículo de sub-pilar sobre consentimiento informado."}},
-        {"@type": "Question","name": "¿Cómo se adapta el formulario a telemedicina?","acceptedAnswer": {"@type": "Answer","text": "El formulario para telemedicina debe incluir los mismos bloques, más elementos específicos de la modalidad: identificación de la plataforma, canal utilizado, mecanismo de verificación de identidad, y mecanismo de firma electrónica o aceptación verificable. Ver el análisis específico en consentimiento informado en telemedicina."}},
-        {"@type": "Question","name": "¿Cada cuánto conviene revisar los formularios?","acceptedAnswer": {"@type": "Answer","text": "Anualmente, o cuando cambie la normativa aplicable, el procedimiento, o el estándar de la especialidad. La Corte Nacional y la Corte Constitucional actualizan criterios periódicamente y los formularios deben reflejar esos cambios. También conviene revisar después de cualquier incidente o reclamación."}},
-        {"@type": "Question","name": "¿Cuánto cuesta la revisión o el diseño de formularios?","acceptedAnswer": {"@type": "Answer","text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la revisión de sus formularios actuales y la identificación de vacíos frente al Acuerdo Ministerial 5316. El diseño completo de un sistema de formularios específicos por procedimiento tiene un costo desde $350. Se descuenta la asesoría del servicio completo."}}
-      ]
+     "@type": "Legislation",
+     "name": "Acuerdo Ministerial 5316 — FORM.024 de la Historia Clínica Única"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Derecho Médico",
+    "Consentimiento Informado",
+    "Formularios"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Médico",
+     "item": "https://juristam.net/blog/derecho-medico-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Consentimiento informado",
+     "item": "https://juristam.net/blog/consentimiento-informado-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Formularios y modelos",
+     "item": "https://juristam.net/blog/formularios-consentimiento-modelos-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué debe tener un formulario de consentimiento informado válido?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cinco bloques: identificación del procedimiento, información sobre riesgos específicos, alternativas terapéuticas, consecuencias del rechazo, y declaración y firma del paciente. Cada bloque tiene contenidos mínimos que deben estar presentes para que el formulario resista un análisis judicial."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo usar un mismo formulario para varios procedimientos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No es recomendable. Un formulario genérico que sirve para varios procedimientos no describe los riesgos específicos del acto médico concreto. La Sentencia 96-21-JP/25 de la Corte Constitucional precisó que informar de manera ininteligible vulnera el derecho del paciente igual que no informar, y el formulario oficial FORM.024 exige describir riesgos frecuentes, riesgos poco frecuentes graves y los riesgos propios de ese paciente: un formulario genérico no puede cumplir con eso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuántas cláusulas debe tener un formulario de consentimiento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No hay un número exacto, pero un formulario completo debe incluir al menos diez cláusulas indispensables: identificación del procedimiento, descripción en lenguaje comprensible, riesgos frecuentes, riesgos graves aunque infrecuentes, alternativas terapéuticas, consecuencias de no someterse al procedimiento, posibilidad de retirar el consentimiento, autorización para procedimientos adicionales si surgen, autorización para el tratamiento de datos, y declaración de comprensión del paciente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué cláusulas debilitan un formulario de consentimiento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Siete cláusulas típicas que debilitan: exención total de responsabilidad, uso de términos técnicos sin explicación, remisión a un documento externo, aceptación presunta por silencio, autorización genérica para cualquier procedimiento, renuncia al derecho de reclamar, y firma sin constancia de comprensión. Cada una de estas cláusulas puede invalidar el documento o restarle fuerza probatoria."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿En qué idioma debe estar el formulario?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En español, que es el idioma oficial del Ecuador. Si el paciente no habla español como lengua materna y no comprende adecuadamente el contenido, se debe facilitar un traductor o intérprete, y dejar constancia en la historia clínica. En el caso de pacientes que hablan lenguas ancestrales, se debe coordinar con personal capacitado conforme a la normativa sanitaria."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo usar formularios descargados de internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No es recomendable. Los formularios descargados suelen estar redactados para otros sistemas jurídicos, no cumplen con el Acuerdo Ministerial 5316, o no describen los riesgos específicos de su procedimiento. El formulario debe ser específico para el procedimiento y adaptado al sistema jurídico ecuatoriano."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se firma el formulario?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El formulario debe estar firmado por el médico que brinda la información y por el paciente (o su representante legal). La firma debe incluir nombre, número de cédula, fecha y hora. En procedimientos de mayor complejidad conviene incluir testigos. La firma debe realizarse después de que el paciente haya comprendido la información, no antes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Se puede firmar el formulario el mismo día de la cirugía?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No es recomendable. El Acuerdo Ministerial 5316 exige antelación suficiente. La firma debe realizarse con tiempo para que el paciente pueda leer el documento, preguntar y reflexionar. Firmar minutos antes de entrar a quirófano debilita significativamente la validez del consentimiento, porque no hay evidencia de que el paciente tuvo oportunidad real de comprender."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué hago si el formulario actual no describe los riesgos específicos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Debe rediseñarse. Un formulario que solo menciona 'riesgos de la cirugía' no cumple con el requisito de información específica. Cada formulario debe describir los riesgos propios del procedimiento concreto, distinguir riesgos frecuentes de raros y explicar en lenguaje comprensible las consecuencias de cada uno. El desarrollo completo está en el artículo de sub-pilar sobre consentimiento informado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se adapta el formulario a telemedicina?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El formulario para telemedicina debe incluir los mismos bloques, más elementos específicos de la modalidad: identificación de la plataforma, canal utilizado, mecanismo de verificación de identidad, y mecanismo de firma electrónica o aceptación verificable. Ver el análisis específico en consentimiento informado en telemedicina."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cada cuánto conviene revisar los formularios?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Anualmente, o cuando cambie la normativa aplicable, el procedimiento, o el estándar de la especialidad. La Corte Nacional y la Corte Constitucional actualizan criterios periódicamente y los formularios deben reflejar esos cambios. También conviene revisar después de cualquier incidente o reclamación."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta la revisión o el diseño de formularios?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la revisión de sus formularios actuales y la identificación de vacíos frente al Acuerdo Ministerial 5316. El diseño completo de un sistema de formularios específicos por procedimiento tiene un costo desde $350. Se descuenta la asesoría del servicio completo."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

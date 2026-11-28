@@ -36,251 +36,266 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Derecho sanitario",
+    "Procedimiento administrativo sancionador",
+    "ARCSA",
+    "ACESS",
+    "Clausura de establecimientos",
+    "Medidas provisionales de protección",
+    "Código Orgánico Administrativo",
+    "Permiso de funcionamiento sanitario"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Defensa en Sanciones Sanitarias y ARCSA",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Defensa en procedimientos sancionatorios de ARCSA, impugnación de sanciones sanitarias, levantamiento de clausura, retención y decomiso de producto, permisos de funcionamiento"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html",
+   "name": "Impugnar una sanción de ARCSA: el plazo es de 10 días",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "Solo caben dos recursos y los resuelve la máxima autoridad. Pasado el término, la multa queda en firme."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Impugnar una sanción de ARCSA: el plazo es de 10 días",
+   "description": "Solo caben dos recursos y los resuelve la máxima autoridad. Pasado el término, la multa queda en firme.",
+   "url": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html",
+   "datePublished": "2026-10-25T00:00:00-05:00",
+   "dateModified": "2026-10-25T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "sanciones ARCSA",
+    "clausura ARCSA",
+    "impugnar sanción ARCSA",
+    "medidas provisionales de protección",
+    "Código Orgánico Administrativo Art 181",
+    "caducidad potestad sancionadora",
+    "permiso de funcionamiento ARCSA 2026"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Derecho sanitario",
-        "Procedimiento administrativo sancionador",
-        "ARCSA",
-        "ACESS",
-        "Clausura de establecimientos",
-        "Medidas provisionales de protección",
-        "Código Orgánico Administrativo",
-        "Permiso de funcionamiento sanitario"
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 180, 181, 182, 203, 204, 219, 224, 244, 245, 251, 252, 257, 259, 260"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Defensa en Sanciones Sanitarias y ARCSA",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Defensa en procedimientos sancionatorios de ARCSA, impugnación de sanciones sanitarias, levantamiento de clausura, retención y decomiso de producto, permisos de funcionamiento"
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Salud — Arts. 217, 240, 247, 254"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Resolución ARCSA-DE-2023-001-AKRG (Registro Oficial 238, 26-ene-2023) — permiso de funcionamiento sanitario"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html",
-      "name": "Impugnar una sanción de ARCSA: el plazo es de 10 días",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "Solo caben dos recursos y los resuelve la máxima autoridad. Pasado el término, la multa queda en firme."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Impugnar una sanción de ARCSA: el plazo es de 10 días",
-      "description": "Solo caben dos recursos y los resuelve la máxima autoridad. Pasado el término, la multa queda en firme.",
-      "url": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html",
-      "datePublished": "2026-10-25T00:00:00-05:00",
-      "dateModified": "2026-10-25T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "sanciones ARCSA",
-        "clausura ARCSA",
-        "impugnar sanción ARCSA",
-        "medidas provisionales de protección",
-        "Código Orgánico Administrativo Art 181",
-        "caducidad potestad sancionadora",
-        "permiso de funcionamiento ARCSA 2026"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 180, 181, 182, 203, 204, 219, 224, 244, 245, 251, 252, 257, 259, 260"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Ley Orgánica de Salud — Arts. 217, 240, 247, 254"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución ARCSA-DE-2023-001-AKRG (Registro Oficial 238, 26-ene-2023) — permiso de funcionamiento sanitario"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución ARCSA-ARCSA-2026-0007-R (10-mar-2026) — tasas de permisos de funcionamiento"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Corte Constitucional del Ecuador — sentencias 591-15-EP/20, 2242-18-EP/23, 1050-19-EP/24 y 232-21-EP/25"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Sanitario",
-      "name": "Impugnar una sanción de ARCSA: el plazo es de 10 días"
+     "@type": "Legislation",
+     "name": "Resolución ARCSA-ARCSA-2026-0007-R (10-mar-2026) — tasas de permisos de funcionamiento"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Sanciones de ARCSA",
-          "item": "https://juristam.net/blog/sanciones-arcsa-ecuador.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Impugnar una sanción",
-          "item": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Cuántos días tengo para impugnar una sanción de ARCSA?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Diez días de término, es decir días hábiles, contados desde la notificación del acto administrativo. Lo fija el Art. 224 del Código Orgánico Administrativo para el recurso de apelación. Pero hay un plazo anterior y más corto: el Art. 229 da solo tres días de término para pedir que se suspenda la ejecución de la sanción, y sin ese pedido la multa se cobra y la clausura sigue aunque usted esté apelando. Ver el plazo de tres días del Art. 229."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué recursos existen contra una resolución de ARCSA?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Solo dos, y los enumera el Art. 219 del COA: el recurso de apelación y el recurso extraordinario de revisión. Los resuelve la máxima autoridad administrativa de la institución que expidió el acto impugnado, y se interponen ante el mismo órgano que lo dictó. El propio artículo agrega que el acto expedido por la máxima autoridad solo puede ser impugnado en vía judicial, de modo que ahí termina la vía administrativa. El cuadro completo de las sanciones y de quién las firma está en la guía de sanciones de ARCSA."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Si apelo, ¿me pueden subir la multa?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. El Art. 223 del COA dispone que la resolución de la impugnación, en ningún caso, podrá agravar la situación inicial de la persona interesada. Apelar no puede aumentarle la multa ni convertir una clausura temporal en definitiva. Lo que sí puede pasar es que la apelación se declare inadmisible si no cumple los requisitos de interposición, según el Art. 230, o que se confirme la sanción. El riesgo es perder el tiempo y el costo del trámite, no terminar peor de lo que estaba."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Apelar suspende la multa o la clausura?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No por sí sola. El Art. 229 establece que los actos administrativos regulares se presumen legítimos y deben ejecutarse luego de su notificación, y que la interposición de cualquier recurso administrativo o judicial no suspende la ejecución del acto impugnado, salvo que la persona interesada lo solicite dentro del término de tres días. Para que proceda deben concurrir circunstancias tasadas, entre ellas que la ejecución pueda causar perjuicios de imposible o difícil reparación. Y la falta de resolución expresa a ese pedido se entiende como negativa tácita, de la cual no cabe recurso alguno."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Se me pasaron los diez días. ¿Perdí todo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No necesariamente, pero la puerta se estrecha mucho. El Art. 218 dispone que el acto causa estado cuando feneció el plazo para apelar y no se ejerció el derecho, y que sobre el acto que causó estado cabe únicamente, en vía administrativa, el recurso extraordinario de revisión o la revisión de oficio. Ese recurso solo procede por las cinco causales tasadas del Art. 232, con plazo de un año para la causal de error de hecho y de veinte días de término en los demás casos. Además queda la vía judicial. Ver el extraordinario de revisión."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué tiene que decir el escrito de apelación?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 220 del COA fija siete requisitos mínimos: identificación completa del impugnante, narración de los hechos debidamente clasificados y numerados, anuncio de los medios de prueba, fundamentos de derecho expuestos con claridad y precisión, el órgano ante el que se sustanció el procedimiento, la determinación del acto que se impugna y las firmas del impugnante y del defensor. Si falta alguno, el Art. 221 concede cinco días para completarlo y, si no se hace, se considera desistimiento. Ver los siete requisitos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo agregar argumentos después de presentar el recurso?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No los de fondo. El Art. 221 permite completar o aclarar el escrito en cinco días cuando falta un requisito formal, pero cierra con una frase terminante: en ningún caso se modificará el fundamento y la pretensión planteada. Lo que sí contempla el Código son los hechos nuevos o documentos no recogidos en el expediente originario que se aporten con la impugnación: el Art. 225 dispone que se pongan a disposición de las personas interesadas para que en un término de cinco días formulen alegaciones. Por eso el primer escrito fija el perímetro de todo el caso."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo pedir que se anule todo el procedimiento?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, y se hace dentro del mismo recurso. El Art. 226 permite alegar en la apelación la nulidad del procedimiento o la nulidad del acto administrativo. El Art. 227 obliga a la administración a declarar la nulidad, de oficio o a petición de parte, desde el momento en que se produjo y a costa del servidor que la provoque, pero solo si la causa que la provoca tiene influencia en la decisión del proceso. Y el Art. 228 precisa que si se declara nulo el acto y hacen falta actuaciones adicionales, los servidores que intervinieron en su expedición no pueden intervenir en la ejecución de esa resolución."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿En cuánto tiempo me deben resolver la apelación?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 230 fija un plazo máximo de un mes para resolver y notificar, contado desde la fecha de interposición. Para el recurso extraordinario de revisión, el Art. 234 establece el mismo plazo de un mes desde la admisión, con una diferencia importante: si la administración no se pronuncia expresamente, se entiende desestimado, y el término para impugnar en la vía judicial se cuenta desde esa resolución o desestimación. Si la demora es de ARCSA en el procedimiento mismo, conviene revisar antes si la potestad ya caducó: ver los tres relojes de la caducidad."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Y si quiero ir directo al juez?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Se puede, pero tiene consecuencias. El Art. 218 del COA dispone que el acto causa estado cuando se ha interpuesto acción contenciosa administrativa respecto del acto de que se trate, de manera que ir a juicio cierra la instancia administrativa. Los plazos judiciales los fija el Art. 306 del COGEP: para la acción subjetiva o de plena jurisdicción, noventa días de término desde el día siguiente a la notificación del acto impugnado; para la objetiva o de anulación por exceso de poder, tres años desde el día siguiente a su expedición. Si lo que hay detrás es una clausura todavía viva, antes conviene revisar si la medida ya quedó sin efecto, porque eso se resuelve sin juicio."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Corte Constitucional del Ecuador — sentencias 591-15-EP/20, 2242-18-EP/23, 1050-19-EP/24 y 232-21-EP/25"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Sanitario",
+   "name": "Impugnar una sanción de ARCSA: el plazo es de 10 días"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Sanciones de ARCSA",
+     "item": "https://juristam.net/blog/sanciones-arcsa-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Impugnar una sanción",
+     "item": "https://juristam.net/blog/impugnar-sancion-arcsa-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cuántos días tengo para impugnar una sanción de ARCSA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Diez días de término, es decir días hábiles, contados desde la notificación del acto administrativo. Lo fija el Art. 224 del Código Orgánico Administrativo para el recurso de apelación. Pero hay un plazo anterior y más corto: el Art. 229 da solo tres días de término para pedir que se suspenda la ejecución de la sanción, y sin ese pedido la multa se cobra y la clausura sigue aunque usted esté apelando. Ver el plazo de tres días del Art. 229."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué recursos existen contra una resolución de ARCSA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Solo dos, y los enumera el Art. 219 del COA: el recurso de apelación y el recurso extraordinario de revisión. Los resuelve la máxima autoridad administrativa de la institución que expidió el acto impugnado, y se interponen ante el mismo órgano que lo dictó. El propio artículo agrega que el acto expedido por la máxima autoridad solo puede ser impugnado en vía judicial, de modo que ahí termina la vía administrativa. El cuadro completo de las sanciones y de quién las firma está en la guía de sanciones de ARCSA."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Si apelo, ¿me pueden subir la multa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El Art. 223 del COA dispone que la resolución de la impugnación, en ningún caso, podrá agravar la situación inicial de la persona interesada. Apelar no puede aumentarle la multa ni convertir una clausura temporal en definitiva. Lo que sí puede pasar es que la apelación se declare inadmisible si no cumple los requisitos de interposición, según el Art. 230, o que se confirme la sanción. El riesgo es perder el tiempo y el costo del trámite, no terminar peor de lo que estaba."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Apelar suspende la multa o la clausura?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No por sí sola. El Art. 229 establece que los actos administrativos regulares se presumen legítimos y deben ejecutarse luego de su notificación, y que la interposición de cualquier recurso administrativo o judicial no suspende la ejecución del acto impugnado, salvo que la persona interesada lo solicite dentro del término de tres días. Para que proceda deben concurrir circunstancias tasadas, entre ellas que la ejecución pueda causar perjuicios de imposible o difícil reparación. Y la falta de resolución expresa a ese pedido se entiende como negativa tácita, de la cual no cabe recurso alguno."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Se me pasaron los diez días. ¿Perdí todo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No necesariamente, pero la puerta se estrecha mucho. El Art. 218 dispone que el acto causa estado cuando feneció el plazo para apelar y no se ejerció el derecho, y que sobre el acto que causó estado cabe únicamente, en vía administrativa, el recurso extraordinario de revisión o la revisión de oficio. Ese recurso solo procede por las cinco causales tasadas del Art. 232, con plazo de un año para la causal de error de hecho y de veinte días de término en los demás casos. Además queda la vía judicial. Ver el extraordinario de revisión."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué tiene que decir el escrito de apelación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 220 del COA fija siete requisitos mínimos: identificación completa del impugnante, narración de los hechos debidamente clasificados y numerados, anuncio de los medios de prueba, fundamentos de derecho expuestos con claridad y precisión, el órgano ante el que se sustanció el procedimiento, la determinación del acto que se impugna y las firmas del impugnante y del defensor. Si falta alguno, el Art. 221 concede cinco días para completarlo y, si no se hace, se considera desistimiento. Ver los siete requisitos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo agregar argumentos después de presentar el recurso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No los de fondo. El Art. 221 permite completar o aclarar el escrito en cinco días cuando falta un requisito formal, pero cierra con una frase terminante: en ningún caso se modificará el fundamento y la pretensión planteada. Lo que sí contempla el Código son los hechos nuevos o documentos no recogidos en el expediente originario que se aporten con la impugnación: el Art. 225 dispone que se pongan a disposición de las personas interesadas para que en un término de cinco días formulen alegaciones. Por eso el primer escrito fija el perímetro de todo el caso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo pedir que se anule todo el procedimiento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, y se hace dentro del mismo recurso. El Art. 226 permite alegar en la apelación la nulidad del procedimiento o la nulidad del acto administrativo. El Art. 227 obliga a la administración a declarar la nulidad, de oficio o a petición de parte, desde el momento en que se produjo y a costa del servidor que la provoque, pero solo si la causa que la provoca tiene influencia en la decisión del proceso. Y el Art. 228 precisa que si se declara nulo el acto y hacen falta actuaciones adicionales, los servidores que intervinieron en su expedición no pueden intervenir en la ejecución de esa resolución."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿En cuánto tiempo me deben resolver la apelación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 230 fija un plazo máximo de un mes para resolver y notificar, contado desde la fecha de interposición. Para el recurso extraordinario de revisión, el Art. 234 establece el mismo plazo de un mes desde la admisión, con una diferencia importante: si la administración no se pronuncia expresamente, se entiende desestimado, y el término para impugnar en la vía judicial se cuenta desde esa resolución o desestimación. Si la demora es de ARCSA en el procedimiento mismo, conviene revisar antes si la potestad ya caducó: ver los tres relojes de la caducidad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Y si quiero ir directo al juez?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Se puede, pero tiene consecuencias. El Art. 218 del COA dispone que el acto causa estado cuando se ha interpuesto acción contenciosa administrativa respecto del acto de que se trate, de manera que ir a juicio cierra la instancia administrativa. Los plazos judiciales los fija el Art. 306 del COGEP: para la acción subjetiva o de plena jurisdicción, noventa días de término desde el día siguiente a la notificación del acto impugnado; para la objetiva o de anulación por exceso de poder, tres años desde el día siguiente a su expedición. Si lo que hay detrás es una clausura todavía viva, antes conviene revisar si la medida ya quedó sin efecto, porque eso se resuelve sin juicio."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

@@ -34,174 +34,373 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "telephone": "+593994859814",
-      "address": {"@type":"PostalAddress","addressLocality":"Guayaquil","addressCountry":"EC"},
-      "knowsAbout": [
-        "Derecho laboral en Ecuador",
-        "Desahucio del trabajador",
-        "Terminación por mutuo acuerdo",
-        "Despido intempestivo",
-        "Acta de finiquito",
-        "Liquidación de haberes",
-        "Sistema Único de Trabajo SUT",
-        "Código del Trabajo Ecuador"
-      ],
-      "sameAs": [
-        "https://www.facebook.com/juristam",
-        "https://www.instagram.com/juristam",
-        "https://www.linkedin.com/company/juristam"
-      ]
-    },
-    {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice-laboral",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "provider": {"@id":"https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "serviceType": "Asesoría y patrocinio laboral para trabajadores en Ecuador",
-      "serviceOutput": {"@type":"Thing","name":"Salida laboral documentada y acta de finiquito revisada"},
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Servicios laborales",
-        "itemListElement": [
-          {"@type":"Offer","name":"Asesoría inicial laboral (virtual)","price":"45","priceCurrency":"USD"},
-          {"@type":"Offer","name":"Asesoría inicial laboral (presencial en Guayaquil)","price":"85","priceCurrency":"USD"},
-          {"@type":"Offer","name":"Patrocinio extrajudicial de salida laboral","description":"Notificación, cálculo, revisión del acta de finiquito y firma con reserva. El valor se define tras revisar los documentos."}
-        ]
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html",
-      "name": "Renuncia, desahucio o mutuo acuerdo en Ecuador: cuál te conviene",
-      "isPartOf": {"@type":"WebSite","@id":"https://juristam.net/#website","url":"https://juristam.net","name":"Juristam"},
-      "about": {"@type":"Thing","name":"Terminación de la relación laboral en Ecuador"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Renunciar, desahucio o mutuo acuerdo: no pagan igual",
-      "description": "Las tres formas de salir voluntariamente de un trabajo en Ecuador no pagan lo mismo. Qué te corresponde en cada una, cómo se notifica el desahucio y qué revisar antes de firmar el finiquito.",
-      "datePublished": "2026-08-23",
-      "dateModified": "2026-08-23",
-      "url": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html",
-      "author": {
-        "@type": "Person",
-        "@id": "https://juristam.net/#abogado-juristam",
-        "name": "Juristam",
-        "jobTitle": "Abogado Laboral",
-        "worksFor": {"@id":"https://juristam.net/#organization"}
-      },
-      "publisher": {"@id":"https://juristam.net/#organization"},
-      "keywords": [
-        "renuncia o desahucio Ecuador",
-        "desahucio del trabajador",
-        "bonificación por desahucio 25%",
-        "mutuo acuerdo laboral Ecuador",
-        "acta de finiquito SUT",
-        "liquidación laboral Ecuador",
-        "firmar finiquito con reserva",
-        "Código del Trabajo Ecuador",
-        "abogado laboral Ecuador"
-      ],
-      "speakable": {"@type":"SpeakableSpecification","cssSelector":[".tldr",".respuesta-directa",".faq-answer","h2"]},
-      "about": [
-        {"@type":"Thing","name":"Desahucio del trabajador"},
-        {"@type":"Thing","name":"Renuncia voluntaria"},
-        {"@type":"Thing","name":"Terminación por mutuo acuerdo"},
-        {"@type":"Thing","name":"Bonificación por desahucio"},
-        {"@type":"Thing","name":"Acta de finiquito"},
-        {"@type":"Thing","name":"Remuneración y primacía de la realidad"}
-      ],
-      "mentions": [
-        {"@type":"Legislation","name":"Código del Trabajo del Ecuador (Artículos 169 numeral 2, 184, 185 y 188)","legislationIdentifier":"Código del Trabajo Arts. 169 num. 2, 184, 185 y 188"},
-        {"@type":"Legislation","name":"Ley Orgánica para la Justicia Laboral y Reconocimiento del Trabajo en el Hogar (2015)","legislationIdentifier":"Ley de Justicia Laboral 2015"},
-        {"@type":"Organization","name":"Ministerio del Trabajo del Ecuador"}
-      ],
-      "mainEntityOfPage": {"@id":"https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#webpage"},
-      "audience": {"@type":"Audience","audienceType":"Trabajadores en relación de dependencia en Ecuador que van a salir de su empleo"},
-      "articleSection": ["Laboral","Trabajadores","Finiquito"],
-      "potentialAction": {
-        "@type": "ContactAction",
-        "target": {"@type":"EntryPoint","urlTemplate":"https://wa.me/593994859814?text=Hola%2C+voy+a+salir+de+mi+trabajo+y+quiero+revisar+mi+liquidaci%C3%B3n"},
-        "name": "Consultar una salida laboral"
-      }
-    },
-    {
-      "@type": "HowTo",
-      "@id": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#howto",
-      "name": "Cómo notificar el desahucio del trabajador en Ecuador",
-      "description": "Pasos para comunicar el desahucio al empleador y llegar al finiquito con la liquidación correcta.",
-      "inLanguage": "es-EC",
-      "totalTime": "P15D",
-      "step": [
-        {"@type":"HowToStep","position":1,"name":"Calcular la fecha de cese",
-         "text":"El desahucio exige un aviso previo de al menos 15 días. Se cuenta hacia atrás desde la fecha en que quieres dejar de trabajar para saber cuándo, a más tardar, hay que notificar.",
-         "url":"https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-1"},
-        {"@type":"HowToStep","position":2,"name":"Identificar al destinatario correcto",
-         "text":"La comunicación se dirige al representante legal o apoderado vigente de la empresa, con copia a Talento Humano y al jefe directo. Conviene verificar quién ostenta hoy la representación, porque suele haber cambios.",
-         "url":"https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-2"},
-        {"@type":"HowToStep","position":3,"name":"Redactar la notificación",
-         "text":"El escrito debe expresar la voluntad de dar por terminada la relación por desahucio, indicar la fecha de cese y dejar constancia de los rubros que se esperan liquidados, sin renunciar a ningún derecho.",
-         "url":"https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-3"},
-        {"@type":"HowToStep","position":4,"name":"Notificar directamente al empleador y guardar la prueba",
-         "text":"Desde la reforma de 2015 el desahucio del trabajador se comunica directamente al empleador, por escrito con acuse de recibido o por medios electrónicos con confirmación de recepción. La prueba de recepción es lo que fija la fecha.",
-         "url":"https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-4"},
-        {"@type":"HowToStep","position":5,"name":"Preparar tu propio cálculo antes del finiquito",
-         "text":"Antes de recibir la liquidación conviene tener el cálculo propio de bonificación, vacaciones no gozadas, proporcionales y cualquier diferencia, para poder contrastarlo.",
-         "url":"https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-5"},
-        {"@type":"HowToStep","position":6,"name":"Revisar el acta de finiquito antes de firmar",
-         "text":"El acta se registra en el Sistema Único de Trabajo dentro de los 15 días siguientes al cese. Se revisa rubro por rubro y, si hay diferencias, se firma dejando constancia de la reserva.",
-         "url":"https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-6"}
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type":"ListItem","position":1,"name":"Inicio","item":"https://juristam.net"},
-        {"@type":"ListItem","position":2,"name":"Blog legal","item":"https://juristam.net/blog/"},
-        {"@type":"ListItem","position":3,"name":"Derecho Laboral","item":"https://juristam.net/blog/derecho-laboral-trabajadores-ecuador.html"},
-        {"@type":"ListItem","position":4,"name":"Renuncia, desahucio o mutuo acuerdo","item":"https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html"}
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type":"Question","name":"¿Cuál es la diferencia entre renuncia y desahucio en Ecuador?",
-         "acceptedAnswer":{"@type":"Answer","text":"La renuncia simple es la manifestación de voluntad de dejar el trabajo y, por sí sola, no genera bonificación. El desahucio es un aviso formal de terminación con un preaviso mínimo de 15 días que sí da derecho a la bonificación equivalente al 25% de la última remuneración mensual por cada año de servicio. En la práctica muchas salidas se tramitan como renuncia cuando podían tramitarse como desahucio, y el trabajador pierde esa bonificación."}},
-        {"@type":"Question","name":"¿A quién se notifica el desahucio del trabajador?",
-         "acceptedAnswer":{"@type":"Answer","text":"Directamente al empleador. Desde la reforma introducida por la Ley de Justicia Laboral de 2015, el desahucio del trabajador se comunica por escrito al empleador con acuse de recibido, o por medios electrónicos con confirmación de recepción. Ya no se presenta una solicitud ante el Inspector del Trabajo: esa era la práctica anterior a la reforma y sigue apareciendo en muchas páginas desactualizadas. El Ministerio interviene después, para el registro del acta de finiquito."}},
-        {"@type":"Question","name":"¿Cuánto es la bonificación por desahucio?",
-         "acceptedAnswer":{"@type":"Answer","text":"Equivale al 25% de la última remuneración mensual por cada año completo de servicio. Dos variables la mueven mucho: cuál es la remuneración que se toma como base y cuántos años de servicio se reconocen. Cuando el sueldo real incluye rubros fijos que no constan en el contrato, o cuando existe antigüedad reconocida de otra empresa del grupo, la diferencia entre el cálculo automático y el correcto puede ser de miles de dólares."}},
-        {"@type":"Question","name":"¿El mutuo acuerdo da derecho a bonificación?",
-         "acceptedAnswer":{"@type":"Answer","text":"Sí, la terminación por mutuo acuerdo también contempla la bonificación del 25% por año de servicio, y además es mejorable: las partes pueden pactar condiciones superiores a las legales. Esa es su principal ventaja frente al desahucio. Su desventaja es que requiere que la empresa acepte, y no siempre lo hace o no en los tiempos que el trabajador necesita."}},
-        {"@type":"Question","name":"¿Qué pasa si mi sueldo real es mayor que el del contrato?",
-         "acceptedAnswer":{"@type":"Answer","text":"Si recibes rubros fijos y permanentes que no figuran en el contrato, existe un argumento para que se los considere parte de la remuneración por primacía de la realidad. Eso impacta la bonificación, los décimos, los fondos de reserva y los aportes al IESS. La discusión suele girar en torno a si el rubro es realmente variable o si en los hechos operaba como sueldo fijo."}},
-        {"@type":"Question","name":"¿Me cuentan la antigüedad si trabajé antes en otra empresa del mismo grupo?",
-         "acceptedAnswer":{"@type":"Answer","text":"Depende de lo que se haya pactado y documentado. Cuando la carta oferta o el contrato reconocen expresamente la antigüedad anterior, o cuando la empresa la reconoció en certificados, cálculos de vacaciones o comunicaciones internas, existe una base sólida para exigir que se compute completa. Sin ese respaldo documental, la empresa suele liquidar solo por el tiempo en el país."}},
-        {"@type":"Question","name":"¿Qué es firmar el finiquito con reserva?",
-         "acceptedAnswer":{"@type":"Answer","text":"Es firmar el acta dejando constancia expresa de que no aceptas los valores como liquidación total y que te reservas el derecho a reclamar las diferencias. Permite cobrar lo que la empresa reconoce sin renunciar a lo que falta. Firmar sin reserva, en cambio, puede dificultar mucho un reclamo posterior."}},
-        {"@type":"Question","name":"¿En cuánto tiempo debe registrarse el acta de finiquito?",
-         "acceptedAnswer":{"@type":"Answer","text":"Dentro de los 15 días siguientes a la terminación de la relación laboral, en el Sistema Único de Trabajo del Ministerio del Trabajo. El acta debe ser pormenorizada: debe detallar cada rubro y no limitarse a un valor total."}},
-        {"@type":"Question","name":"¿La empresa puede obligarme a renunciar?",
-         "acceptedAnswer":{"@type":"Answer","text":"No. Es frecuente que se encuadre una salida como decisión personal del trabajador mediante correos o conversaciones, porque la renuncia es la vía más barata para la empresa. Nada te obliga a firmar una renuncia si tu intención es desahuciar o negociar un mutuo acuerdo, y conviene dejar tu propia postura por escrito desde el primer mensaje."}},
-        {"@type":"Question","name":"¿Debo revisar mi liquidación aunque la salida sea en buenos términos?",
-         "acceptedAnswer":{"@type":"Answer","text":"Sí. La mayoría de las diferencias no vienen de mala fe sino del cálculo automático: el sistema liquida con la base del contrato y con el tiempo registrado en el país. Si tu caso tiene rubros fijos fuera del rol o antigüedad reconocida de otra empresa, ese cálculo automático te dejará por debajo aunque la relación haya terminado bien."}}
-      ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "knowsAbout": [
+    "Derecho laboral en Ecuador",
+    "Desahucio del trabajador",
+    "Terminación por mutuo acuerdo",
+    "Despido intempestivo",
+    "Acta de finiquito",
+    "Liquidación de haberes",
+    "Sistema Único de Trabajo SUT",
+    "Código del Trabajo Ecuador"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice-laboral",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "serviceType": "Asesoría y patrocinio laboral para trabajadores en Ecuador",
+   "serviceOutput": {
+    "@type": "Thing",
+    "name": "Salida laboral documentada y acta de finiquito revisada"
+   },
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios laborales",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "name": "Asesoría inicial laboral (virtual)",
+      "price": "45",
+      "priceCurrency": "USD"
+     },
+     {
+      "@type": "Offer",
+      "name": "Asesoría inicial laboral (presencial en Guayaquil)",
+      "price": "85",
+      "priceCurrency": "USD"
+     },
+     {
+      "@type": "Offer",
+      "name": "Patrocinio extrajudicial de salida laboral",
+      "description": "Notificación, cálculo, revisión del acta de finiquito y firma con reserva. El valor se define tras revisar los documentos."
+     }
+    ]
+   },
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html",
+   "name": "Renuncia, desahucio o mutuo acuerdo en Ecuador: cuál te conviene",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://juristam.net/#website",
+    "url": "https://juristam.net",
+    "name": "Juristam"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Terminación de la relación laboral en Ecuador"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Renunciar, desahucio o mutuo acuerdo: no pagan igual",
+   "description": "Las tres formas de salir voluntariamente de un trabajo en Ecuador no pagan lo mismo. Qué te corresponde en cada una, cómo se notifica el desahucio y qué revisar antes de firmar el finiquito.",
+   "datePublished": "2026-08-23",
+   "dateModified": "2026-08-23",
+   "url": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html",
+   "author": {
+    "@type": "Person",
+    "@id": "https://juristam.net/#abogado-juristam",
+    "name": "Juristam",
+    "jobTitle": "Abogado Laboral",
+    "worksFor": {
+     "@id": "https://juristam.net/#organization"
     }
-  ]
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "renuncia o desahucio Ecuador",
+    "desahucio del trabajador",
+    "bonificación por desahucio 25%",
+    "mutuo acuerdo laboral Ecuador",
+    "acta de finiquito SUT",
+    "liquidación laboral Ecuador",
+    "firmar finiquito con reserva",
+    "Código del Trabajo Ecuador",
+    "abogado laboral Ecuador"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-directa",
+     ".faq-answer",
+     "h2"
+    ]
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Desahucio del trabajador"
+    },
+    {
+     "@type": "Thing",
+     "name": "Renuncia voluntaria"
+    },
+    {
+     "@type": "Thing",
+     "name": "Terminación por mutuo acuerdo"
+    },
+    {
+     "@type": "Thing",
+     "name": "Bonificación por desahucio"
+    },
+    {
+     "@type": "Thing",
+     "name": "Acta de finiquito"
+    },
+    {
+     "@type": "Thing",
+     "name": "Remuneración y primacía de la realidad"
+    }
+   ],
+   "mentions": [
+    {
+     "@type": "Legislation",
+     "name": "Código del Trabajo del Ecuador (Artículos 169 numeral 2, 184, 185 y 188)",
+     "legislationIdentifier": "Código del Trabajo Arts. 169 num. 2, 184, 185 y 188"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Ley Orgánica para la Justicia Laboral y Reconocimiento del Trabajo en el Hogar (2015)",
+     "legislationIdentifier": "Ley de Justicia Laboral 2015"
+    },
+    {
+     "@type": "Organization",
+     "name": "Ministerio del Trabajo del Ecuador"
+    }
+   ],
+   "mainEntityOfPage": {
+    "@id": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#webpage"
+   },
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "Trabajadores en relación de dependencia en Ecuador que van a salir de su empleo"
+   },
+   "articleSection": [
+    "Laboral",
+    "Trabajadores",
+    "Finiquito"
+   ],
+   "potentialAction": {
+    "@type": "ContactAction",
+    "target": {
+     "@type": "EntryPoint",
+     "urlTemplate": "https://wa.me/593994859814?text=Hola%2C+voy+a+salir+de+mi+trabajo+y+quiero+revisar+mi+liquidaci%C3%B3n"
+    },
+    "name": "Consultar una salida laboral"
+   }
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#howto",
+   "name": "Cómo notificar el desahucio del trabajador en Ecuador",
+   "description": "Pasos para comunicar el desahucio al empleador y llegar al finiquito con la liquidación correcta.",
+   "inLanguage": "es-EC",
+   "totalTime": "P15D",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Calcular la fecha de cese",
+     "text": "El desahucio exige un aviso previo de al menos 15 días. Se cuenta hacia atrás desde la fecha en que quieres dejar de trabajar para saber cuándo, a más tardar, hay que notificar.",
+     "url": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Identificar al destinatario correcto",
+     "text": "La comunicación se dirige al representante legal o apoderado vigente de la empresa, con copia a Talento Humano y al jefe directo. Conviene verificar quién ostenta hoy la representación, porque suele haber cambios.",
+     "url": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Redactar la notificación",
+     "text": "El escrito debe expresar la voluntad de dar por terminada la relación por desahucio, indicar la fecha de cese y dejar constancia de los rubros que se esperan liquidados, sin renunciar a ningún derecho.",
+     "url": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Notificar directamente al empleador y guardar la prueba",
+     "text": "Desde la reforma de 2015 el desahucio del trabajador se comunica directamente al empleador, por escrito con acuse de recibido o por medios electrónicos con confirmación de recepción. La prueba de recepción es lo que fija la fecha.",
+     "url": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Preparar tu propio cálculo antes del finiquito",
+     "text": "Antes de recibir la liquidación conviene tener el cálculo propio de bonificación, vacaciones no gozadas, proporcionales y cualquier diferencia, para poder contrastarlo.",
+     "url": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Revisar el acta de finiquito antes de firmar",
+     "text": "El acta se registra en el Sistema Único de Trabajo dentro de los 15 días siguientes al cese. Se revisa rubro por rubro y, si hay diferencias, se firma dejando constancia de la reserva.",
+     "url": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html#paso-6"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Laboral",
+     "item": "https://juristam.net/blog/derecho-laboral-trabajadores-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Renuncia, desahucio o mutuo acuerdo",
+     "item": "https://juristam.net/blog/renuncia-desahucio-mutuo-acuerdo-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cuál es la diferencia entre renuncia y desahucio en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La renuncia simple es la manifestación de voluntad de dejar el trabajo y, por sí sola, no genera bonificación. El desahucio es un aviso formal de terminación con un preaviso mínimo de 15 días que sí da derecho a la bonificación equivalente al 25% de la última remuneración mensual por cada año de servicio. En la práctica muchas salidas se tramitan como renuncia cuando podían tramitarse como desahucio, y el trabajador pierde esa bonificación."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿A quién se notifica el desahucio del trabajador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Directamente al empleador. Desde la reforma introducida por la Ley de Justicia Laboral de 2015, el desahucio del trabajador se comunica por escrito al empleador con acuse de recibido, o por medios electrónicos con confirmación de recepción. Ya no se presenta una solicitud ante el Inspector del Trabajo: esa era la práctica anterior a la reforma y sigue apareciendo en muchas páginas desactualizadas. El Ministerio interviene después, para el registro del acta de finiquito."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto es la bonificación por desahucio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Equivale al 25% de la última remuneración mensual por cada año completo de servicio. Dos variables la mueven mucho: cuál es la remuneración que se toma como base y cuántos años de servicio se reconocen. Cuando el sueldo real incluye rubros fijos que no constan en el contrato, o cuando existe antigüedad reconocida de otra empresa del grupo, la diferencia entre el cálculo automático y el correcto puede ser de miles de dólares."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El mutuo acuerdo da derecho a bonificación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, la terminación por mutuo acuerdo también contempla la bonificación del 25% por año de servicio, y además es mejorable: las partes pueden pactar condiciones superiores a las legales. Esa es su principal ventaja frente al desahucio. Su desventaja es que requiere que la empresa acepte, y no siempre lo hace o no en los tiempos que el trabajador necesita."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si mi sueldo real es mayor que el del contrato?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si recibes rubros fijos y permanentes que no figuran en el contrato, existe un argumento para que se los considere parte de la remuneración por primacía de la realidad. Eso impacta la bonificación, los décimos, los fondos de reserva y los aportes al IESS. La discusión suele girar en torno a si el rubro es realmente variable o si en los hechos operaba como sueldo fijo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Me cuentan la antigüedad si trabajé antes en otra empresa del mismo grupo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de lo que se haya pactado y documentado. Cuando la carta oferta o el contrato reconocen expresamente la antigüedad anterior, o cuando la empresa la reconoció en certificados, cálculos de vacaciones o comunicaciones internas, existe una base sólida para exigir que se compute completa. Sin ese respaldo documental, la empresa suele liquidar solo por el tiempo en el país."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es firmar el finiquito con reserva?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es firmar el acta dejando constancia expresa de que no aceptas los valores como liquidación total y que te reservas el derecho a reclamar las diferencias. Permite cobrar lo que la empresa reconoce sin renunciar a lo que falta. Firmar sin reserva, en cambio, puede dificultar mucho un reclamo posterior."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿En cuánto tiempo debe registrarse el acta de finiquito?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dentro de los 15 días siguientes a la terminación de la relación laboral, en el Sistema Único de Trabajo del Ministerio del Trabajo. El acta debe ser pormenorizada: debe detallar cada rubro y no limitarse a un valor total."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La empresa puede obligarme a renunciar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Es frecuente que se encuadre una salida como decisión personal del trabajador mediante correos o conversaciones, porque la renuncia es la vía más barata para la empresa. Nada te obliga a firmar una renuncia si tu intención es desahuciar o negociar un mutuo acuerdo, y conviene dejar tu propia postura por escrito desde el primer mensaje."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Debo revisar mi liquidación aunque la salida sea en buenos términos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. La mayoría de las diferencias no vienen de mala fe sino del cálculo automático: el sistema liquida con la base del contrato y con el tiempo registrado en el país. Si tu caso tiene rubros fijos fuera del rol o antigüedad reconocida de otra empresa, ese cálculo automático te dejará por debajo aunque la relación haya terminado bien."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

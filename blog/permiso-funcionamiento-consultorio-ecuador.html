@@ -34,258 +34,275 @@
 <meta name="twitter:image" content="https://juristam.net/assets/img/juristam-og-1200.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Permiso de funcionamiento de establecimientos de salud",
+    "ACESS",
+    "Ley Orgánica de Salud",
+    "Tipología de establecimientos de salud",
+    "Responsable técnico de servicios de salud",
+    "Clausura de establecimientos de salud",
+    "Procedimiento administrativo sancionador",
+    "Código Orgánico Administrativo"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Permisos de funcionamiento y defensa sanitaria de establecimientos de salud",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Obtención y renovación del permiso de funcionamiento de establecimientos de salud ante la ACESS, revisión de tipología, regularización del responsable técnico, defensa frente a multas y clausuras sanitarias, peticiones de suspensión del acto administrativo y recursos conforme al Código Orgánico Administrativo"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html",
+   "name": "Permiso del consultorio: no lo da ARCSA, y su falta no cierra",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "Operar sin él son cinco SBU de multa, no clausura. Pero hay cinco obligaciones que sí pueden cerrarte."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "El permiso del consultorio lo da la ACESS, no ARCSA",
+   "description": "Operar sin él son cinco SBU de multa, no clausura. Pero hay cinco obligaciones que sí pueden cerrarte.",
+   "url": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html",
+   "datePublished": "2026-11-01T00:00:00-05:00",
+   "dateModified": "2026-11-01T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "permiso de funcionamiento consultorio Ecuador",
+    "ACESS permiso de funcionamiento",
+    "permiso funcionamiento clínica Ecuador",
+    "ACESS o ARCSA consultorio médico",
+    "clausura consultorio Ecuador",
+    "responsable técnico establecimiento de salud",
+    "multa sin permiso de funcionamiento salud",
+    "requisitos permiso ACESS 2026"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Permiso de funcionamiento de establecimientos de salud",
-        "ACESS",
-        "Ley Orgánica de Salud",
-        "Tipología de establecimientos de salud",
-        "Responsable técnico de servicios de salud",
-        "Clausura de establecimientos de salud",
-        "Procedimiento administrativo sancionador",
-        "Código Orgánico Administrativo"
-      ]
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Salud — Arts. 104, 121, 130, 177, 180, 185, 186, 192, 217, 218, 219, 221, 239, 240, 242, 247, 254 y 256"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Permisos de funcionamiento y defensa sanitaria de establecimientos de salud",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Obtención y renovación del permiso de funcionamiento de establecimientos de salud ante la ACESS, revisión de tipología, regularización del responsable técnico, defensa frente a multas y clausuras sanitarias, peticiones de suspensión del acto administrativo y recursos conforme al Código Orgánico Administrativo"
+     "@type": "Legislation",
+     "name": "Decreto Ejecutivo 703, Suplemento del Registro Oficial 534 de 1 de julio de 2015 — Art. 3 numeral 4 (creación y atribuciones de la ACESS)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Acuerdo Ministerial 00030-2020 — Reglamento para establecer la tipología de los establecimientos de salud del Sistema Nacional de Salud"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html",
-      "name": "Permiso del consultorio: no lo da ARCSA, y su falta no cierra",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "Operar sin él son cinco SBU de multa, no clausura. Pero hay cinco obligaciones que sí pueden cerrarte."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "El permiso del consultorio lo da la ACESS, no ARCSA",
-      "description": "Operar sin él son cinco SBU de multa, no clausura. Pero hay cinco obligaciones que sí pueden cerrarte.",
-      "url": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html",
-      "datePublished": "2026-11-01T00:00:00-05:00",
-      "dateModified": "2026-11-01T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "permiso de funcionamiento consultorio Ecuador",
-        "ACESS permiso de funcionamiento",
-        "permiso funcionamiento clínica Ecuador",
-        "ACESS o ARCSA consultorio médico",
-        "clausura consultorio Ecuador",
-        "responsable técnico establecimiento de salud",
-        "multa sin permiso de funcionamiento salud",
-        "requisitos permiso ACESS 2026"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Ley Orgánica de Salud — Arts. 104, 121, 130, 177, 180, 185, 186, 192, 217, 218, 219, 221, 239, 240, 242, 247, 254 y 256"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Decreto Ejecutivo 703, Suplemento del Registro Oficial 534 de 1 de julio de 2015 — Art. 3 numeral 4 (creación y atribuciones de la ACESS)"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Acuerdo Ministerial 00030-2020 — Reglamento para establecer la tipología de los establecimientos de salud del Sistema Nacional de Salud"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución ACESS-ACESS-2025-0050-R de 31 de diciembre de 2025 — tarifas de permisos de funcionamiento"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Constitución de la República del Ecuador — Art. 76 numeral 3 y numeral 7 letras h) y l)"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 70, 105, 224, 229, 248 y 253"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Sanitario",
-      "name": "Permiso del consultorio: no lo da ARCSA, y su falta no cierra"
+     "@type": "Legislation",
+     "name": "Resolución ACESS-ACESS-2025-0050-R de 31 de diciembre de 2025 — tarifas de permisos de funcionamiento"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Derecho Sanitario",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Permiso de funcionamiento del consultorio",
-          "item": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html"
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Constitución de la República del Ecuador — Art. 76 numeral 3 y numeral 7 letras h) y l)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Quién emite el permiso de funcionamiento de un consultorio: ARCSA o ACESS?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La ACESS. El Art. 3 numeral 4 del Decreto Ejecutivo 703, publicado en el Suplemento del Registro Oficial 534 de 1 de julio de 2015, le atribuye expresamente otorgar, suspender, cancelar y restituir los permisos de funcionamiento de los servicios de salud públicos, privados y comunitarios. ARCSA controla productos de uso y consumo humano: medicamentos, alimentos procesados, cosméticos, dispositivos médicos y notificaciones sanitarias. Un consultorio que además maneja medicamentos o dispositivos puede quedar bajo los dos regímenes a la vez, por materias distintas, pero el permiso de funcionamiento del establecimiento de salud es de la ACESS."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Me pueden clausurar el consultorio por no tener el permiso de funcionamiento?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 254 de la Ley Orgánica de Salud sanciona el incumplimiento del Art. 130 —el del permiso— con multa de cinco salarios básicos unificados, y nada más: con el SBU de 2026 en USD 482, son USD 2.410. Ese artículo no asigna clausura a esa infracción, y el legislador sí la asignó expresamente en otros artículos del mismo catálogo, como los Arts. 242, 247 y 256, que dicen literalmente «y clausura temporal o definitiva del establecimiento». El Art. 76 numeral 3 de la Constitución prohíbe aplicar una sanción no prevista. De modo que si le clausuraron, lo primero es verificar en el acto cuál es la infracción realmente imputada, porque si es la del permiso, la sanción no calza."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Entonces, ¿qué sí puede cerrarme el consultorio?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cinco obligaciones de la Ley Orgánica de Salud, y ninguna es el permiso. Funcionar sin responsable técnico profesional de la salud, del Art. 185, que el Art. 256 sanciona con clausura temporal o definitiva y sin multa de acompañamiento: es la única infracción del catálogo cuya única sanción es cerrar. Negar la atención de emergencia o exigir pago o trámite previo, del Art. 186. No proveer dispositivos de control de radiación al personal expuesto, del Art. 121. No instalar sistemas de tratamiento de aguas contaminadas y residuos tóxicos, del Art. 104. Y ofrecer medicinas o terapias alternativas sin títulos registrados o sin permiso, del Art. 192. Las cuatro últimas van por el Art. 247: diez SBU, es decir USD 4.820, más clausura."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto dura el permiso y desde cuándo se cuenta?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 130 de la Ley Orgánica de Salud dispone que el permiso de funcionamiento tendrá vigencia de un año calendario, y el trámite oficial de la ACESS indica un año calendario desde la fecha de emisión. Es una diferencia que importa: no son doce meses corridos contados libremente, y muchos establecimientos operan vencidos sin saberlo porque asumieron lo segundo. Conviene verificar la fecha exacta en el certificado y agendar la renovación con holgura, porque el trámite incluye inspección."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué documentos piden para el permiso?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El trámite es totalmente en línea por la plataforma ACESS en línea y pide ocho: RUC activo del establecimiento o del servicio; el Unicódigo del RÚES otorgado por la autoridad sanitaria nacional; el registro del título de cada profesional de la salud en la SENESCYT o su equivalente y ante la autoridad sanitaria; la cartera de servicios presentada durante la inspección in situ, en el formato de la ACESS y firmada por el responsable técnico; la nómina de profesionales; el documento que acredite la designación del responsable técnico; el comprobante de pago, exigible solo a establecimientos privados; y los demás documentos que la autoridad sanitaria requiera. Los dos que más atascan el trámite son el Unicódigo, porque es un trámite previo y distinto, y la designación del responsable técnico."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Me aceptaron la solicitud y no pagué a tiempo. ¿Qué pasa?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Es la trampa de calendario del trámite. Una vez aceptada la solicitud, los establecimientos privados tienen cinco días hábiles para pagar la orden, y el pago tardío anula la solicitud: hay que ingresar una nueva y pagar de nuevo. No hay subsanación del plazo, así que conviene descargar la orden el mismo día en que la solicitud se acepta y pagarla de inmediato, por Banco del Pacífico o por la plataforma de pagos habilitada."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto cuesta el permiso?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende de la tipología y del nivel de atención del establecimiento, y solo pagan los establecimientos privados. Las tarifas se publican en el portal de la ACESS, constan en la Resolución ACESS-ACESS-2025-0050-R de 31 de diciembre de 2025 y se ajustan cada año en función del salario básico unificado, que para 2026 es de USD 482. Por eso conviene verificar el valor en la fuente antes de presupuestar en lugar de usar una cifra del año anterior."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Quién tiene competencia para sancionarme?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 217 de la Ley Orgánica de Salud atribuye la jurisdicción para conocer, juzgar e imponer las sanciones de esa ley al Ministro de Salud Pública, al Director General de Salud, a los directores provinciales de salud y a los comisarios de salud; y el Art. 218 exige que los comisarios de salud sean doctores en jurisprudencia o abogados con mínimo tres años de ejercicio profesional. Como esa ley es de 2006 y la ACESS se creó en 2015 con sus propias atribuciones, la cadena de competencia de un acto sancionador en esta materia hay que leerla y no suponerla. Y usted tiene una herramienta expresa para exigirlo: el Art. 248 numeral 3 del Código Orgánico Administrativo obliga a que la notificación indique la autoridad competente para imponer la sanción y la norma que atribuye tal competencia."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Un paciente puso una queja. ¿Eso puede terminar en expediente?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. El Art. 221 de la Ley Orgánica de Salud dispone que las autoridades de salud actuarán de oficio, por denuncia o informe para conocer y sancionar las infracciones de esa ley, y que las denuncias se presentarán en forma verbal o por escrito. Por eso conviene que la historia clínica, los consentimientos informados y los registros del establecimiento estén en orden desde antes de que exista una queja, porque son la prueba con la que después se contradice lo que se afirme en el expediente, por el Art. 76 numeral 7 letra h) de la Constitución."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Ya me cerraron. ¿Qué presento primero?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La petición de suspensión del Art. 229 del Código Orgánico Administrativo, dentro del término de tres días desde la notificación, que se resuelve en término igual y contra cuya negativa —expresa o tácita— no cabe recurso alguno. Es un escrito distinto y anterior a la apelación de fondo, que tiene diez días por el Art. 224. En un establecimiento de salud ese escrito tiene que acreditar dos cosas, porque el artículo obliga a la administración a ponderar también el interés público: que el riesgo sanitario ya fue corregido, y que mantener el servicio cerrado perjudica a los pacientes en tratamiento. Y si corrigió, hay que acreditarlo en el expediente para activar las reducciones del Art. 253."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 70, 105, 224, 229, 248 y 253"
     }
-  ]
-}</script>
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Sanitario",
+   "name": "Permiso del consultorio: no lo da ARCSA, y su falta no cierra"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Sanitario",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Permiso de funcionamiento del consultorio",
+     "item": "https://juristam.net/blog/permiso-funcionamiento-consultorio-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Quién emite el permiso de funcionamiento de un consultorio: ARCSA o ACESS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La ACESS. El Art. 3 numeral 4 del Decreto Ejecutivo 703, publicado en el Suplemento del Registro Oficial 534 de 1 de julio de 2015, le atribuye expresamente otorgar, suspender, cancelar y restituir los permisos de funcionamiento de los servicios de salud públicos, privados y comunitarios. ARCSA controla productos de uso y consumo humano: medicamentos, alimentos procesados, cosméticos, dispositivos médicos y notificaciones sanitarias. Un consultorio que además maneja medicamentos o dispositivos puede quedar bajo los dos regímenes a la vez, por materias distintas, pero el permiso de funcionamiento del establecimiento de salud es de la ACESS."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Me pueden clausurar el consultorio por no tener el permiso de funcionamiento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 254 de la Ley Orgánica de Salud sanciona el incumplimiento del Art. 130 —el del permiso— con multa de cinco salarios básicos unificados, y nada más: con el SBU de 2026 en USD 482, son USD 2.410. Ese artículo no asigna clausura a esa infracción, y el legislador sí la asignó expresamente en otros artículos del mismo catálogo, como los Arts. 242, 247 y 256, que dicen literalmente «y clausura temporal o definitiva del establecimiento». El Art. 76 numeral 3 de la Constitución prohíbe aplicar una sanción no prevista. De modo que si le clausuraron, lo primero es verificar en el acto cuál es la infracción realmente imputada, porque si es la del permiso, la sanción no calza."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Entonces, ¿qué sí puede cerrarme el consultorio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cinco obligaciones de la Ley Orgánica de Salud, y ninguna es el permiso. Funcionar sin responsable técnico profesional de la salud, del Art. 185, que el Art. 256 sanciona con clausura temporal o definitiva y sin multa de acompañamiento: es la única infracción del catálogo cuya única sanción es cerrar. Negar la atención de emergencia o exigir pago o trámite previo, del Art. 186. No proveer dispositivos de control de radiación al personal expuesto, del Art. 121. No instalar sistemas de tratamiento de aguas contaminadas y residuos tóxicos, del Art. 104. Y ofrecer medicinas o terapias alternativas sin títulos registrados o sin permiso, del Art. 192. Las cuatro últimas van por el Art. 247: diez SBU, es decir USD 4.820, más clausura."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto dura el permiso y desde cuándo se cuenta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 130 de la Ley Orgánica de Salud dispone que el permiso de funcionamiento tendrá vigencia de un año calendario, y el trámite oficial de la ACESS indica un año calendario desde la fecha de emisión. Es una diferencia que importa: no son doce meses corridos contados libremente, y muchos establecimientos operan vencidos sin saberlo porque asumieron lo segundo. Conviene verificar la fecha exacta en el certificado y agendar la renovación con holgura, porque el trámite incluye inspección."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué documentos piden para el permiso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El trámite es totalmente en línea por la plataforma ACESS en línea y pide ocho: RUC activo del establecimiento o del servicio; el Unicódigo del RÚES otorgado por la autoridad sanitaria nacional; el registro del título de cada profesional de la salud en la SENESCYT o su equivalente y ante la autoridad sanitaria; la cartera de servicios presentada durante la inspección in situ, en el formato de la ACESS y firmada por el responsable técnico; la nómina de profesionales; el documento que acredite la designación del responsable técnico; el comprobante de pago, exigible solo a establecimientos privados; y los demás documentos que la autoridad sanitaria requiera. Los dos que más atascan el trámite son el Unicódigo, porque es un trámite previo y distinto, y la designación del responsable técnico."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Me aceptaron la solicitud y no pagué a tiempo. ¿Qué pasa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es la trampa de calendario del trámite. Una vez aceptada la solicitud, los establecimientos privados tienen cinco días hábiles para pagar la orden, y el pago tardío anula la solicitud: hay que ingresar una nueva y pagar de nuevo. No hay subsanación del plazo, así que conviene descargar la orden el mismo día en que la solicitud se acepta y pagarla de inmediato, por Banco del Pacífico o por la plataforma de pagos habilitada."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta el permiso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de la tipología y del nivel de atención del establecimiento, y solo pagan los establecimientos privados. Las tarifas se publican en el portal de la ACESS, constan en la Resolución ACESS-ACESS-2025-0050-R de 31 de diciembre de 2025 y se ajustan cada año en función del salario básico unificado, que para 2026 es de USD 482. Por eso conviene verificar el valor en la fuente antes de presupuestar en lugar de usar una cifra del año anterior."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Quién tiene competencia para sancionarme?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 217 de la Ley Orgánica de Salud atribuye la jurisdicción para conocer, juzgar e imponer las sanciones de esa ley al Ministro de Salud Pública, al Director General de Salud, a los directores provinciales de salud y a los comisarios de salud; y el Art. 218 exige que los comisarios de salud sean doctores en jurisprudencia o abogados con mínimo tres años de ejercicio profesional. Como esa ley es de 2006 y la ACESS se creó en 2015 con sus propias atribuciones, la cadena de competencia de un acto sancionador en esta materia hay que leerla y no suponerla. Y usted tiene una herramienta expresa para exigirlo: el Art. 248 numeral 3 del Código Orgánico Administrativo obliga a que la notificación indique la autoridad competente para imponer la sanción y la norma que atribuye tal competencia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Un paciente puso una queja. ¿Eso puede terminar en expediente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El Art. 221 de la Ley Orgánica de Salud dispone que las autoridades de salud actuarán de oficio, por denuncia o informe para conocer y sancionar las infracciones de esa ley, y que las denuncias se presentarán en forma verbal o por escrito. Por eso conviene que la historia clínica, los consentimientos informados y los registros del establecimiento estén en orden desde antes de que exista una queja, porque son la prueba con la que después se contradice lo que se afirme en el expediente, por el Art. 76 numeral 7 letra h) de la Constitución."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ya me cerraron. ¿Qué presento primero?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La petición de suspensión del Art. 229 del Código Orgánico Administrativo, dentro del término de tres días desde la notificación, que se resuelve en término igual y contra cuya negativa —expresa o tácita— no cabe recurso alguno. Es un escrito distinto y anterior a la apelación de fondo, que tiene diez días por el Art. 224. En un establecimiento de salud ese escrito tiene que acreditar dos cosas, porque el artículo obliga a la administración a ponderar también el interés público: que el riesgo sanitario ya fue corregido, y que mantener el servicio cerrado perjudica a los pacientes en tratamiento. Y si corrigió, hay que acreditarlo en el expediente para activar las reducciones del Art. 253."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 <style>
 :root{--primary:#9a6aff;--primary-dark:#7c3aed;--primary-light:#efe8ff;--primary-deep:#1e0a4e;--text:#1a1a2e;--text-secondary:#4a4a6a;--white:#fff;--danger:#dc2626;--danger-light:#fef2f2;--warning:#d97706;--warning-light:#fffbeb;--success:#059669;--success-light:#ecfdf5;--gray-light:#f9f9fb;--border:#e8e8f0;--gold:#c9a96e;}

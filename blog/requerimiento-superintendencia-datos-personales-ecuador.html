@@ -36,247 +36,262 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Protección de datos personales",
+    "Ley Orgánica de Protección de Datos Personales",
+    "Superintendencia de Protección de Datos Personales",
+    "Vulneraciones de seguridad de datos personales",
+    "Delegado de protección de datos",
+    "Registro de actividades de tratamiento",
+    "Procedimiento administrativo sancionador",
+    "Código Orgánico Administrativo"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Protección de Datos Personales y Cumplimiento Normativo",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Cumplimiento de la Ley Orgánica de Protección de Datos Personales, gestión y notificación de vulneraciones de seguridad, atención de solicitudes de titulares, delegado de protección de datos, registro de actividades de tratamiento y defensa ante la Superintendencia de Protección de Datos Personales"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html",
+   "name": "Oficio de la Superintendencia de datos: 10 días y una salida",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "Si no contesta en diez días, ese acto se vuelve el dictamen que lo declara responsable."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Oficio de datos: su silencio se vuelve la sanción",
+   "description": "Si no contesta en diez días, ese acto se vuelve el dictamen que lo declara responsable.",
+   "url": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html",
+   "datePublished": "2026-10-27T00:00:00-05:00",
+   "dateModified": "2026-10-27T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "oficio Superintendencia de Protección de Datos",
+    "procedimiento sancionatorio protección de datos Ecuador",
+    "medidas correctivas protección de datos",
+    "contestar acto de inicio diez días",
+    "caducidad potestad sancionadora datos personales",
+    "Registro Único de incumplidos datos personales",
+    "requerimiento de información Superintendencia datos"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Protección de datos personales",
-        "Ley Orgánica de Protección de Datos Personales",
-        "Superintendencia de Protección de Datos Personales",
-        "Vulneraciones de seguridad de datos personales",
-        "Delegado de protección de datos",
-        "Registro de actividades de tratamiento",
-        "Procedimiento administrativo sancionador",
-        "Código Orgánico Administrativo"
-      ]
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Protección de Datos Personales — Arts. 4, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 43, 46, 47, 67, 68, 69, 70, 71, 72, 73"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Protección de Datos Personales y Cumplimiento Normativo",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Cumplimiento de la Ley Orgánica de Protección de Datos Personales, gestión y notificación de vulneraciones de seguridad, atención de solicitudes de titulares, delegado de protección de datos, registro de actividades de tratamiento y defensa ante la Superintendencia de Protección de Datos Personales"
+     "@type": "Legislation",
+     "name": "Reglamento General a la Ley Orgánica de Protección de Datos Personales — Arts. 12, 13, 14, 15, 16, 24, 25, 26, 27, 28, 36, 38, 39, 48 a 60, 87, 89, 90"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 224, 229, 252"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html",
-      "name": "Oficio de la Superintendencia de datos: 10 días y una salida",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "Si no contesta en diez días, ese acto se vuelve el dictamen que lo declara responsable."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Oficio de datos: su silencio se vuelve la sanción",
-      "description": "Si no contesta en diez días, ese acto se vuelve el dictamen que lo declara responsable.",
-      "url": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html",
-      "datePublished": "2026-10-27T00:00:00-05:00",
-      "dateModified": "2026-10-27T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "oficio Superintendencia de Protección de Datos",
-        "procedimiento sancionatorio protección de datos Ecuador",
-        "medidas correctivas protección de datos",
-        "contestar acto de inicio diez días",
-        "caducidad potestad sancionadora datos personales",
-        "Registro Único de incumplidos datos personales",
-        "requerimiento de información Superintendencia datos"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Ley Orgánica de Protección de Datos Personales — Arts. 4, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 43, 46, 47, 67, 68, 69, 70, 71, 72, 73"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Reglamento General a la Ley Orgánica de Protección de Datos Personales — Arts. 12, 13, 14, 15, 16, 24, 25, 26, 27, 28, 36, 38, 39, 48 a 60, 87, 89, 90"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 224, 229, 252"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución SPDP-SPD-2025-0022-R de 16 de julio de 2025 — metodología para el cálculo de multas"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Corporativo",
-      "name": "Oficio de la Superintendencia de datos: 10 días y una salida"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Protección de datos",
-          "item": "https://juristam.net/blog/proteccion-datos-personales-empresas-ecuador.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Oficio de la Superintendencia",
-          "item": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Me llegó un oficio de la Superintendencia de Protección de Datos. ¿Cuántos días tengo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende de qué documento sea. Si es el acto de inicio de un procedimiento sancionatorio, el Art. 255 del Código Orgánico Administrativo le da al inculpado un término de diez días para alegar, aportar documentos o información y solicitar la práctica de diligencias probatorias. Si es un requerimiento de información dentro de un procedimiento de control, el plazo lo fija el propio oficio, porque el Art. 82 del Reglamento dispone que los procedimientos de control se rigen por las reglas del Código Orgánico Administrativo. Y si son medidas correctivas, el plazo es el que la propia medida señale. El término corre desde la notificación, no desde que el oficio llegó al área legal. Ver qué le llegó exactamente."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué pasa si no contesto?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Si se trata del acto de inicio, el Art. 252 del Código Orgánico Administrativo dispone que, en caso de que el inculpado no lo conteste en el término de diez días, este se considerará como el dictamen previsto en el Código, cuando contenga un pronunciamiento preciso acerca de la responsabilidad imputada. En la práctica significa que la acusación pasa a valer como conclusión del instructor y el expediente avanza a resolución sin la versión de la empresa. No hay una segunda oportunidad procesal equivalente a esos diez días."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Un oficio de la Superintendencia significa que ya me van a multar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No necesariamente, y esa distinción es la más importante del caso. El Art. 63 de la Ley permite a la Autoridad iniciar actuaciones previas, de oficio o a petición del titular, solo para conocer las circunstancias del caso o la conveniencia de iniciar el procedimiento. El Art. 65 le permite dictar medidas correctivas. Y el Art. 66 numeral 2 establece que ante el presunto cometimiento de una infracción grave la Autoridad aplicará en primera instancia medidas correctivas, y sancionará solo si esas medidas se cumplen de forma tardía, parcial o defectuosa. Ver la salida que la ley abre antes de la multa."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Las medidas correctivas me libran de la multa?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Pueden hacerlo si se cumplen bien y a tiempo, en el supuesto del Art. 66 numeral 2 de la Ley, que es el de infracción grave. Lo que no libra de nada es aceptarlas y no ejecutarlas: el Art. 67 numeral 5 califica como infracción leve incumplir las medidas correctivas dispuestas por la Autoridad, y el último numeral del Art. 68 las eleva a grave cuando se incumplen o se cumplen de forma tardía, parcial o defectuosa habiendo precedido por esa causa una sanción por infracción leve. Además, el Art. 253 del Código Orgánico Administrativo prevé que si el inculpado corrige su conducta y acredita ese hecho en el expediente puede obtener las reducciones o exenciones previstas en el ordenamiento jurídico."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Tengo que entregar todo lo que me piden?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 249 del Código Orgánico Administrativo fija el deber de colaboración con las funciones de inspección: hay que facilitar al personal inspector el acceso a las dependencias e instalaciones y el examen de documentos, libros y registros directamente relacionados con la actividad inspectora. Ese adverbio delimita el alcance. Negarse no es una opción razonable, porque el Art. 68 numeral 13 de la Ley califica como infracción grave no permitir y no contribuir a la realización de auditorías o inspecciones por parte del auditor acreditado. Lo correcto es entregar lo requerido, dejar constancia de lo entregado y pedir por escrito la precisión del alcance cuando el pedido excede la materia."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Quién tiene que probar la infracción?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 256 del Código Orgánico Administrativo dispone que en el procedimiento administrativo sancionador la carga de la prueba corresponde a la administración pública, salvo en lo que respecta a los eximentes de responsabilidad. Hay un matiz importante en materia de datos: el Art. 36 del Reglamento establece el deber de demostrar, de modo que cuando la imputación consiste en no haber implementado medidas, la evidencia de que sí se implementaron solo puede provenir de la empresa. Por eso conviene distinguir las imputaciones por hacer algo indebido de las imputaciones por no hacer algo debido. Ver la carga de la prueba."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Hay un plazo después del cual ya no pueden sancionarme?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, dos. El Art. 244 del Código Orgánico Administrativo establece que la potestad sancionadora caduca cuando la administración no ha concluido el procedimiento sancionador en el plazo previsto por el Código, y que transcurrido ese plazo el órgano competente emitirá, a solicitud del inculpado, una certificación en la que conste la caducidad y el archivo de las actuaciones; si se niega a emitirla, el inculpado puede obtenerla mediante procedimiento sumario. Y el Art. 245 fija la prescripción del ejercicio de la potestad sancionadora: un año para las infracciones leves, tres años para las graves y cinco años para las muy graves. Ver los plazos que corren a su favor."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿De dónde salió el caso si nunca me inspeccionaron?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Normalmente de un titular. El Art. 62 de la Ley permite al titular presentar requerimientos, peticiones, quejas o reclamaciones directamente al responsable, y le da a la empresa un término de diez días para contestar afirmativa o negativamente, notificar y ejecutar lo que corresponda. El Art. 64 añade que si el responsable no contesta en ese término, o si niega el requerimiento, el titular puede presentar el reclamo administrativo ante la Autoridad, sin perjuicio de las acciones civiles, penales o constitucionales de las que se crea asistido. La otra puerta es el control planificado: el Art. 81 del Reglamento prevé un plan anual de control elaborado considerando la naturaleza de las organizaciones, el volumen y la sensibilidad de los datos, y permite controles fuera del plan por criterios de criticidad y oportunidad."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Si me sancionan, ¿queda registrado en algún lado?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. El Art. 87 del Reglamento crea el Registro Único de Responsables y Encargados del tratamiento de datos personales incumplidos, que es un registro público a cargo de la Autoridad y en el que constan quienes hayan incurrido en alguna de las infracciones de la Ley y cuenten con resolución firme. Contiene el nombre del infractor, la infracción cometida, la sanción impuesta y la reiteración o reincidencia. El Art. 89 fija el plazo máximo de conservación en siete años desde la emisión de la resolución o sentencia en firme. Y constar en ese registro tiene efecto procesal: por el Art. 66 numeral 1 de la Ley, una infracción leve de quien ya consta ahí va directamente al procedimiento sancionatorio, sin la etapa previa de medidas correctivas."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo impugnar si la resolución me sanciona?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. El Art. 90 del Reglamento dispone que el procedimiento sancionatorio se sustancia conforme al Código Orgánico Administrativo y que la resolución que ponga fin al procedimiento deberá estar debidamente fundamentada y motivada, lo que abre la discusión sobre la motivación como vicio. De ahí salen los términos de impugnación, incluidos los diez días para impugnar y la petición dentro de tres días para que la sanción no se ejecute mientras se discute. El mismo artículo recuerda que las sanciones se imponen sin perjuicio de la responsabilidad civil o penal que resulte de la infracción. El detalle está en cómo impugnar una sanción de protección de datos."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Resolución SPDP-SPD-2025-0022-R de 16 de julio de 2025 — metodología para el cálculo de multas"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Corporativo",
+   "name": "Oficio de la Superintendencia de datos: 10 días y una salida"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Protección de datos",
+     "item": "https://juristam.net/blog/proteccion-datos-personales-empresas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Oficio de la Superintendencia",
+     "item": "https://juristam.net/blog/requerimiento-superintendencia-datos-personales-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Me llegó un oficio de la Superintendencia de Protección de Datos. ¿Cuántos días tengo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de qué documento sea. Si es el acto de inicio de un procedimiento sancionatorio, el Art. 255 del Código Orgánico Administrativo le da al inculpado un término de diez días para alegar, aportar documentos o información y solicitar la práctica de diligencias probatorias. Si es un requerimiento de información dentro de un procedimiento de control, el plazo lo fija el propio oficio, porque el Art. 82 del Reglamento dispone que los procedimientos de control se rigen por las reglas del Código Orgánico Administrativo. Y si son medidas correctivas, el plazo es el que la propia medida señale. El término corre desde la notificación, no desde que el oficio llegó al área legal. Ver qué le llegó exactamente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si no contesto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si se trata del acto de inicio, el Art. 252 del Código Orgánico Administrativo dispone que, en caso de que el inculpado no lo conteste en el término de diez días, este se considerará como el dictamen previsto en el Código, cuando contenga un pronunciamiento preciso acerca de la responsabilidad imputada. En la práctica significa que la acusación pasa a valer como conclusión del instructor y el expediente avanza a resolución sin la versión de la empresa. No hay una segunda oportunidad procesal equivalente a esos diez días."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Un oficio de la Superintendencia significa que ya me van a multar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No necesariamente, y esa distinción es la más importante del caso. El Art. 63 de la Ley permite a la Autoridad iniciar actuaciones previas, de oficio o a petición del titular, solo para conocer las circunstancias del caso o la conveniencia de iniciar el procedimiento. El Art. 65 le permite dictar medidas correctivas. Y el Art. 66 numeral 2 establece que ante el presunto cometimiento de una infracción grave la Autoridad aplicará en primera instancia medidas correctivas, y sancionará solo si esas medidas se cumplen de forma tardía, parcial o defectuosa. Ver la salida que la ley abre antes de la multa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Las medidas correctivas me libran de la multa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pueden hacerlo si se cumplen bien y a tiempo, en el supuesto del Art. 66 numeral 2 de la Ley, que es el de infracción grave. Lo que no libra de nada es aceptarlas y no ejecutarlas: el Art. 67 numeral 5 califica como infracción leve incumplir las medidas correctivas dispuestas por la Autoridad, y el último numeral del Art. 68 las eleva a grave cuando se incumplen o se cumplen de forma tardía, parcial o defectuosa habiendo precedido por esa causa una sanción por infracción leve. Además, el Art. 253 del Código Orgánico Administrativo prevé que si el inculpado corrige su conducta y acredita ese hecho en el expediente puede obtener las reducciones o exenciones previstas en el ordenamiento jurídico."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Tengo que entregar todo lo que me piden?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 249 del Código Orgánico Administrativo fija el deber de colaboración con las funciones de inspección: hay que facilitar al personal inspector el acceso a las dependencias e instalaciones y el examen de documentos, libros y registros directamente relacionados con la actividad inspectora. Ese adverbio delimita el alcance. Negarse no es una opción razonable, porque el Art. 68 numeral 13 de la Ley califica como infracción grave no permitir y no contribuir a la realización de auditorías o inspecciones por parte del auditor acreditado. Lo correcto es entregar lo requerido, dejar constancia de lo entregado y pedir por escrito la precisión del alcance cuando el pedido excede la materia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Quién tiene que probar la infracción?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 256 del Código Orgánico Administrativo dispone que en el procedimiento administrativo sancionador la carga de la prueba corresponde a la administración pública, salvo en lo que respecta a los eximentes de responsabilidad. Hay un matiz importante en materia de datos: el Art. 36 del Reglamento establece el deber de demostrar, de modo que cuando la imputación consiste en no haber implementado medidas, la evidencia de que sí se implementaron solo puede provenir de la empresa. Por eso conviene distinguir las imputaciones por hacer algo indebido de las imputaciones por no hacer algo debido. Ver la carga de la prueba."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Hay un plazo después del cual ya no pueden sancionarme?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, dos. El Art. 244 del Código Orgánico Administrativo establece que la potestad sancionadora caduca cuando la administración no ha concluido el procedimiento sancionador en el plazo previsto por el Código, y que transcurrido ese plazo el órgano competente emitirá, a solicitud del inculpado, una certificación en la que conste la caducidad y el archivo de las actuaciones; si se niega a emitirla, el inculpado puede obtenerla mediante procedimiento sumario. Y el Art. 245 fija la prescripción del ejercicio de la potestad sancionadora: un año para las infracciones leves, tres años para las graves y cinco años para las muy graves. Ver los plazos que corren a su favor."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿De dónde salió el caso si nunca me inspeccionaron?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Normalmente de un titular. El Art. 62 de la Ley permite al titular presentar requerimientos, peticiones, quejas o reclamaciones directamente al responsable, y le da a la empresa un término de diez días para contestar afirmativa o negativamente, notificar y ejecutar lo que corresponda. El Art. 64 añade que si el responsable no contesta en ese término, o si niega el requerimiento, el titular puede presentar el reclamo administrativo ante la Autoridad, sin perjuicio de las acciones civiles, penales o constitucionales de las que se crea asistido. La otra puerta es el control planificado: el Art. 81 del Reglamento prevé un plan anual de control elaborado considerando la naturaleza de las organizaciones, el volumen y la sensibilidad de los datos, y permite controles fuera del plan por criterios de criticidad y oportunidad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Si me sancionan, ¿queda registrado en algún lado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El Art. 87 del Reglamento crea el Registro Único de Responsables y Encargados del tratamiento de datos personales incumplidos, que es un registro público a cargo de la Autoridad y en el que constan quienes hayan incurrido en alguna de las infracciones de la Ley y cuenten con resolución firme. Contiene el nombre del infractor, la infracción cometida, la sanción impuesta y la reiteración o reincidencia. El Art. 89 fija el plazo máximo de conservación en siete años desde la emisión de la resolución o sentencia en firme. Y constar en ese registro tiene efecto procesal: por el Art. 66 numeral 1 de la Ley, una infracción leve de quien ya consta ahí va directamente al procedimiento sancionatorio, sin la etapa previa de medidas correctivas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo impugnar si la resolución me sanciona?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El Art. 90 del Reglamento dispone que el procedimiento sancionatorio se sustancia conforme al Código Orgánico Administrativo y que la resolución que ponga fin al procedimiento deberá estar debidamente fundamentada y motivada, lo que abre la discusión sobre la motivación como vicio. De ahí salen los términos de impugnación, incluidos los diez días para impugnar y la petición dentro de tres días para que la sanción no se ejecute mientras se discute. El mismo artículo recuerda que las sanciones se imponen sin perjuicio de la responsabilidad civil o penal que resulte de la infracción. El detalle está en cómo impugnar una sanción de protección de datos."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

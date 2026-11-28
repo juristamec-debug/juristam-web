@@ -34,100 +34,302 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Registro de marcas sin abogado",
+    "Clases de Niza",
+    "Búsqueda de antecedentes",
+    "Oposición de marca",
+    "Examen de registrabilidad",
+    "Decisión 486 CAN",
+    "COESC"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Registro estratégico de marcas ante el SENADI",
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html",
+   "name": "Registrar marca sin abogado en Ecuador: qué asumes realmente",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Registrar marca sin abogado en Ecuador: qué asumes realmente",
+   "description": "El trámite se puede presentar solo. Lo que no se resuelve solo son las tres decisiones técnicas del inicio.",
+   "url": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html",
+   "datePublished": "2026-05-12",
+   "dateModified": "2026-09-21",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "registrar marca sin abogado Ecuador",
+    "trámite propio SENADI",
+    "riesgos registro de marca",
+    "elegir clase de Niza",
+    "oposición de marca",
+    "reparo de registrabilidad"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-directa",
+     ".faq-answer",
+     "h2",
+     ".callout-danger"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Registro de marcas sin abogado","Clases de Niza","Búsqueda de antecedentes","Oposición de marca","Examen de registrabilidad","Decisión 486 CAN","COESC"]
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Arts. 134-172 (Régimen de marcas)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Registro estratégico de marcas ante el SENADI"
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 135 (Prohibiciones absolutas)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 136 (Riesgo de confusión)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html",
-      "name": "Registrar marca sin abogado en Ecuador: qué asumes realmente",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Registrar marca sin abogado en Ecuador: qué asumes realmente",
-      "description": "El trámite se puede presentar solo. Lo que no se resuelve solo son las tres decisiones técnicas del inicio.",
-      "url": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html",
-      "datePublished": "2026-05-12",
-      "dateModified": "2026-09-21",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["registrar marca sin abogado Ecuador","trámite propio SENADI","riesgos registro de marca","elegir clase de Niza","oposición de marca","reparo de registrabilidad"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-directa",".faq-answer","h2",".callout-danger"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Arts. 134-172 (Régimen de marcas)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 135 (Prohibiciones absolutas)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 136 (Riesgo de confusión)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 144 (Examen de forma)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 145 (Abandono por no subsanar)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 146 (Plazo de oposición)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 148 (Contestación de la oposición)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 150 (Examen de registrabilidad)"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html#webpage"},
-      "articleSection": ["Marcas","Propiedad Intelectual","SENADI","Riesgo"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 144 (Examen de forma)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Registrar marca sin abogado en Ecuador","item": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 145 (Abandono por no subsanar)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Es obligatorio un abogado para registrar una marca en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "La plataforma del SENADI permite presentar solicitudes sin intermediarios, y para casos simples es viable. Lo que no resuelve el sistema son las decisiones técnicas previas (clase, registrabilidad, anterioridades) ni lo que ocurre si llega un reparo o una oposición."}},
-        {"@type": "Question","name": "¿Cuándo conviene registrar una marca sin abogado?","acceptedAnswer": {"@type": "Answer","text": "Cuando el signo es claramente distintivo, la búsqueda previa no arroja nada parecido en las clases de interés ni en las conexas, y el negocio compite en un solo frente fácil de clasificar. En esos casos la presentación directa puede funcionar."}},
-        {"@type": "Question","name": "¿Cuándo NO conviene hacerlo solo?","acceptedAnswer": {"@type": "Answer","text": "Cuando aparece una anterioridad discutible, el signo tiene componentes descriptivos, el negocio opera en varios frentes que requieren varias clases, o cuando ya existe un conflicto con un tercero. En esos escenarios la presentación sin estrategia compromete la protección real."}},
-        {"@type": "Question","name": "¿Qué pasa si me llega una oposición y estoy solo?","acceptedAnswer": {"@type": "Answer","text": "Se abre una controversia administrativa con plazos fatales y carga de prueba. Contestar sin encuadre normativo correcto y sin documentación suele terminar en negación del registro, y el plazo no se recupera. La oposición se construye con argumentos técnicos, no con una carta informal."}},
-        {"@type": "Question","name": "¿Me devuelven la tasa del SENADI si me niegan la marca?","acceptedAnswer": {"@type": "Answer","text": "No. La tasa corresponde al trámite, no al resultado. Si la solicitud se rechaza, el dinero se pierde y los meses invertidos también. Esa es la variable que hay que poner en la cuenta al comparar el ahorro del honorario profesional."}},
-        {"@type": "Question","name": "¿Puedo corregir la clase de Niza si me equivoco?","acceptedAnswer": {"@type": "Answer","text": "No. La clase de Niza se fija al presentar la solicitud y no se modifica después. Cubrir un frente adicional requiere una nueva solicitud, con su propia tasa y su propio examen de registrabilidad desde cero."}},
-        {"@type": "Question","name": "¿El SENADI me avisa si elegí mal la clase?","acceptedAnswer": {"@type": "Answer","text": "No. El examen del SENADI se hace sobre la clase que indicaste. Si esa clase no cubre donde realmente compites, el registro igual puede concederse con una protección que no sirve para lo que necesitas."}},
-        {"@type": "Question","name": "¿Qué es lo más barato que puedo hacer antes de presentar?","acceptedAnswer": {"@type": "Answer","text": "La búsqueda previa de antecedentes. Es la partida de menor costo y la que evita las dos caras del problema: la tasa perdida por una negativa y el registro concedido en la clase equivocada. Es la inversión de mayor retorno en todo el proceso."}},
-        {"@type": "Question","name": "¿El SENADI ofrece asesoría durante el trámite?","acceptedAnswer": {"@type": "Answer","text": "El SENADI tramita y examina, pero no asesora sobre estrategia. No te dice si tu clase es la correcta, si tu signo tiene riesgo de reparo por distintividad, ni qué argumentos conviene usar si llega una oposición. Ese rol lo cumple un abogado especializado."}},
-        {"@type": "Question","name": "¿Cuánto ahorro realmente al hacerlo sin abogado?","acceptedAnswer": {"@type": "Answer","text": "En casos simples, se ahorra el honorario profesional. En casos con incidencias (reparo u oposición), el costo de corregir el error suele superar el honorario ahorrado. El cálculo real incluye la tasa perdida si la solicitud se niega y el costo de una segunda solicitud si hubo error de clase."}},
-        {"@type": "Question","name": "¿Puedo presentar la solicitud sin búsqueda previa y buscar después?","acceptedAnswer": {"@type": "Answer","text": "Técnicamente sí, pero ya es tarde para ajustar la clase o el signo. Bajo el principio de primer registro, la fecha de presentación queda fijada. Presentar sin búsqueda es asumir un riesgo que se pudo mitigar antes de pagar la tasa."}},
-        {"@type": "Question","name": "¿Qué documentos necesito para registrar una marca por mi cuenta?","acceptedAnswer": {"@type": "Answer","text": "Los requisitos formales básicos son accesibles: datos del solicitante, descripción del signo, indicación de clases y pago de tasas. El problema no está en la documentación sino en las decisiones estratégicas que se toman al completarla: qué clases, con qué descripción de productos o servicios, y con qué reivindicaciones."}}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 146 (Plazo de oposición)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 148 (Contestación de la oposición)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 150 (Examen de registrabilidad)"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Propiedad Intelectual",
+    "SENADI",
+    "Riesgo"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Registrar marca sin abogado en Ecuador",
+     "item": "https://juristam.net/blog/registro-marca-sin-abogado-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Es obligatorio un abogado para registrar una marca en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La plataforma del SENADI permite presentar solicitudes sin intermediarios, y para casos simples es viable. Lo que no resuelve el sistema son las decisiones técnicas previas (clase, registrabilidad, anterioridades) ni lo que ocurre si llega un reparo o una oposición."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuándo conviene registrar una marca sin abogado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cuando el signo es claramente distintivo, la búsqueda previa no arroja nada parecido en las clases de interés ni en las conexas, y el negocio compite en un solo frente fácil de clasificar. En esos casos la presentación directa puede funcionar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuándo NO conviene hacerlo solo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cuando aparece una anterioridad discutible, el signo tiene componentes descriptivos, el negocio opera en varios frentes que requieren varias clases, o cuando ya existe un conflicto con un tercero. En esos escenarios la presentación sin estrategia compromete la protección real."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si me llega una oposición y estoy solo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Se abre una controversia administrativa con plazos fatales y carga de prueba. Contestar sin encuadre normativo correcto y sin documentación suele terminar en negación del registro, y el plazo no se recupera. La oposición se construye con argumentos técnicos, no con una carta informal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Me devuelven la tasa del SENADI si me niegan la marca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. La tasa corresponde al trámite, no al resultado. Si la solicitud se rechaza, el dinero se pierde y los meses invertidos también. Esa es la variable que hay que poner en la cuenta al comparar el ahorro del honorario profesional."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo corregir la clase de Niza si me equivoco?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. La clase de Niza se fija al presentar la solicitud y no se modifica después. Cubrir un frente adicional requiere una nueva solicitud, con su propia tasa y su propio examen de registrabilidad desde cero."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El SENADI me avisa si elegí mal la clase?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El examen del SENADI se hace sobre la clase que indicaste. Si esa clase no cubre donde realmente compites, el registro igual puede concederse con una protección que no sirve para lo que necesitas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es lo más barato que puedo hacer antes de presentar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La búsqueda previa de antecedentes. Es la partida de menor costo y la que evita las dos caras del problema: la tasa perdida por una negativa y el registro concedido en la clase equivocada. Es la inversión de mayor retorno en todo el proceso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El SENADI ofrece asesoría durante el trámite?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El SENADI tramita y examina, pero no asesora sobre estrategia. No te dice si tu clase es la correcta, si tu signo tiene riesgo de reparo por distintividad, ni qué argumentos conviene usar si llega una oposición. Ese rol lo cumple un abogado especializado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto ahorro realmente al hacerlo sin abogado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En casos simples, se ahorra el honorario profesional. En casos con incidencias (reparo u oposición), el costo de corregir el error suele superar el honorario ahorrado. El cálculo real incluye la tasa perdida si la solicitud se niega y el costo de una segunda solicitud si hubo error de clase."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo presentar la solicitud sin búsqueda previa y buscar después?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Técnicamente sí, pero ya es tarde para ajustar la clase o el signo. Bajo el principio de primer registro, la fecha de presentación queda fijada. Presentar sin búsqueda es asumir un riesgo que se pudo mitigar antes de pagar la tasa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué documentos necesito para registrar una marca por mi cuenta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los requisitos formales básicos son accesibles: datos del solicitante, descripción del signo, indicación de clases y pago de tasas. El problema no está en la documentación sino en las decisiones estratégicas que se toman al completarla: qué clases, con qué descripción de productos o servicios, y con qué reivindicaciones."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

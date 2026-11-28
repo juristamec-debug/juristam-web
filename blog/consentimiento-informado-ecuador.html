@@ -36,101 +36,294 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Consentimiento informado",
+    "Acuerdo Ministerial 5316",
+    "Derechos del paciente",
+    "Deber autónomo de información",
+    "Lex artis",
+    "Derecho médico"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Diseño de sistemas de consentimiento informado, revisión de formularios, auditoría de cumplimiento y defensa en procesos por falta de información"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/consentimiento-informado-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/consentimiento-informado-ecuador.html",
+   "name": "Consentimiento informado en Ecuador: requisitos, validez y errores",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/consentimiento-informado-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Consentimiento informado: qué exige el Acuerdo 5316",
+   "description": "Qué exige el Acuerdo Ministerial 5316, cuándo es obligatorio por escrito, las excepciones que aplican y las consecuencias de no tenerlo.",
+   "url": "https://juristam.net/blog/consentimiento-informado-ecuador.html",
+   "datePublished": "2026-10-03",
+   "dateModified": "2026-10-03",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "consentimiento informado Ecuador",
+    "Acuerdo Ministerial 5316",
+    "requisitos consentimiento informado",
+    "validez consentimiento informado",
+    "deber de información médico"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-rapida",
+     ".faq-answer",
+     ".callout-danger",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Consentimiento informado","Acuerdo Ministerial 5316","Derechos del paciente","Deber autónomo de información","Lex artis","Derecho médico"]
+     "@type": "Legislation",
+     "name": "Constitución del Ecuador — Art. 362 (Consentimiento informado en servicios de salud)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Diseño de sistemas de consentimiento informado, revisión de formularios, auditoría de cumplimiento y defensa en procesos por falta de información"
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Salud — Art. 7 (Derechos del paciente)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Ley de Derechos y Amparo al Paciente — Arts. 5 y 6"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/consentimiento-informado-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/consentimiento-informado-ecuador.html",
-      "name": "Consentimiento informado en Ecuador: requisitos, validez y errores",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/consentimiento-informado-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Consentimiento informado: qué exige el Acuerdo 5316",
-      "description": "Qué exige el Acuerdo Ministerial 5316, cuándo es obligatorio por escrito, las excepciones que aplican y las consecuencias de no tenerlo.",
-      "url": "https://juristam.net/blog/consentimiento-informado-ecuador.html",
-      "datePublished": "2026-10-03",
-      "dateModified": "2026-10-03",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["consentimiento informado Ecuador","Acuerdo Ministerial 5316","requisitos consentimiento informado","validez consentimiento informado","deber de información médico"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-rapida",".faq-answer",".callout-danger","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Constitución del Ecuador — Art. 362 (Consentimiento informado en servicios de salud)"},
-        {"@type": "Legislation","name": "Ley Orgánica de Salud — Art. 7 (Derechos del paciente)"},
-        {"@type": "Legislation","name": "Ley de Derechos y Amparo al Paciente — Arts. 5 y 6"},
-        {"@type": "Legislation","name": "Acuerdo Ministerial 5316 (Modelo de gestión de consentimiento informado)"},
-        {"@type": "Legislation","name": "Código Orgánico Integral Penal (COIP) — Art. 146"},
-        {"@type": "Legislation","name": "Código Civil del Ecuador — Art. 2229"},
-        {"@type": "Legislation","name": "Corte Constitucional — Sentencia 2951-17-EP/21 (Consentimiento informado válido)"},
-        {"@type": "Legislation","name": "Corte Constitucional — Sentencia 96-21-JP/25"},
-        {"@type": "Legislation","name": "Corte Nacional de Justicia — Juicio 17313-2013-1033, 5 de mayo de 2025"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/consentimiento-informado-ecuador.html#webpage"},
-      "articleSection": ["Derecho Médico","Consentimiento Informado"]
+     "@type": "Legislation",
+     "name": "Acuerdo Ministerial 5316 (Modelo de gestión de consentimiento informado)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Derecho Médico","item": "https://juristam.net/blog/derecho-medico-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Consentimiento informado","item": "https://juristam.net/blog/consentimiento-informado-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico Integral Penal (COIP) — Art. 146"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Qué es el consentimiento informado?","acceptedAnswer": {"@type": "Answer","text": "Es la autorización que el paciente otorga tras comprender los riesgos, beneficios y alternativas de un procedimiento. En Ecuador, el Acuerdo Ministerial 5316 lo regula como un proceso de comunicación, no como una simple firma en un formulario."}},
-        {"@type": "Question","name": "¿Cuándo es obligatorio el consentimiento informado por escrito?","acceptedAnswer": {"@type": "Answer","text": "El Acuerdo Ministerial 5316 exige constancia escrita en procedimientos de riesgo mayor: intervenciones con mediano o alto peligro de causar muerte, afectar la identidad o integridad, o causar incapacidades significativas o persistentes. También en procedimientos invasivos, con anestesia, y en aquellos que involucran investigación clínica."}},
-        {"@type": "Question","name": "¿Qué excepciones existen?","acceptedAnswer": {"@type": "Answer","text": "Las excepciones al consentimiento escrito son: emergencia con riesgo inminente para la vida, tratamiento exigido por ley por riesgo a la salud pública, corrección de alteración surgida inesperadamente durante una intervención ya autorizada, e intervenciones de riesgo mínimo. Cada excepción debe documentarse en la historia clínica."}},
-        {"@type": "Question","name": "¿Qué debe contener un consentimiento informado válido?","acceptedAnswer": {"@type": "Answer","text": "Lenguaje comprensible, información con antelación suficiente, verificación de comprensión, descripción del procedimiento, riesgos específicos, alternativas terapéuticas, consecuencias del rechazo, y firma de médico y paciente con fecha cierta. La ausencia de cualquiera de estos elementos debilita la validez del documento."}},
-        {"@type": "Question","name": "¿Qué pasa si no tengo consentimiento informado?","acceptedAnswer": {"@type": "Answer","text": "Conviene ser preciso, porque circula una idea equivocada: en Ecuador <strong>no existe norma ni precedente obligatorio que invierta automáticamente la carga de la prueba</strong> contra el médico. La regla sigue siendo que quien alega prueba, y la Corte Nacional ha puesto en el paciente la carga de acreditar el nexo causal. Hay un debate doctrinal sobre la carga dinámica de la prueba —la asumiría quien está en mejor posición de probar—, pero no es una regla automática. Lo que sí pasa en la práctica es más simple: sin documento, usted no tiene con qué demostrar que informó. El consentimiento se juzga aparte de la técnica, según la Corte Nacional de Justicia."}},
-        {"@type": "Question","name": "¿Cuál es la diferencia entre consentimiento informado y consentimiento del paciente?","acceptedAnswer": {"@type": "Answer","text": "El consentimiento del paciente es la autorización genérica para ser atendido. El consentimiento informado es específico para cada procedimiento: requiere que el paciente haya comprendido los riesgos, beneficios y alternativas particulares de esa intervención concreta. No son intercambiables."}},
-        {"@type": "Question","name": "¿El consentimiento informado puede firmarse minutos antes de la cirugía?","acceptedAnswer": {"@type": "Answer","text": "No es recomendable. El Acuerdo Ministerial 5316 exige que el paciente tenga oportunidad de comprender y preguntar. Firmar minutos antes de la cirugía debilita la validez del documento porque no hay evidencia de que el paciente tuvo tiempo suficiente para reflexionar."}},
-        {"@type": "Question","name": "¿Puede firmar un familiar por el paciente?","acceptedAnswer": {"@type": "Answer","text": "Solo en casos específicos: menores de edad a través de sus representantes legales, personas con incapacidad legal declarada, y situaciones de urgencia donde el paciente no puede manifestar su voluntad. En todos los demás casos el consentimiento debe otorgarlo el propio paciente."}},
-        {"@type": "Question","name": "¿El consentimiento informado sirve como prueba en un juicio?","acceptedAnswer": {"@type": "Answer","text": "Sí, es uno de los documentos centrales de la defensa. Pero solo sirve si está bien redactado: si no describe los riesgos específicos, si no incluye las alternativas, o si no hay constancia de que el paciente comprendió la información, el documento puede volverse en contra del médico."}},
-        {"@type": "Question","name": "¿El consentimiento informado se requiere en telemedicina?","acceptedAnswer": {"@type": "Answer","text": "Sí. La Norma Técnica de Telesalud exige equivalencia con el acto médico presencial y los mismos estándares de consentimiento. El documento puede ser electrónico si incluye firma electrónica, registro de fecha y hora, y constancia de comprensión. El análisis específico se desarrolla en consentimiento informado en telemedicina."}},
-        {"@type": "Question","name": "¿Cómo se documenta la comprensión del paciente?","acceptedAnswer": {"@type": "Answer","text": "Mediante una nota en la historia clínica que registre qué información se brindó, qué preguntas hizo el paciente, y si manifestó haber comprendido. No basta con la firma: hay que dejar constancia del proceso comunicativo, no solo del resultado."}},
-        {"@type": "Question","name": "¿Cuánto cuesta la asesoría para revisar el sistema de consentimiento informado?","acceptedAnswer": {"@type": "Answer","text": "La evaluación inicial de $45 (virtual) o $85 (presencial) incluye la revisión de sus formularios actuales, la identificación de vacíos frente al Acuerdo Ministerial 5316 y la recomendación de correcciones. Se descuenta del servicio completo. El diseño de un sistema completo de consentimientos específicos desde $350."}}
-      ]
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador — Art. 2229"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Corte Constitucional — Sentencia 2951-17-EP/21 (Consentimiento informado válido)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Corte Constitucional — Sentencia 96-21-JP/25"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Corte Nacional de Justicia — Juicio 17313-2013-1033, 5 de mayo de 2025"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/consentimiento-informado-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Derecho Médico",
+    "Consentimiento Informado"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Médico",
+     "item": "https://juristam.net/blog/derecho-medico-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Consentimiento informado",
+     "item": "https://juristam.net/blog/consentimiento-informado-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es el consentimiento informado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es la autorización que el paciente otorga tras comprender los riesgos, beneficios y alternativas de un procedimiento. En Ecuador, el Acuerdo Ministerial 5316 lo regula como un proceso de comunicación, no como una simple firma en un formulario."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuándo es obligatorio el consentimiento informado por escrito?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Acuerdo Ministerial 5316 exige constancia escrita en procedimientos de riesgo mayor: intervenciones con mediano o alto peligro de causar muerte, afectar la identidad o integridad, o causar incapacidades significativas o persistentes. También en procedimientos invasivos, con anestesia, y en aquellos que involucran investigación clínica."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué excepciones existen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Las excepciones al consentimiento escrito son: emergencia con riesgo inminente para la vida, tratamiento exigido por ley por riesgo a la salud pública, corrección de alteración surgida inesperadamente durante una intervención ya autorizada, e intervenciones de riesgo mínimo. Cada excepción debe documentarse en la historia clínica."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué debe contener un consentimiento informado válido?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Lenguaje comprensible, información con antelación suficiente, verificación de comprensión, descripción del procedimiento, riesgos específicos, alternativas terapéuticas, consecuencias del rechazo, y firma de médico y paciente con fecha cierta. La ausencia de cualquiera de estos elementos debilita la validez del documento."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si no tengo consentimiento informado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Conviene ser preciso, porque circula una idea equivocada: en Ecuador <strong>no existe norma ni precedente obligatorio que invierta automáticamente la carga de la prueba</strong> contra el médico. La regla sigue siendo que quien alega prueba, y la Corte Nacional ha puesto en el paciente la carga de acreditar el nexo causal. Hay un debate doctrinal sobre la carga dinámica de la prueba —la asumiría quien está en mejor posición de probar—, pero no es una regla automática. Lo que sí pasa en la práctica es más simple: sin documento, usted no tiene con qué demostrar que informó. El consentimiento se juzga aparte de la técnica, según la Corte Nacional de Justicia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuál es la diferencia entre consentimiento informado y consentimiento del paciente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El consentimiento del paciente es la autorización genérica para ser atendido. El consentimiento informado es específico para cada procedimiento: requiere que el paciente haya comprendido los riesgos, beneficios y alternativas particulares de esa intervención concreta. No son intercambiables."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El consentimiento informado puede firmarse minutos antes de la cirugía?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No es recomendable. El Acuerdo Ministerial 5316 exige que el paciente tenga oportunidad de comprender y preguntar. Firmar minutos antes de la cirugía debilita la validez del documento porque no hay evidencia de que el paciente tuvo tiempo suficiente para reflexionar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puede firmar un familiar por el paciente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Solo en casos específicos: menores de edad a través de sus representantes legales, personas con incapacidad legal declarada, y situaciones de urgencia donde el paciente no puede manifestar su voluntad. En todos los demás casos el consentimiento debe otorgarlo el propio paciente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El consentimiento informado sirve como prueba en un juicio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, es uno de los documentos centrales de la defensa. Pero solo sirve si está bien redactado: si no describe los riesgos específicos, si no incluye las alternativas, o si no hay constancia de que el paciente comprendió la información, el documento puede volverse en contra del médico."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El consentimiento informado se requiere en telemedicina?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. La Norma Técnica de Telesalud exige equivalencia con el acto médico presencial y los mismos estándares de consentimiento. El documento puede ser electrónico si incluye firma electrónica, registro de fecha y hora, y constancia de comprensión. El análisis específico se desarrolla en consentimiento informado en telemedicina."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se documenta la comprensión del paciente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mediante una nota en la historia clínica que registre qué información se brindó, qué preguntas hizo el paciente, y si manifestó haber comprendido. No basta con la firma: hay que dejar constancia del proceso comunicativo, no solo del resultado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta la asesoría para revisar el sistema de consentimiento informado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La evaluación inicial de $45 (virtual) o $85 (presencial) incluye la revisión de sus formularios actuales, la identificación de vacíos frente al Acuerdo Ministerial 5316 y la recomendación de correcciones. Se descuenta del servicio completo. El diseño de un sistema completo de consentimientos específicos desde $350."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

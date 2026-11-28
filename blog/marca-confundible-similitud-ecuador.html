@@ -34,109 +34,341 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Confundibilidad marcaria","Similitud fonética","Similitud ideológica","Conexión competitiva","Cotejo sucesivo","Consumidor medio","Riesgo de asociación","Decisión 486 CAN","COESC"]
-    },
-    {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Análisis de confundibilidad y defensa de marcas ante el SENADI",
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Servicios de marcas",
-        "itemListElement": [
-          {"@type": "Offer","name": "Asesoría inicial (virtual)","price": "45","priceCurrency": "USD"},
-          {"@type": "Offer","name": "Asesoría inicial (presencial en Guayaquil)","price": "85","priceCurrency": "USD"},
-          {"@type": "Offer","name": "Registro de marca ante el SENADI","price": "350","priceCurrency": "USD"},
-          {"@type": "Offer","name": "Presentación o defensa de oposición de marca","priceCurrency": "USD","priceSpecification": {"@type": "PriceSpecification","priceCurrency": "USD","minPrice": "400"}},
-          {"@type": "Offer","name": "Acción por infracción de marca","priceCurrency": "USD","priceSpecification": {"@type": "PriceSpecification","priceCurrency": "USD","minPrice": "400"}}
-        ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Confundibilidad marcaria",
+    "Similitud fonética",
+    "Similitud ideológica",
+    "Conexión competitiva",
+    "Cotejo sucesivo",
+    "Consumidor medio",
+    "Riesgo de asociación",
+    "Decisión 486 CAN",
+    "COESC"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Análisis de confundibilidad y defensa de marcas ante el SENADI",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios de marcas",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "name": "Asesoría inicial (virtual)",
+      "price": "45",
+      "priceCurrency": "USD"
+     },
+     {
+      "@type": "Offer",
+      "name": "Asesoría inicial (presencial en Guayaquil)",
+      "price": "85",
+      "priceCurrency": "USD"
+     },
+     {
+      "@type": "Offer",
+      "name": "Registro de marca ante el SENADI",
+      "price": "350",
+      "priceCurrency": "USD"
+     },
+     {
+      "@type": "Offer",
+      "name": "Presentación o defensa de oposición de marca",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "priceCurrency": "USD",
+       "minPrice": "400"
       }
+     },
+     {
+      "@type": "Offer",
+      "name": "Acción por infracción de marca",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "priceCurrency": "USD",
+       "minPrice": "400"
+      }
+     }
+    ]
+   },
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html",
+   "name": "Marcas confundibles en Ecuador: cómo lo analiza el SENADI",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Marcas parecidas: los tres planos que compara el SENADI",
+   "description": "Compara en forma sucesiva y con visión de conjunto. Cómo se argumenta que no hay confusión.",
+   "url": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html",
+   "datePublished": "2026-05-01",
+   "dateModified": "2026-09-22",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "marcas confundibles Ecuador",
+    "similitud fonética",
+    "similitud ideológica",
+    "conexión competitiva",
+    "cotejo sucesivo",
+    "consumidor medio",
+    "riesgo de asociación",
+    "Decisión 486"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-directa",
+     ".faq-answer",
+     "h2"
+    ]
+   },
+   "citation": [
+    {
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 136 (Riesgo de confusión)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 137 (Competencia desleal)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html",
-      "name": "Marcas confundibles en Ecuador: cómo lo analiza el SENADI",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Marcas parecidas: los tres planos que compara el SENADI",
-      "description": "Compara en forma sucesiva y con visión de conjunto. Cómo se argumenta que no hay confusión.",
-      "url": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html",
-      "datePublished": "2026-05-01",
-      "dateModified": "2026-09-22",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["marcas confundibles Ecuador","similitud fonética","similitud ideológica","conexión competitiva","cotejo sucesivo","consumidor medio","riesgo de asociación","Decisión 486"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-directa",".faq-answer","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 136 (Riesgo de confusión)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 137 (Competencia desleal)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 146 (Oposiciones)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 150 (Examen de registrabilidad)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 224 (Nombre comercial)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Tribunal de Justicia de la Comunidad Andina — Criterios de cotejo sucesivo y visión de conjunto"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html#webpage"},
-      "articleSection": ["Marcas","Propiedad Intelectual","SENADI","Análisis de confundibilidad"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 146 (Oposiciones)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Marcas confundibles en Ecuador","item": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 150 (Examen de registrabilidad)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿El SENADI compara las marcas una al lado de la otra?","acceptedAnswer": {"@type": "Answer","text": "No. Aplica cotejo sucesivo y no simultáneo: valora cómo las encuentra el consumidor, una después de otra y con memoria imperfecta. Por eso un escrito que exhibe ambos signos juntos para señalar diferencias está argumentando contra el método que se le va a aplicar."}},
-        {"@type": "Question","name": "¿Pueden ser confundibles dos marcas que se escriben distinto?","acceptedAnswer": {"@type": "Answer","text": "Sí. El cotejo no es ortográfico. En el plano fonético importa cómo suenan al pronunciarlas, y en el conceptual qué idea transmiten: una traducción, un sinónimo o una evocación equivalente pueden generar riesgo de confusión aunque la grafía sea completamente distinta."}},
-        {"@type": "Question","name": "¿Dos marcas en clases distintas pueden ser confundibles en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "Sí, cuando existe conexión competitiva. La clasificación de Niza es una herramienta administrativa, no un mapa del mercado. Se examinan canales de comercialización, medios de publicidad, finalidad de uso y público objetivo: si los mercados se tocan, la diferencia de clases no resuelve por sí sola."}},
-        {"@type": "Question","name": "¿Quién es el consumidor medio que toma como referencia el SENADI?","acceptedAnswer": {"@type": "Answer","text": "El consumidor habitual del sector concreto, no un experto ni un comprador distraído. Su grado de atención varía según el producto: no se examina igual un medicamento que un caramelo, y ese matiz se puede argumentar en el escrito."}},
-        {"@type": "Question","name": "¿Qué es el riesgo de asociación en materia marcaria?","acceptedAnswer": {"@type": "Answer","text": "Es la posibilidad de que el consumidor no confunda los productos entre sí, pero sí crea que provienen de empresas vinculadas. Basta con eso para que exista riesgo relevante: no se exige confusión directa. Aplica con particular fuerza a las marcas notorias."}},
-        {"@type": "Question","name": "¿Sirve alegar que comparten una palabra si esa palabra la usa todo el sector?","acceptedAnswer": {"@type": "Answer","text": "Es un argumento débil. Un término de uso común en el rubro no puede monopolizarse, y si la similitud recae solo sobre esa partícula, el parecido no genera un derecho de exclusión. Suele ser, de hecho, un buen argumento para quien se defiende."}},
-        {"@type": "Question","name": "¿Qué plano pesa más en el análisis de confundibilidad?","acceptedAnswer": {"@type": "Answer","text": "Depende del producto y del signo. En marcas figurativas y compra en percha suele dominar el visual; en productos que se piden hablando, el fonético; en copias sofisticadas que evitan el parecido literal, el conceptual. El análisis es integral: no se resuelve por un solo plano."}},
-        {"@type": "Question","name": "¿Conviene citar jurisprudencia andina en el escrito ante el SENADI?","acceptedAnswer": {"@type": "Answer","text": "Sí, pero solo sentencias verificadas en la fuente oficial del Tribunal Andino. Circulan en internet números de interpretaciones prejudiciales atribuidos a criterios que no les corresponden. Una cita que el examinador no encuentra resta credibilidad al escrito completo."}},
-        {"@type": "Question","name": "¿Qué elementos de un signo son los que más pesan en el cotejo?","acceptedAnswer": {"@type": "Answer","text": "Los elementos dominantes: la raíz denominativa y el gráfico principal. Los añadidos descriptivos —como 'premium', 'express' o indicaciones del giro del negocio— aportan poca distintividad y, por eso, no son el eje del análisis."}},
-        {"@type": "Question","name": "¿Se puede invocar la confundibilidad si no tengo registro previo?","acceptedAnswer": {"@type": "Answer","text": "Se puede, pero cambia la base. Sin registro, el derecho hay que acreditarlo con prueba de uso real, público y continuado en el mercado ecuatoriano (nombre comercial, Art. 224). La confundibilidad en abstracto no basta: hay que vincularla a un derecho previo documentado."}},
-        {"@type": "Question","name": "¿Cómo se prueba la conexión competitiva entre dos clases distintas?","acceptedAnswer": {"@type": "Answer","text": "Con análisis de mercado: canales de comercialización compartidos, medios de publicidad cruzada, público objetivo coincidente, finalidad de uso relacionada. No se afirma: se documenta. Es el argumento que decide los casos más difíciles entre clases separadas."}},
-        {"@type": "Question","name": "¿Cuánto cuesta que Juristam analice la confundibilidad de mi caso?","acceptedAnswer": {"@type": "Answer","text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye el análisis de confundibilidad en los tres planos, la evaluación de conexión competitiva y el diseño de la estrategia. Se descuenta del servicio completo. El servicio de oposición tiene un costo desde $400 según la complejidad."}}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 224 (Nombre comercial)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Tribunal de Justicia de la Comunidad Andina — Criterios de cotejo sucesivo y visión de conjunto"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Propiedad Intelectual",
+    "SENADI",
+    "Análisis de confundibilidad"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Marcas confundibles en Ecuador",
+     "item": "https://juristam.net/blog/marca-confundible-similitud-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿El SENADI compara las marcas una al lado de la otra?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Aplica cotejo sucesivo y no simultáneo: valora cómo las encuentra el consumidor, una después de otra y con memoria imperfecta. Por eso un escrito que exhibe ambos signos juntos para señalar diferencias está argumentando contra el método que se le va a aplicar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Pueden ser confundibles dos marcas que se escriben distinto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El cotejo no es ortográfico. En el plano fonético importa cómo suenan al pronunciarlas, y en el conceptual qué idea transmiten: una traducción, un sinónimo o una evocación equivalente pueden generar riesgo de confusión aunque la grafía sea completamente distinta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Dos marcas en clases distintas pueden ser confundibles en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, cuando existe conexión competitiva. La clasificación de Niza es una herramienta administrativa, no un mapa del mercado. Se examinan canales de comercialización, medios de publicidad, finalidad de uso y público objetivo: si los mercados se tocan, la diferencia de clases no resuelve por sí sola."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Quién es el consumidor medio que toma como referencia el SENADI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El consumidor habitual del sector concreto, no un experto ni un comprador distraído. Su grado de atención varía según el producto: no se examina igual un medicamento que un caramelo, y ese matiz se puede argumentar en el escrito."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es el riesgo de asociación en materia marcaria?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es la posibilidad de que el consumidor no confunda los productos entre sí, pero sí crea que provienen de empresas vinculadas. Basta con eso para que exista riesgo relevante: no se exige confusión directa. Aplica con particular fuerza a las marcas notorias."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Sirve alegar que comparten una palabra si esa palabra la usa todo el sector?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es un argumento débil. Un término de uso común en el rubro no puede monopolizarse, y si la similitud recae solo sobre esa partícula, el parecido no genera un derecho de exclusión. Suele ser, de hecho, un buen argumento para quien se defiende."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué plano pesa más en el análisis de confundibilidad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende del producto y del signo. En marcas figurativas y compra en percha suele dominar el visual; en productos que se piden hablando, el fonético; en copias sofisticadas que evitan el parecido literal, el conceptual. El análisis es integral: no se resuelve por un solo plano."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Conviene citar jurisprudencia andina en el escrito ante el SENADI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, pero solo sentencias verificadas en la fuente oficial del Tribunal Andino. Circulan en internet números de interpretaciones prejudiciales atribuidos a criterios que no les corresponden. Una cita que el examinador no encuentra resta credibilidad al escrito completo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué elementos de un signo son los que más pesan en el cotejo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los elementos dominantes: la raíz denominativa y el gráfico principal. Los añadidos descriptivos —como 'premium', 'express' o indicaciones del giro del negocio— aportan poca distintividad y, por eso, no son el eje del análisis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Se puede invocar la confundibilidad si no tengo registro previo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Se puede, pero cambia la base. Sin registro, el derecho hay que acreditarlo con prueba de uso real, público y continuado en el mercado ecuatoriano (nombre comercial, Art. 224). La confundibilidad en abstracto no basta: hay que vincularla a un derecho previo documentado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se prueba la conexión competitiva entre dos clases distintas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Con análisis de mercado: canales de comercialización compartidos, medios de publicidad cruzada, público objetivo coincidente, finalidad de uso relacionada. No se afirma: se documenta. Es el argumento que decide los casos más difíciles entre clases separadas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta que Juristam analice la confundibilidad de mi caso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye el análisis de confundibilidad en los tres planos, la evaluación de conexión competitiva y el diseño de la estrategia. Se descuenta del servicio completo. El servicio de oposición tiene un costo desde $400 según la complejidad."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

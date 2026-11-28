@@ -36,105 +36,318 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Derecho médico",
+    "Consentimiento informado",
+    "Protección de datos de salud",
+    "Responsabilidad civil médica",
+    "Responsabilidad penal médica",
+    "Lex artis",
+    "LOPDP",
+    "COIP Art. 146",
+    "Derecho sanitario"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Asesoría en consentimiento informado, protección de datos de salud, responsabilidad civil y penal médica, auditoría de cumplimiento para consultorios y clínicas, defensa en procesos por mala práctica"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/derecho-medico-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/derecho-medico-ecuador.html",
+   "name": "Derecho médico en Ecuador: guía completa para profesionales de la salud",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/derecho-medico-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Derecho médico en Ecuador: la guía para médicos y clínicas",
+   "description": "Consentimiento informado, protección de datos de salud, responsabilidad civil y penal, y cumplimiento administrativo. La guía completa del derecho médico ecuatoriano.",
+   "url": "https://juristam.net/blog/derecho-medico-ecuador.html",
+   "datePublished": "2026-10-01",
+   "dateModified": "2026-10-03",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "derecho médico Ecuador",
+    "consentimiento informado",
+    "protección datos salud",
+    "responsabilidad civil médica",
+    "mala práctica profesional",
+    "lex artis",
+    "LOPDP salud",
+    "COIP Art. 146"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-rapida",
+     ".faq-answer",
+     ".callout-danger",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Derecho médico","Consentimiento informado","Protección de datos de salud","Responsabilidad civil médica","Responsabilidad penal médica","Lex artis","LOPDP","COIP Art. 146","Derecho sanitario"]
+     "@type": "Legislation",
+     "name": "Constitución del Ecuador — Art. 362 (Derecho a la salud y consentimiento informado)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Asesoría en consentimiento informado, protección de datos de salud, responsabilidad civil y penal médica, auditoría de cumplimiento para consultorios y clínicas, defensa en procesos por mala práctica"
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Salud — Arts. 7, 202, 203 y 204"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Ley de Derechos y Amparo al Paciente — Arts. 5 y 6"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/derecho-medico-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/derecho-medico-ecuador.html",
-      "name": "Derecho médico en Ecuador: guía completa para profesionales de la salud",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/derecho-medico-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Derecho médico en Ecuador: la guía para médicos y clínicas",
-      "description": "Consentimiento informado, protección de datos de salud, responsabilidad civil y penal, y cumplimiento administrativo. La guía completa del derecho médico ecuatoriano.",
-      "url": "https://juristam.net/blog/derecho-medico-ecuador.html",
-      "datePublished": "2026-10-01",
-      "dateModified": "2026-10-03",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["derecho médico Ecuador","consentimiento informado","protección datos salud","responsabilidad civil médica","mala práctica profesional","lex artis","LOPDP salud","COIP Art. 146"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-rapida",".faq-answer",".callout-danger","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Constitución del Ecuador — Art. 362 (Derecho a la salud y consentimiento informado)"},
-        {"@type": "Legislation","name": "Ley Orgánica de Salud — Arts. 7, 202, 203 y 204"},
-        {"@type": "Legislation","name": "Ley de Derechos y Amparo al Paciente — Arts. 5 y 6"},
-        {"@type": "Legislation","name": "Acuerdo Ministerial 5316 (Consentimiento Informado en Práctica Asistencial)"},
-        {"@type": "Legislation","name": "Constitución del Ecuador — Art. 54 (Responsabilidad por mala práctica profesional)"},
-        {"@type": "Legislation","name": "Fiscalía General del Estado — Boletín 301-DC-2023, Tribunal de Garantías Penales de Cotopaxi, 30 de marzo de 2023"},
-        {"@type": "Legislation","name": "Código Orgánico Integral Penal (COIP) — Art. 27 (Culpa)"},
-        {"@type": "Legislation","name": "Código Orgánico Integral Penal (COIP) — Art. 146 (Homicidio culposo por mala práctica profesional)"},
-        {"@type": "Legislation","name": "Código Orgánico Integral Penal (COIP) — Art. 152 (Lesiones)"},
-        {"@type": "Legislation","name": "Ley Orgánica de Protección de Datos Personales (LOPDP)"},
-        {"@type": "Legislation","name": "Reglamento General a la LOPDP (2023)"},
-        {"@type": "Legislation","name": "Código Civil del Ecuador — Art. 2229 (Responsabilidad extracontractual)"},
-        {"@type": "Legislation","name": "Corte Nacional de Justicia — Sentencia de casación en Juicio No. 17230-2018-15527 (28-feb-2024)"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/derecho-medico-ecuador.html#webpage"},
-      "articleSection": ["Derecho Médico","Consentimiento Informado","Protección de Datos","Responsabilidad Profesional"]
+     "@type": "Legislation",
+     "name": "Acuerdo Ministerial 5316 (Consentimiento Informado en Práctica Asistencial)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Derecho Médico","item": "https://juristam.net/blog/derecho-medico-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Guía completa","item": "https://juristam.net/blog/derecho-medico-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Constitución del Ecuador — Art. 54 (Responsabilidad por mala práctica profesional)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Qué es el derecho médico y por qué importa a los profesionales de la salud?","acceptedAnswer": {"@type": "Answer","text": "Es el conjunto de normas que regulan el ejercicio profesional de la medicina: consentimiento informado, historia clínica, protección de datos de salud, responsabilidad civil y penal, y cumplimiento administrativo. Importa porque cada una de esas áreas puede activar consecuencias legales —desde una multa administrativa hasta una condena penal— si no se cumple con los estándares exigidos."}},
-        {"@type": "Question","name": "¿Cuáles son las principales áreas del derecho médico en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "Son cinco: consentimiento informado (Acuerdo Ministerial 5316), protección de datos de salud (LOPDP), responsabilidad civil por daño (Código Civil Art. 2229), responsabilidad penal por mala práctica (COIP Arts. 146 y 152) y cumplimiento administrativo ante la autoridad sanitaria. Cada una tiene sus propios requisitos, plazos y consecuencias."}},
-        {"@type": "Question","name": "¿Qué obligaciones legales tiene un médico en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "Las principales: obtener consentimiento informado escrito para procedimientos de riesgo mayor, mantener historia clínica completa de cada paciente, proteger los datos de salud conforme a la LOPDP, actuar conforme a la lex artis de su especialidad, contar con habilitación sanitaria vigente y documentar todas las decisiones clínicas. El incumplimiento de cualquiera activa responsabilidad específica."}},
-        {"@type": "Question","name": "¿Cuál es la diferencia entre responsabilidad civil y penal médica?","acceptedAnswer": {"@type": "Answer","text": "La civil busca indemnizar el daño causado y se tramita ante la justicia ordinaria con base en el Código Civil Art. 2229. La penal busca sancionar la infracción al deber objetivo de cuidado y se tramita ante la Fiscalía con base en el COIP Arts. 146 y 152. Un mismo hecho puede generar ambas responsabilidades en paralelo. La penal busca sancionar al profesional y puede terminar en prisión efectiva."}},
-        {"@type": "Question","name": "¿Qué es la lex artis y cómo se aplica en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "Es la forma habitual y diligente de actuar en la profesión: protocolos, guías clínicas, literatura científica y estándares de la especialidad. La responsabilidad surge cuando se actúa fuera de ese estándar de forma negligente, imprudente o imperita. Cada especialidad tiene su propia lex artis y el análisis judicial debe considerar la complejidad del acto médico y las circunstancias concretas."}},
-        {"@type": "Question","name": "¿Es obligatorio tener un seguro de responsabilidad civil médica?","acceptedAnswer": {"@type": "Answer","text": "No es obligatorio por ley, pero para especialidades de alto riesgo (neurocirugía, cirugía plástica, trasplantes, obstetricia) es prácticamente indispensable. La exposición patrimonial sin cobertura puede ser significativa frente a una indemnización de seis cifras más honorarios de defensa penal y civil."}},
-        {"@type": "Question","name": "¿Qué sanción tiene la mala práctica profesional en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "El COIP Art. 146 sanciona el homicidio culposo por mala práctica profesional con 1 a 3 años de prisión cuando se infringe el deber objetivo de cuidado y se causa la muerte. La pena se eleva a 3 a 5 años cuando el resultado se produce por acciones innecesarias, peligrosas e ilegítimas. El artículo no contempla la inhabilitación, pero el tribunal puede imponerla por el régimen general de penas del COIP: en la sentencia de Cotopaxi de 2023 fueron cuatro años, los mismos que la condena."}},
-        {"@type": "Question","name": "¿Cómo se protegen los datos de salud de los pacientes según la LOPDP?","acceptedAnswer": {"@type": "Answer","text": "Los datos de salud son datos sensibles y la LOPDP exige consentimiento explícito del titular, finalidad determinada, custodia, acceso restringido y trazabilidad. Compartir historia clínica por WhatsApp, correo personal o nube sin cifrar es una infracción. Las sanciones pueden ser administrativas y, en casos graves, penales."}},
-        {"@type": "Question","name": "¿Qué pasa si no tengo consentimiento informado por escrito?","acceptedAnswer": {"@type": "Answer","text": "En procedimientos de riesgo mayor, la constancia escrita es obligatoria conforme al Acuerdo Ministerial 5316. Sin documento, la carga probatoria se invierte en contra del médico: cualquier complicación se presume como falta de información, y el deber de información es autónomo del resultado clínico según la Corte Nacional de Justicia."}},
-        {"@type": "Question","name": "¿Puedo ser demandado aunque haya operado correctamente?","acceptedAnswer": {"@type": "Answer","text": "Sí. La Corte Nacional ha establecido que el deber de información es autónomo del resultado clínico. Puede haber responsabilidad por daño moral si no se documentó adecuadamente que se informó al paciente sobre un riesgo específico que luego se materializó, aunque la técnica quirúrgica haya sido impecable. La defensa no está en la técnica: está en el papel."}},
-        {"@type": "Question","name": "¿Cada cuánto conviene hacer una auditoría legal del consultorio?","acceptedAnswer": {"@type": "Answer","text": "Anualmente, o cuando cambie la normativa, el volumen de procedimientos o la especialidad. La auditoría revisa consentimientos, historia clínica, manejo de datos, habilitación sanitaria, contratos con clínicas y cobertura de seguro. Detecta puntos de exposición antes de que ocurra un problema."}},
-        {"@type": "Question","name": "¿Cuánto cuesta la asesoría legal para profesionales de la salud?","acceptedAnswer": {"@type": "Answer","text": "La evaluación inicial de $45 (virtual) o $85 (presencial) incluye la revisión de la documentación, el análisis de exposición por área y la recomendación de medidas correctivas. Se descuenta del servicio completo. El diseño de un sistema de gestión legal para consultorio o equipo quirúrgico tiene un costo desde $350. La defensa en un proceso por mala práctica desde $400."}}
-      ]
+     "@type": "Legislation",
+     "name": "Fiscalía General del Estado — Boletín 301-DC-2023, Tribunal de Garantías Penales de Cotopaxi, 30 de marzo de 2023"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Orgánico Integral Penal (COIP) — Art. 27 (Culpa)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Orgánico Integral Penal (COIP) — Art. 146 (Homicidio culposo por mala práctica profesional)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Orgánico Integral Penal (COIP) — Art. 152 (Lesiones)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Protección de Datos Personales (LOPDP)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Reglamento General a la LOPDP (2023)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador — Art. 2229 (Responsabilidad extracontractual)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Corte Nacional de Justicia — Sentencia de casación en Juicio No. 17230-2018-15527 (28-feb-2024)"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/derecho-medico-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Derecho Médico",
+    "Consentimiento Informado",
+    "Protección de Datos",
+    "Responsabilidad Profesional"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Médico",
+     "item": "https://juristam.net/blog/derecho-medico-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Guía completa",
+     "item": "https://juristam.net/blog/derecho-medico-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es el derecho médico y por qué importa a los profesionales de la salud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es el conjunto de normas que regulan el ejercicio profesional de la medicina: consentimiento informado, historia clínica, protección de datos de salud, responsabilidad civil y penal, y cumplimiento administrativo. Importa porque cada una de esas áreas puede activar consecuencias legales —desde una multa administrativa hasta una condena penal— si no se cumple con los estándares exigidos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuáles son las principales áreas del derecho médico en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Son cinco: consentimiento informado (Acuerdo Ministerial 5316), protección de datos de salud (LOPDP), responsabilidad civil por daño (Código Civil Art. 2229), responsabilidad penal por mala práctica (COIP Arts. 146 y 152) y cumplimiento administrativo ante la autoridad sanitaria. Cada una tiene sus propios requisitos, plazos y consecuencias."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué obligaciones legales tiene un médico en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Las principales: obtener consentimiento informado escrito para procedimientos de riesgo mayor, mantener historia clínica completa de cada paciente, proteger los datos de salud conforme a la LOPDP, actuar conforme a la lex artis de su especialidad, contar con habilitación sanitaria vigente y documentar todas las decisiones clínicas. El incumplimiento de cualquiera activa responsabilidad específica."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuál es la diferencia entre responsabilidad civil y penal médica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La civil busca indemnizar el daño causado y se tramita ante la justicia ordinaria con base en el Código Civil Art. 2229. La penal busca sancionar la infracción al deber objetivo de cuidado y se tramita ante la Fiscalía con base en el COIP Arts. 146 y 152. Un mismo hecho puede generar ambas responsabilidades en paralelo. La penal busca sancionar al profesional y puede terminar en prisión efectiva."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es la lex artis y cómo se aplica en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es la forma habitual y diligente de actuar en la profesión: protocolos, guías clínicas, literatura científica y estándares de la especialidad. La responsabilidad surge cuando se actúa fuera de ese estándar de forma negligente, imprudente o imperita. Cada especialidad tiene su propia lex artis y el análisis judicial debe considerar la complejidad del acto médico y las circunstancias concretas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Es obligatorio tener un seguro de responsabilidad civil médica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No es obligatorio por ley, pero para especialidades de alto riesgo (neurocirugía, cirugía plástica, trasplantes, obstetricia) es prácticamente indispensable. La exposición patrimonial sin cobertura puede ser significativa frente a una indemnización de seis cifras más honorarios de defensa penal y civil."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué sanción tiene la mala práctica profesional en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El COIP Art. 146 sanciona el homicidio culposo por mala práctica profesional con 1 a 3 años de prisión cuando se infringe el deber objetivo de cuidado y se causa la muerte. La pena se eleva a 3 a 5 años cuando el resultado se produce por acciones innecesarias, peligrosas e ilegítimas. El artículo no contempla la inhabilitación, pero el tribunal puede imponerla por el régimen general de penas del COIP: en la sentencia de Cotopaxi de 2023 fueron cuatro años, los mismos que la condena."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se protegen los datos de salud de los pacientes según la LOPDP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los datos de salud son datos sensibles y la LOPDP exige consentimiento explícito del titular, finalidad determinada, custodia, acceso restringido y trazabilidad. Compartir historia clínica por WhatsApp, correo personal o nube sin cifrar es una infracción. Las sanciones pueden ser administrativas y, en casos graves, penales."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si no tengo consentimiento informado por escrito?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En procedimientos de riesgo mayor, la constancia escrita es obligatoria conforme al Acuerdo Ministerial 5316. Sin documento, la carga probatoria se invierte en contra del médico: cualquier complicación se presume como falta de información, y el deber de información es autónomo del resultado clínico según la Corte Nacional de Justicia."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo ser demandado aunque haya operado correctamente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. La Corte Nacional ha establecido que el deber de información es autónomo del resultado clínico. Puede haber responsabilidad por daño moral si no se documentó adecuadamente que se informó al paciente sobre un riesgo específico que luego se materializó, aunque la técnica quirúrgica haya sido impecable. La defensa no está en la técnica: está en el papel."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cada cuánto conviene hacer una auditoría legal del consultorio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Anualmente, o cuando cambie la normativa, el volumen de procedimientos o la especialidad. La auditoría revisa consentimientos, historia clínica, manejo de datos, habilitación sanitaria, contratos con clínicas y cobertura de seguro. Detecta puntos de exposición antes de que ocurra un problema."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta la asesoría legal para profesionales de la salud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La evaluación inicial de $45 (virtual) o $85 (presencial) incluye la revisión de la documentación, el análisis de exposición por área y la recomendación de medidas correctivas. Se descuenta del servicio completo. El diseño de un sistema de gestión legal para consultorio o equipo quirúrgico tiene un costo desde $350. La defensa en un proceso por mala práctica desde $400."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

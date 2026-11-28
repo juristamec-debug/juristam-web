@@ -34,95 +34,277 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Registro de marcas en Ecuador",
+    "Marca denominativa",
+    "Marca figurativa",
+    "Marca mixta",
+    "Lema comercial",
+    "Estrategia de signos",
+    "Decisión 486 CAN",
+    "COESC"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Registro estratégico de marcas ante el SENADI",
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/logo-slogan-registro-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/logo-slogan-registro-ecuador.html",
+   "name": "Registrar logo y eslogan en Ecuador: qué protege cada uno",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/logo-slogan-registro-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "La palabra, el logo y el eslogan se protegen por separado",
+   "description": "Son tres signos distintos. Cuál te conviene registrar primero y qué pasa si solo registras uno.",
+   "url": "https://juristam.net/blog/logo-slogan-registro-ecuador.html",
+   "datePublished": "2026-05-12",
+   "dateModified": "2026-09-21",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "registrar logo Ecuador",
+    "registrar eslogan Ecuador",
+    "marca denominativa",
+    "marca figurativa",
+    "marca mixta",
+    "lema comercial",
+    "estrategia de signos",
+    "rebranding marca"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-directa",
+     ".faq-answer",
+     "h2",
+     ".callout-danger"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Registro de marcas en Ecuador","Marca denominativa","Marca figurativa","Marca mixta","Lema comercial","Estrategia de signos","Decisión 486 CAN","COESC"]
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 134 (Signos registrables)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Registro estratégico de marcas ante el SENADI"
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 135 (Prohibiciones absolutas)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 136 (Riesgo de confusión)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/logo-slogan-registro-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/logo-slogan-registro-ecuador.html",
-      "name": "Registrar logo y eslogan en Ecuador: qué protege cada uno",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/logo-slogan-registro-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "La palabra, el logo y el eslogan se protegen por separado",
-      "description": "Son tres signos distintos. Cuál te conviene registrar primero y qué pasa si solo registras uno.",
-      "url": "https://juristam.net/blog/logo-slogan-registro-ecuador.html",
-      "datePublished": "2026-05-12",
-      "dateModified": "2026-09-21",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["registrar logo Ecuador","registrar eslogan Ecuador","marca denominativa","marca figurativa","marca mixta","lema comercial","estrategia de signos","rebranding marca"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-directa",".faq-answer","h2",".callout-danger"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 134 (Signos registrables)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 135 (Prohibiciones absolutas)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 136 (Riesgo de confusión)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 137 (Competencia desleal)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Decisión 486 — Arts. 175 a 179 (Lema comercial)"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/logo-slogan-registro-ecuador.html#webpage"},
-      "articleSection": ["Marcas","Propiedad Intelectual","SENADI","Estrategia de signos"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 137 (Competencia desleal)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Registrar logo y eslogan en Ecuador","item": "https://juristam.net/blog/logo-slogan-registro-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Qué conviene registrar primero, el nombre o el logo?","acceptedAnswer": {"@type": "Answer","text": "El nombre, salvo casos muy particulares. El registro denominativo protege la palabra escrita de cualquier forma, que es lo que el consumidor pide, busca y recomienda. El diseño suele cambiar con el tiempo; la palabra permanece."}},
-        {"@type": "Question","name": "¿Registrar el logo protege también el nombre?","acceptedAnswer": {"@type": "Answer","text": "No de forma equivalente. Un registro figurativo protege esa imagen concreta. Otro podría usar la misma palabra con un diseño distinto, y tu registro figurativo no lo alcanza con la misma fuerza que uno denominativo sobre el nombre."}},
-        {"@type": "Question","name": "¿Qué es una marca mixta?","acceptedAnswer": {"@type": "Answer","text": "La que combina palabra y diseño en un conjunto. Protege esa combinación tal como fue registrada: si el diseño cambia sustancialmente, la correspondencia entre lo registrado y lo usado se debilita, y el registro pierde eficacia frente a usos parecidos."}},
-        {"@type": "Question","name": "¿Se puede registrar un eslogan en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "Sí, si tiene distintividad. Una frase puramente descriptiva o elogiosa no se registra, porque nadie puede apropiarse de expresiones que todos los competidores necesitan usar. La distintividad es el filtro que aplica el examen de registrabilidad."}},
-        {"@type": "Question","name": "¿Qué pasa con mi registro si cambio de logo?","acceptedAnswer": {"@type": "Answer","text": "El registro sigue protegiendo el conjunto anterior. Conviene evaluar en ese momento si corresponde un registro nuevo, sobre todo si el signo que realmente usas ya no coincide con el que consta registrado. La discrepancia entre lo registrado y lo usado debilita la posición en una discusión."}},
-        {"@type": "Question","name": "¿Debo registrar cada versión del logo?","acceptedAnswer": {"@type": "Answer","text": "No cada variación menor, pero sí conviene cubrir la versión principal que efectivamente se usa. Un registro que protege una imagen que nadie ve en el mercado sirve de poco en una discusión de confundibilidad o de infracción."}},
-        {"@type": "Question","name": "¿El registro del logo cubre todos los colores?","acceptedAnswer": {"@type": "Answer","text": "Depende de cómo se solicitó. Registrar reivindicando colores específicos limita el alcance a esa combinación; hacerlo sin reivindicación de color suele dar un margen más amplio frente a usos del mismo diseño en otros colores. Es una decisión técnica que conviene tomar antes de presentar."}},
-        {"@type": "Question","name": "¿Cada signo paga su propia tasa?","acceptedAnswer": {"@type": "Answer","text": "Sí. Nombre, logo y eslogan son solicitudes independientes, cada una con su propia tasa por clase ante el SENADI. Eso significa que registrar los tres signos en dos clases implica seis tasas oficiales, además de los honorarios profesionales."}},
-        {"@type": "Question","name": "¿Conviene registrar un eslogan que voy a cambiar en un año?","acceptedAnswer": {"@type": "Answer","text": "Rara vez. El eslogan de campaña tiene vida corta y registrar cada frase que se lanza en publicidad no justifica la tasa. Sí tiene sentido registrar la frase que define el posicionamiento estable de la empresa por varios años."}},
-        {"@type": "Question","name": "¿Un diseño de empaque se protege como marca?","acceptedAnswer": {"@type": "Answer","text": "Depende del caso. El diseño de empaque puede tener protección por otras vías (diseño industrial, derechos de autor) además del sistema marcario, y las marcas tridimensionales tienen requisitos propios de distintividad. Son sistemas distintos que conviene evaluar de forma coordinada."}}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Arts. 175 a 179 (Lema comercial)"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/logo-slogan-registro-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Propiedad Intelectual",
+    "SENADI",
+    "Estrategia de signos"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Registrar logo y eslogan en Ecuador",
+     "item": "https://juristam.net/blog/logo-slogan-registro-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué conviene registrar primero, el nombre o el logo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El nombre, salvo casos muy particulares. El registro denominativo protege la palabra escrita de cualquier forma, que es lo que el consumidor pide, busca y recomienda. El diseño suele cambiar con el tiempo; la palabra permanece."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Registrar el logo protege también el nombre?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No de forma equivalente. Un registro figurativo protege esa imagen concreta. Otro podría usar la misma palabra con un diseño distinto, y tu registro figurativo no lo alcanza con la misma fuerza que uno denominativo sobre el nombre."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es una marca mixta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La que combina palabra y diseño en un conjunto. Protege esa combinación tal como fue registrada: si el diseño cambia sustancialmente, la correspondencia entre lo registrado y lo usado se debilita, y el registro pierde eficacia frente a usos parecidos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Se puede registrar un eslogan en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, si tiene distintividad. Una frase puramente descriptiva o elogiosa no se registra, porque nadie puede apropiarse de expresiones que todos los competidores necesitan usar. La distintividad es el filtro que aplica el examen de registrabilidad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa con mi registro si cambio de logo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El registro sigue protegiendo el conjunto anterior. Conviene evaluar en ese momento si corresponde un registro nuevo, sobre todo si el signo que realmente usas ya no coincide con el que consta registrado. La discrepancia entre lo registrado y lo usado debilita la posición en una discusión."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Debo registrar cada versión del logo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No cada variación menor, pero sí conviene cubrir la versión principal que efectivamente se usa. Un registro que protege una imagen que nadie ve en el mercado sirve de poco en una discusión de confundibilidad o de infracción."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El registro del logo cubre todos los colores?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de cómo se solicitó. Registrar reivindicando colores específicos limita el alcance a esa combinación; hacerlo sin reivindicación de color suele dar un margen más amplio frente a usos del mismo diseño en otros colores. Es una decisión técnica que conviene tomar antes de presentar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cada signo paga su propia tasa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Nombre, logo y eslogan son solicitudes independientes, cada una con su propia tasa por clase ante el SENADI. Eso significa que registrar los tres signos en dos clases implica seis tasas oficiales, además de los honorarios profesionales."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Conviene registrar un eslogan que voy a cambiar en un año?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Rara vez. El eslogan de campaña tiene vida corta y registrar cada frase que se lanza en publicidad no justifica la tasa. Sí tiene sentido registrar la frase que define el posicionamiento estable de la empresa por varios años."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Un diseño de empaque se protege como marca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende del caso. El diseño de empaque puede tener protección por otras vías (diseño industrial, derechos de autor) además del sistema marcario, y las marcas tridimensionales tienen requisitos propios de distintividad. Son sistemas distintos que conviene evaluar de forma coordinada."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

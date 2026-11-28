@@ -36,251 +36,266 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Derecho sanitario",
+    "Procedimiento administrativo sancionador",
+    "ARCSA",
+    "ACESS",
+    "Clausura de establecimientos",
+    "Medidas provisionales de protección",
+    "Código Orgánico Administrativo",
+    "Permiso de funcionamiento sanitario"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Defensa en Sanciones Sanitarias y ARCSA",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Defensa en procedimientos sancionatorios de ARCSA, impugnación de sanciones sanitarias, levantamiento de clausura, retención y decomiso de producto, permisos de funcionamiento"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html",
+   "name": "ARCSA suspendió mi notificación sanitaria: qué hacer",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "El Art. 211 no solo prohíbe vender: obliga a retirar el producto. Suspensión y cancelación son distintas."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "ARCSA suspendió tu notificación: hay que retirar",
+   "description": "El Art. 211 no solo prohíbe vender: obliga a retirar el producto. Suspensión y cancelación son distintas.",
+   "url": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html",
+   "datePublished": "2026-10-26T00:00:00-05:00",
+   "dateModified": "2026-10-26T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "sanciones ARCSA",
+    "clausura ARCSA",
+    "impugnar sanción ARCSA",
+    "medidas provisionales de protección",
+    "Código Orgánico Administrativo Art 181",
+    "caducidad potestad sancionadora",
+    "permiso de funcionamiento ARCSA 2026"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Derecho sanitario",
-        "Procedimiento administrativo sancionador",
-        "ARCSA",
-        "ACESS",
-        "Clausura de establecimientos",
-        "Medidas provisionales de protección",
-        "Código Orgánico Administrativo",
-        "Permiso de funcionamiento sanitario"
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 180, 181, 182, 203, 204, 219, 224, 244, 245, 251, 252, 257, 259, 260"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Defensa en Sanciones Sanitarias y ARCSA",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Defensa en procedimientos sancionatorios de ARCSA, impugnación de sanciones sanitarias, levantamiento de clausura, retención y decomiso de producto, permisos de funcionamiento"
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Salud — Arts. 217, 240, 247, 254"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Resolución ARCSA-DE-2023-001-AKRG (Registro Oficial 238, 26-ene-2023) — permiso de funcionamiento sanitario"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html",
-      "name": "ARCSA suspendió mi notificación sanitaria: qué hacer",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "El Art. 211 no solo prohíbe vender: obliga a retirar el producto. Suspensión y cancelación son distintas."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "ARCSA suspendió tu notificación: hay que retirar",
-      "description": "El Art. 211 no solo prohíbe vender: obliga a retirar el producto. Suspensión y cancelación son distintas.",
-      "url": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html",
-      "datePublished": "2026-10-26T00:00:00-05:00",
-      "dateModified": "2026-10-26T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "sanciones ARCSA",
-        "clausura ARCSA",
-        "impugnar sanción ARCSA",
-        "medidas provisionales de protección",
-        "Código Orgánico Administrativo Art 181",
-        "caducidad potestad sancionadora",
-        "permiso de funcionamiento ARCSA 2026"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 180, 181, 182, 203, 204, 219, 224, 244, 245, 251, 252, 257, 259, 260"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Ley Orgánica de Salud — Arts. 217, 240, 247, 254"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución ARCSA-DE-2023-001-AKRG (Registro Oficial 238, 26-ene-2023) — permiso de funcionamiento sanitario"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución ARCSA-ARCSA-2026-0007-R (10-mar-2026) — tasas de permisos de funcionamiento"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Corte Constitucional del Ecuador — sentencias 591-15-EP/20, 2242-18-EP/23, 1050-19-EP/24 y 232-21-EP/25"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Sanitario",
-      "name": "ARCSA suspendió mi notificación sanitaria: qué hacer"
+     "@type": "Legislation",
+     "name": "Resolución ARCSA-ARCSA-2026-0007-R (10-mar-2026) — tasas de permisos de funcionamiento"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Sanciones de ARCSA",
-          "item": "https://juristam.net/blog/sanciones-arcsa-ecuador.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Notificación suspendida",
-          "item": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Me suspendieron la notificación sanitaria. ¿Puedo seguir vendiendo lo que ya está en percha?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No, y además hay que retirarlo. El Art. 211 de la normativa técnica sanitaria dispone que la suspensión o cancelación de la notificación sanitaria o del código único BPM lleva implícita la prohibición de la fabricación, importación, exportación y comercialización del alimento procesado, al igual que su retiro inmediato del mercado, para su posterior disposición final siguiendo los lineamientos de la autoridad ambiental competente. Seguir vendiendo durante la suspensión agrega una infracción nueva a un expediente ya abierto. Ver qué significa exactamente una suspensión."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuál es la diferencia entre suspensión y cancelación?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La suspensión es temporal y la notificación sigue existiendo: corregido y acreditado el motivo, el producto puede volver con el mismo número. La cancelación extingue la notificación, y para volver al mercado hay que iniciar un trámite nuevo, que asigna un número distinto. El Art. 141 de la Ley Orgánica de Salud contempla ambas y faculta a la autoridad sanitaria a aplicarlas en cualquier tiempo si se comprueba que el producto o su fabricante no cumplen los requisitos, o cuando el producto pudiere provocar perjuicio a la salud. El efecto inmediato del Art. 211, en cambio, es el mismo para las dos. Ver la comparación."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿ARCSA puede suspenderme sin un procedimiento previo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 141 de la Ley Orgánica de Salud permite suspender o cancelar en cualquier tiempo, pero el Art. 138 precisa que la autoridad otorga, suspende, cancela o reinscribe previo el cumplimiento de los trámites, requisitos y plazos señalados en la Ley y sus reglamentos. Si la suspensión se adoptó como medida provisional mientras se investiga, le corre el Art. 181 del Código Orgánico Administrativo: queda sin efecto si en el término de diez días no se inicia el procedimiento, o si la resolución de iniciación no contiene un pronunciamiento expreso sobre la medida. Ver si es sanción o medida."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Me suspendieron por un documento que sí tengo. ¿Sirve de algo presentarlo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sirve, y es la defensa más directa que contempla la propia normativa. El Art. 210 establece que si la información legal o técnica presenta incumplimientos se abrirá un expediente administrativo, y que se procede con la cancelación de la notificación sanitaria en caso de que el usuario no cuente con el debido sustento. La cancelación está condicionada a la falta de sustento, de modo que aportarlo por escrito y dentro del término cambia el resultado. Lo que no sirve es tenerlo en la oficina sin incorporarlo al expediente."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué pasa si no contesto el acto de inicio?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Es el error más grave del expediente. El Art. 252 del Código Orgánico Administrativo dispone que si la o el inculpado no contesta el acto administrativo de inicio en el término de diez días, este se considerará como el dictamen previsto en el Código, cuando contenga un pronunciamiento preciso acerca de la responsabilidad imputada. El procedimiento avanza entonces hacia la resolución con la versión de ARCSA como única versión del caso, y después solo queda impugnar dentro de su propio plazo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Una suspensión me afecta cuando tenga que renovar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, y es el costo que casi nadie calcula. El Art. 22 de la normativa técnica fija la vigencia de la notificación sanitaria en cinco años, y el Art. 46 obliga a reinscribirla dentro de los noventa días previos al vencimiento. El Art. 48 reserva la reinscripción simplificada por la VUE a los alimentos procesados que durante su período de vigencia no hubieren sido objeto de suspensión por parte de la Autoridad Sanitaria. Por eso cómo cierra el expediente importa tanto como reactivar el producto. Ver el costo que aparece dos años después."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Si se me vence la notificación mientras discuto la suspensión, ¿qué pasa?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Se activa el Art. 49 de la normativa técnica: si no se solicitó la reinscripción y la vigencia venció, se deberá iniciar un nuevo proceso de obtención del certificado de la notificación sanitaria, cancelando el importe correspondiente, y se asignará un nuevo número de notificación sanitaria. El mismo artículo añade que el usuario no podrá acogerse a lo establecido en el capítulo para agotamiento de etiquetas. Número nuevo significa etiquetas nuevas, y sin agotamiento las que tenga en bodega no se pueden usar. Por eso el reloj de los cinco años hay que vigilarlo aunque el expediente esté abierto."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo reetiquetar el producto para corregir el problema?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No por cuenta propia. El Art. 112 de la normativa técnica autoriza el agotamiento de etiquetas únicamente en supuestos tasados, entre ellos las actualizaciones de la normativa técnica sanitaria o de la reglamentación sanitaria nacional, las modificaciones que hayan sido comunicadas y aprobadas por la Agencia, y los errores tipográficos o de impresión, siempre que no causen engaño al consumidor ni percepción errónea del alimento. Y cierra señalando que si el rotulado contiene información que cause engaño al consumidor u omita datos que puedan resultar perjudiciales para la salud, no se autorizará el agotamiento de etiquetas."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto me pueden multar además de la suspensión?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En el supuesto más frecuente, el Art. 248 de la Ley Orgánica de Salud sanciona el incumplimiento de los artículos 137, 140 y primer inciso del 141, entre otros, con multa de diez salarios básicos unificados, decomiso y clausura temporal o definitiva del establecimiento. Con el salario básico de 2026, de USD 482, son USD 4.820. Y el segundo inciso del Art. 141 añade una responsabilidad aparte: el titular deberá resarcir plenamente cualquier daño que se produjere a terceros, sin perjuicio de otras acciones legales. El cuadro completo de sanciones está en la guía de sanciones de ARCSA."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Me suspendieron y además me inmovilizaron la mercadería. ¿Es normal?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Lo contempla el Art. 141 de la Ley Orgánica de Salud para un supuesto concreto: cuando se trate de certificados de buenas prácticas o rigurosamente superiores, además de la suspensión o cancelación se dispondrá la inmovilización de los bienes y productos. Si la inmovilización recayó sobre mercadería importada o se produjo en puerto, el tratamiento específico está en ARCSA retuvo mi importación. Y si además le cerraron el establecimiento, en ARCSA me clausuró el local."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Corte Constitucional del Ecuador — sentencias 591-15-EP/20, 2242-18-EP/23, 1050-19-EP/24 y 232-21-EP/25"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Sanitario",
+   "name": "ARCSA suspendió mi notificación sanitaria: qué hacer"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Sanciones de ARCSA",
+     "item": "https://juristam.net/blog/sanciones-arcsa-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Notificación suspendida",
+     "item": "https://juristam.net/blog/arcsa-suspendio-notificacion-sanitaria-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Me suspendieron la notificación sanitaria. ¿Puedo seguir vendiendo lo que ya está en percha?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, y además hay que retirarlo. El Art. 211 de la normativa técnica sanitaria dispone que la suspensión o cancelación de la notificación sanitaria o del código único BPM lleva implícita la prohibición de la fabricación, importación, exportación y comercialización del alimento procesado, al igual que su retiro inmediato del mercado, para su posterior disposición final siguiendo los lineamientos de la autoridad ambiental competente. Seguir vendiendo durante la suspensión agrega una infracción nueva a un expediente ya abierto. Ver qué significa exactamente una suspensión."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuál es la diferencia entre suspensión y cancelación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La suspensión es temporal y la notificación sigue existiendo: corregido y acreditado el motivo, el producto puede volver con el mismo número. La cancelación extingue la notificación, y para volver al mercado hay que iniciar un trámite nuevo, que asigna un número distinto. El Art. 141 de la Ley Orgánica de Salud contempla ambas y faculta a la autoridad sanitaria a aplicarlas en cualquier tiempo si se comprueba que el producto o su fabricante no cumplen los requisitos, o cuando el producto pudiere provocar perjuicio a la salud. El efecto inmediato del Art. 211, en cambio, es el mismo para las dos. Ver la comparación."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿ARCSA puede suspenderme sin un procedimiento previo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 141 de la Ley Orgánica de Salud permite suspender o cancelar en cualquier tiempo, pero el Art. 138 precisa que la autoridad otorga, suspende, cancela o reinscribe previo el cumplimiento de los trámites, requisitos y plazos señalados en la Ley y sus reglamentos. Si la suspensión se adoptó como medida provisional mientras se investiga, le corre el Art. 181 del Código Orgánico Administrativo: queda sin efecto si en el término de diez días no se inicia el procedimiento, o si la resolución de iniciación no contiene un pronunciamiento expreso sobre la medida. Ver si es sanción o medida."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Me suspendieron por un documento que sí tengo. ¿Sirve de algo presentarlo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sirve, y es la defensa más directa que contempla la propia normativa. El Art. 210 establece que si la información legal o técnica presenta incumplimientos se abrirá un expediente administrativo, y que se procede con la cancelación de la notificación sanitaria en caso de que el usuario no cuente con el debido sustento. La cancelación está condicionada a la falta de sustento, de modo que aportarlo por escrito y dentro del término cambia el resultado. Lo que no sirve es tenerlo en la oficina sin incorporarlo al expediente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si no contesto el acto de inicio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es el error más grave del expediente. El Art. 252 del Código Orgánico Administrativo dispone que si la o el inculpado no contesta el acto administrativo de inicio en el término de diez días, este se considerará como el dictamen previsto en el Código, cuando contenga un pronunciamiento preciso acerca de la responsabilidad imputada. El procedimiento avanza entonces hacia la resolución con la versión de ARCSA como única versión del caso, y después solo queda impugnar dentro de su propio plazo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Una suspensión me afecta cuando tenga que renovar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, y es el costo que casi nadie calcula. El Art. 22 de la normativa técnica fija la vigencia de la notificación sanitaria en cinco años, y el Art. 46 obliga a reinscribirla dentro de los noventa días previos al vencimiento. El Art. 48 reserva la reinscripción simplificada por la VUE a los alimentos procesados que durante su período de vigencia no hubieren sido objeto de suspensión por parte de la Autoridad Sanitaria. Por eso cómo cierra el expediente importa tanto como reactivar el producto. Ver el costo que aparece dos años después."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Si se me vence la notificación mientras discuto la suspensión, ¿qué pasa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Se activa el Art. 49 de la normativa técnica: si no se solicitó la reinscripción y la vigencia venció, se deberá iniciar un nuevo proceso de obtención del certificado de la notificación sanitaria, cancelando el importe correspondiente, y se asignará un nuevo número de notificación sanitaria. El mismo artículo añade que el usuario no podrá acogerse a lo establecido en el capítulo para agotamiento de etiquetas. Número nuevo significa etiquetas nuevas, y sin agotamiento las que tenga en bodega no se pueden usar. Por eso el reloj de los cinco años hay que vigilarlo aunque el expediente esté abierto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo reetiquetar el producto para corregir el problema?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No por cuenta propia. El Art. 112 de la normativa técnica autoriza el agotamiento de etiquetas únicamente en supuestos tasados, entre ellos las actualizaciones de la normativa técnica sanitaria o de la reglamentación sanitaria nacional, las modificaciones que hayan sido comunicadas y aprobadas por la Agencia, y los errores tipográficos o de impresión, siempre que no causen engaño al consumidor ni percepción errónea del alimento. Y cierra señalando que si el rotulado contiene información que cause engaño al consumidor u omita datos que puedan resultar perjudiciales para la salud, no se autorizará el agotamiento de etiquetas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto me pueden multar además de la suspensión?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En el supuesto más frecuente, el Art. 248 de la Ley Orgánica de Salud sanciona el incumplimiento de los artículos 137, 140 y primer inciso del 141, entre otros, con multa de diez salarios básicos unificados, decomiso y clausura temporal o definitiva del establecimiento. Con el salario básico de 2026, de USD 482, son USD 4.820. Y el segundo inciso del Art. 141 añade una responsabilidad aparte: el titular deberá resarcir plenamente cualquier daño que se produjere a terceros, sin perjuicio de otras acciones legales. El cuadro completo de sanciones está en la guía de sanciones de ARCSA."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Me suspendieron y además me inmovilizaron la mercadería. ¿Es normal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Lo contempla el Art. 141 de la Ley Orgánica de Salud para un supuesto concreto: cuando se trate de certificados de buenas prácticas o rigurosamente superiores, además de la suspensión o cancelación se dispondrá la inmovilización de los bienes y productos. Si la inmovilización recayó sobre mercadería importada o se produjo en puerto, el tratamiento específico está en ARCSA retuvo mi importación. Y si además le cerraron el establecimiento, en ARCSA me clausuró el local."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

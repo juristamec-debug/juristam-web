@@ -34,260 +34,277 @@
 <meta name="twitter:image" content="https://juristam.net/assets/img/juristam-og-1200.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Clausura de establecimientos",
+    "Intendencia General de Policía",
+    "Autoridad nacional de turismo",
+    "Cuerpo de Bomberos",
+    "Clausura municipal",
+    "ARCSA",
+    "Procedimiento administrativo sancionador",
+    "Código Orgánico Administrativo",
+    "Suspensión del acto administrativo",
+    "Nulidad del acto administrativo"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Defensa frente a clausuras de establecimientos",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Defensa frente a clausuras administrativas de establecimientos ante cualquier autoridad, peticiones de suspensión de la ejecución del acto administrativo, acreditación de corrección en el expediente, impugnación de sanciones y recursos conforme al Código Orgánico Administrativo"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html",
+   "name": "Me clausuraron el local: primero hay que saber quién lo hizo",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "Cinco autoridades pueden cerrarte, cada una con su plazo. Muchas se levantan por competencia."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Te clausuraron: primero averigua quién puso el sello",
+   "description": "Cinco autoridades pueden cerrarte, cada una con su plazo. Muchas se levantan por competencia.",
+   "url": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html",
+   "datePublished": "2026-11-01T00:00:00-05:00",
+   "dateModified": "2026-11-01T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "me clausuraron el local Ecuador",
+    "clausura de local Ecuador",
+    "quién puede clausurar un local Ecuador",
+    "reabrir local clausurado Ecuador",
+    "suspensión acto administrativo tres días",
+    "me sellaron el negocio Ecuador",
+    "clausura administrativa Ecuador defensa",
+    "levantar clausura local Ecuador"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Clausura de establecimientos",
-        "Intendencia General de Policía",
-        "Autoridad nacional de turismo",
-        "Cuerpo de Bomberos",
-        "Clausura municipal",
-        "ARCSA",
-        "Procedimiento administrativo sancionador",
-        "Código Orgánico Administrativo",
-        "Suspensión del acto administrativo",
-        "Nulidad del acto administrativo"
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 65, 70, 105, 108, 224, 226, 229, 230, 244, 245, 246, 248 y 253"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Defensa frente a clausuras de establecimientos",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Defensa frente a clausuras administrativas de establecimientos ante cualquier autoridad, peticiones de suspensión de la ejecución del acto administrativo, acreditación de corrección en el expediente, impugnación de sanciones y recursos conforme al Código Orgánico Administrativo"
+     "@type": "Legislation",
+     "name": "Constitución de la República del Ecuador — Art. 76 numeral 3 y numeral 7 letras a), h) y l)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Acuerdo Ministerial 0069 del Ministerio del Interior, Registro Oficial 475 de 25 de abril de 2019, y su reforma por Acuerdo Ministerial 0067"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html",
-      "name": "Me clausuraron el local: primero hay que saber quién lo hizo",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "Cinco autoridades pueden cerrarte, cada una con su plazo. Muchas se levantan por competencia."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Te clausuraron: primero averigua quién puso el sello",
-      "description": "Cinco autoridades pueden cerrarte, cada una con su plazo. Muchas se levantan por competencia.",
-      "url": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html",
-      "datePublished": "2026-11-01T00:00:00-05:00",
-      "dateModified": "2026-11-01T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "me clausuraron el local Ecuador",
-        "clausura de local Ecuador",
-        "quién puede clausurar un local Ecuador",
-        "reabrir local clausurado Ecuador",
-        "suspensión acto administrativo tres días",
-        "me sellaron el negocio Ecuador",
-        "clausura administrativa Ecuador defensa",
-        "levantar clausura local Ecuador"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 65, 70, 105, 108, 224, 226, 229, 230, 244, 245, 246, 248 y 253"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Constitución de la República del Ecuador — Art. 76 numeral 3 y numeral 7 letras a), h) y l)"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Acuerdo Ministerial 0069 del Ministerio del Interior, Registro Oficial 475 de 25 de abril de 2019, y su reforma por Acuerdo Ministerial 0067"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Ley de Turismo — Arts. 8 y 52, y Reglamento Turístico de Alimentos y Bebidas"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Ley de Defensa Contra Incendios — Arts. 29 y 35, y Reglamento de Prevención, Mitigación y Protección contra Incendios — Arts. 356 y 364"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico de Organización Territorial, Autonomía y Descentralización (COOTAD) — Arts. 7, 54 y 263"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Administrativo",
-      "name": "Me clausuraron el local: primero hay que saber quién lo hizo"
+     "@type": "Legislation",
+     "name": "Ley de Turismo — Arts. 8 y 52, y Reglamento Turístico de Alimentos y Bebidas"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Derecho Administrativo",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Me clausuraron el local",
-          "item": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html"
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Ley de Defensa Contra Incendios — Arts. 29 y 35, y Reglamento de Prevención, Mitigación y Protección contra Incendios — Arts. 356 y 364"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Me clausuraron el local. ¿Qué hago hoy mismo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tres cosas, en este orden. Primero, identifique qué autoridad fue: lea el encabezado y el pie del papel, el logo, el cargo de quien firma y el número de expediente, porque de eso depende qué régimen aplica. Segundo, anote la fecha y la hora de la notificación, no de la inspección: de la notificación corre el término de tres días del Art. 229 del Código Orgánico Administrativo para pedir que el local siga abierto mientras se discute, y es el único plazo que puede devolverle la operación esta semana. Tercero, ingrese por escrito una petición del expediente completo, porque eso fija la fecha y convierte su versión de los hechos en parte del expediente. Y no rompa el sello."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuántas autoridades pueden cerrarme el local en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cinco, y cada una con su propia norma, su propio procedimiento y sus propios plazos: la Intendencia de Policía, la autoridad nacional de turismo, el Cuerpo de Bomberos, el municipio de su cantón y ARCSA. No actúan igual ni pueden lo mismo. La Intendencia puede sellar durante la inspección, antes de que exista sanción. La autoridad de turismo solo puede clausurar de inmediato a quien opera sin registro ni licencia, y en los demás casos necesita reincidencia. El Cuerpo de Bomberos debe haber emitido antes dos citaciones y un aviso de pre-clausura. El municipio solo puede lo que diga la ordenanza de su cantón. Y ARCSA actúa bajo el régimen sanitario."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "El sello no dice de quién es. ¿Cómo lo averiguo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Por tres vías. El propio sello suele llevar impreso el nombre de la entidad, aunque esté parcialmente cubierto. El papel que le dejaron —acta, citación, boleta o resolución— lleva el encabezado, el logotipo y el cargo de quien firma. Y si no le dejaron nada, lo que corresponde es ingresar ese mismo día un escrito ante el municipio y ante la Intendencia pidiendo información sobre el acto que ordenó el cierre, porque la ausencia de respuesta también sirve: sin acto notificado no corren plazos en su contra. Lo que no conviene es esperar a que alguien vuelva a explicarlo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿El sello que tengo es ya la sanción?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende del documento que le entregaron, y la diferencia cambia la defensa entera. Si le dejaron un acta de inspección, todavía no hay sanción: el sello es una medida provisional y el expediente apenas empieza. Si le dejaron un auto de apertura, hay expediente abierto y corre el término para contestar, y no contestar es el error del que no se vuelve, porque el acto de inicio no contestado puede valer como dictamen. Si le dejaron una resolución, ya hay sanción impuesta y lo que corre es el plazo de diez días del Art. 224 para apelar. Y si no le dejaron nada, el cierre es irregular y hay que dejar constancia escrita el mismo día."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Impugnar hace que me abran el local?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No por sí solo, y esto es lo que más caro cuesta. El Art. 229 del Código Orgánico Administrativo establece que la interposición de cualquier recurso administrativo o judicial no suspende la ejecución del acto impugnado, salvo que la persona interesada lo solicite dentro del término de tres días, petición que se resuelve en término igual. Si no la resuelven expresamente hay negativa tácita, y contra esa negativa, expresa o tácita, el propio artículo dice que no cabe recurso alguno. Son dos escritos distintos: la petición de suspensión, que es corta y urgente, y la apelación de fondo, que tiene diez días. El corto vence primero."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Ya arreglé lo que me observaron. ¿Eso me rebaja la sanción?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Si queda acreditado, sí. El Art. 253 del Código Orgánico Administrativo dispone que si el inculpado corrige su conducta y acredita ese hecho en el expediente, puede obtener las reducciones o exenciones previstas en el ordenamiento, y que el cumplimiento voluntario en cualquier momento anterior a la resolución implica la terminación del procedimiento. En algunos regímenes la reducción está cuantificada: en el de la Intendencia de Policía, las infracciones leves se reducen en un tercio por corrección acreditada. Lo que cuenta es el escrito ingresado con sus respaldos —facturas, fotografías con fecha, certificados—, no la obra hecha en el local."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo reabrir mientras se resuelve, aunque sea a escondidas?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No conviene, y no es un consejo de prudencia sino de estrategia. Reabrir con el sello puesto suma una conducta nueva al expediente y alimenta exactamente lo que varias de estas autoridades necesitan para endurecer la sanción: la reincidencia. En el régimen de turismo, la reincidencia es la que habilita la clausura cuando los permisos están vigentes. En el de la Intendencia, es uno de los caminos que llevan a la clausura definitiva con revocatoria del permiso. El camino para reabrir legalmente es la petición de suspensión del Art. 229, dentro de los tres días."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Me cerraron dos autoridades a la vez. ¿Se resuelve junto?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No: son dos expedientes distintos, con dos normas, dos plazos y dos autoridades, y hay que atender los dos. Es más frecuente de lo que parece, porque los permisos se exigen entre sí: el municipio pide el permiso del Cuerpo de Bomberos, la Intendencia pide el uso de suelo, la autoridad de turismo pide estar al día en las contribuciones. Resolver uno y desatender el otro deja el local cerrado igual. Lo primero es establecer qué plazo corre en cada expediente, porque normalmente no vencen el mismo día."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Hay un plazo máximo que pueden tenerme cerrado?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende del régimen, y en uno de ellos la respuesta incomoda. En el de la Intendencia de Policía, la clausura temporal dictada durante la inspección puede extenderse hasta la resolución final del procedimiento, de modo que el local puede estar cerrado semanas sin que exista todavía una sanción. Las clausuras como sanción sí tienen topes según la gravedad. Y en todos los casos juega el Art. 244 del Código Orgánico Administrativo: la potestad sancionadora caduca cuando la administración no concluyó el procedimiento en el plazo previsto, y el órgano competente emite la certificación de caducidad a solicitud del inculpado; si se niega, se obtiene mediante procedimiento sumario."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Y si el que firmó no tenía competencia para cerrarme?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Es la primera defensa que se revisa, porque cierra el caso sin discutir los hechos. El Art. 65 del Código Orgánico Administrativo define la competencia como la medida en que la Constitución y la ley habilitan a un órgano para obrar, en razón de la materia, el territorio, el tiempo y el grado, y el Art. 105 numeral 3 declara nulo el acto dictado sin competencia por razón de la materia, territorio o tiempo. Si quien firmó actúa por delegación, el Art. 70 exige que el instrumento especifique al delegado, al órgano delegante y su atribución para delegar, las competencias delegadas, el plazo o condición, el lugar, la fecha y el número, y que la delegación se publique por los medios de difusión institucional. Y el Art. 248 numeral 3 obliga a que la notificación indique la norma que atribuye esa competencia."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico de Organización Territorial, Autonomía y Descentralización (COOTAD) — Arts. 7, 54 y 263"
     }
-  ]
-}</script>
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Administrativo",
+   "name": "Me clausuraron el local: primero hay que saber quién lo hizo"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Administrativo",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Me clausuraron el local",
+     "item": "https://juristam.net/blog/me-clausuraron-el-local-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Me clausuraron el local. ¿Qué hago hoy mismo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tres cosas, en este orden. Primero, identifique qué autoridad fue: lea el encabezado y el pie del papel, el logo, el cargo de quien firma y el número de expediente, porque de eso depende qué régimen aplica. Segundo, anote la fecha y la hora de la notificación, no de la inspección: de la notificación corre el término de tres días del Art. 229 del Código Orgánico Administrativo para pedir que el local siga abierto mientras se discute, y es el único plazo que puede devolverle la operación esta semana. Tercero, ingrese por escrito una petición del expediente completo, porque eso fija la fecha y convierte su versión de los hechos en parte del expediente. Y no rompa el sello."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuántas autoridades pueden cerrarme el local en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cinco, y cada una con su propia norma, su propio procedimiento y sus propios plazos: la Intendencia de Policía, la autoridad nacional de turismo, el Cuerpo de Bomberos, el municipio de su cantón y ARCSA. No actúan igual ni pueden lo mismo. La Intendencia puede sellar durante la inspección, antes de que exista sanción. La autoridad de turismo solo puede clausurar de inmediato a quien opera sin registro ni licencia, y en los demás casos necesita reincidencia. El Cuerpo de Bomberos debe haber emitido antes dos citaciones y un aviso de pre-clausura. El municipio solo puede lo que diga la ordenanza de su cantón. Y ARCSA actúa bajo el régimen sanitario."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "El sello no dice de quién es. ¿Cómo lo averiguo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Por tres vías. El propio sello suele llevar impreso el nombre de la entidad, aunque esté parcialmente cubierto. El papel que le dejaron —acta, citación, boleta o resolución— lleva el encabezado, el logotipo y el cargo de quien firma. Y si no le dejaron nada, lo que corresponde es ingresar ese mismo día un escrito ante el municipio y ante la Intendencia pidiendo información sobre el acto que ordenó el cierre, porque la ausencia de respuesta también sirve: sin acto notificado no corren plazos en su contra. Lo que no conviene es esperar a que alguien vuelva a explicarlo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El sello que tengo es ya la sanción?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende del documento que le entregaron, y la diferencia cambia la defensa entera. Si le dejaron un acta de inspección, todavía no hay sanción: el sello es una medida provisional y el expediente apenas empieza. Si le dejaron un auto de apertura, hay expediente abierto y corre el término para contestar, y no contestar es el error del que no se vuelve, porque el acto de inicio no contestado puede valer como dictamen. Si le dejaron una resolución, ya hay sanción impuesta y lo que corre es el plazo de diez días del Art. 224 para apelar. Y si no le dejaron nada, el cierre es irregular y hay que dejar constancia escrita el mismo día."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Impugnar hace que me abran el local?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No por sí solo, y esto es lo que más caro cuesta. El Art. 229 del Código Orgánico Administrativo establece que la interposición de cualquier recurso administrativo o judicial no suspende la ejecución del acto impugnado, salvo que la persona interesada lo solicite dentro del término de tres días, petición que se resuelve en término igual. Si no la resuelven expresamente hay negativa tácita, y contra esa negativa, expresa o tácita, el propio artículo dice que no cabe recurso alguno. Son dos escritos distintos: la petición de suspensión, que es corta y urgente, y la apelación de fondo, que tiene diez días. El corto vence primero."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ya arreglé lo que me observaron. ¿Eso me rebaja la sanción?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si queda acreditado, sí. El Art. 253 del Código Orgánico Administrativo dispone que si el inculpado corrige su conducta y acredita ese hecho en el expediente, puede obtener las reducciones o exenciones previstas en el ordenamiento, y que el cumplimiento voluntario en cualquier momento anterior a la resolución implica la terminación del procedimiento. En algunos regímenes la reducción está cuantificada: en el de la Intendencia de Policía, las infracciones leves se reducen en un tercio por corrección acreditada. Lo que cuenta es el escrito ingresado con sus respaldos —facturas, fotografías con fecha, certificados—, no la obra hecha en el local."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo reabrir mientras se resuelve, aunque sea a escondidas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No conviene, y no es un consejo de prudencia sino de estrategia. Reabrir con el sello puesto suma una conducta nueva al expediente y alimenta exactamente lo que varias de estas autoridades necesitan para endurecer la sanción: la reincidencia. En el régimen de turismo, la reincidencia es la que habilita la clausura cuando los permisos están vigentes. En el de la Intendencia, es uno de los caminos que llevan a la clausura definitiva con revocatoria del permiso. El camino para reabrir legalmente es la petición de suspensión del Art. 229, dentro de los tres días."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Me cerraron dos autoridades a la vez. ¿Se resuelve junto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No: son dos expedientes distintos, con dos normas, dos plazos y dos autoridades, y hay que atender los dos. Es más frecuente de lo que parece, porque los permisos se exigen entre sí: el municipio pide el permiso del Cuerpo de Bomberos, la Intendencia pide el uso de suelo, la autoridad de turismo pide estar al día en las contribuciones. Resolver uno y desatender el otro deja el local cerrado igual. Lo primero es establecer qué plazo corre en cada expediente, porque normalmente no vencen el mismo día."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Hay un plazo máximo que pueden tenerme cerrado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende del régimen, y en uno de ellos la respuesta incomoda. En el de la Intendencia de Policía, la clausura temporal dictada durante la inspección puede extenderse hasta la resolución final del procedimiento, de modo que el local puede estar cerrado semanas sin que exista todavía una sanción. Las clausuras como sanción sí tienen topes según la gravedad. Y en todos los casos juega el Art. 244 del Código Orgánico Administrativo: la potestad sancionadora caduca cuando la administración no concluyó el procedimiento en el plazo previsto, y el órgano competente emite la certificación de caducidad a solicitud del inculpado; si se niega, se obtiene mediante procedimiento sumario."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Y si el que firmó no tenía competencia para cerrarme?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es la primera defensa que se revisa, porque cierra el caso sin discutir los hechos. El Art. 65 del Código Orgánico Administrativo define la competencia como la medida en que la Constitución y la ley habilitan a un órgano para obrar, en razón de la materia, el territorio, el tiempo y el grado, y el Art. 105 numeral 3 declara nulo el acto dictado sin competencia por razón de la materia, territorio o tiempo. Si quien firmó actúa por delegación, el Art. 70 exige que el instrumento especifique al delegado, al órgano delegante y su atribución para delegar, las competencias delegadas, el plazo o condición, el lugar, la fecha y el número, y que la delegación se publique por los medios de difusión institucional. Y el Art. 248 numeral 3 obliga a que la notificación indique la norma que atribuye esa competencia."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 <style>
 :root{--primary:#9a6aff;--primary-dark:#7c3aed;--primary-light:#efe8ff;--primary-deep:#1e0a4e;--text:#1a1a2e;--text-secondary:#4a4a6a;--white:#fff;--danger:#dc2626;--danger-light:#fef2f2;--warning:#d97706;--warning-light:#fffbeb;--success:#059669;--success-light:#ecfdf5;--gray-light:#f9f9fb;--border:#e8e8f0;--gold:#c9a96e;}

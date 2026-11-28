@@ -34,239 +34,256 @@
 <meta name="twitter:image" content="https://juristam.net/assets/img/juristam-og-1200.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Inspección del Ministerio del Trabajo",
+    "Facultad sancionadora del Ministerio del Trabajo",
+    "Justificación documental en el término de diez días",
+    "Graduación de multas por número de trabajadores",
+    "Sanciones especiales por registro de contratos y actas de finiquito",
+    "Registro del reglamento interno de trabajo",
+    "Reincidencia y duplo de la multa",
+    "Coactiva de multas laborales"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Aumento de precio y conflictos en contratos de obra",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Asesoría y patrocinio al empleador en procesos de inspección del Ministerio del Trabajo: justificación documental dentro del término, audiencia ante el inspector, cálculo y reducción de la multa, impugnación de la resolución sancionatoria y defensa en coactiva."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html",
+   "name": "Me subió el precio a mitad de obra: ¿tengo que pagar?",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "Con precio único prefijado el Código lo prohíbe. Y si ya pagaste, puedes repetir lo pagado."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Te subió el precio a mitad de obra: no tienes que pagar",
+   "description": "Con precio único prefijado el Código lo prohíbe. Y si ya pagaste, puedes repetir lo pagado.",
+   "url": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html",
+   "datePublished": "2026-11-06T00:00:00-05:00",
+   "dateModified": "2026-11-06T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": "el constructor me subió el precio, aumento de precio contrato de obra Ecuador, precio único prefijado, artículo 1937 Código Civil, repetir lo pagado, pago de lo no debido, el constructor paró la obra, ejecución por tercero a expensas del deudor",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Inspección del Ministerio del Trabajo",
-        "Facultad sancionadora del Ministerio del Trabajo",
-        "Justificación documental en el término de diez días",
-        "Graduación de multas por número de trabajadores",
-        "Sanciones especiales por registro de contratos y actas de finiquito",
-        "Registro del reglamento interno de trabajo",
-        "Reincidencia y duplo de la multa",
-        "Coactiva de multas laborales"
-      ]
+     "@type": "Legislation",
+     "name": "Ley General de Seguros, Libro III del Código Orgánico Monetario y Financiero — Arts. 25, 26 y 42"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Aumento de precio y conflictos en contratos de obra",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Asesoría y patrocinio al empleador en procesos de inspección del Ministerio del Trabajo: justificación documental dentro del término, audiencia ante el inspector, cálculo y reducción de la multa, impugnación de la resolución sancionatoria y defensa en coactiva."
+     "@type": "Legislation",
+     "name": "Reglamento de Reclamos y Recursos en Materia de Seguros, Registro Oficial 299 de 6 de agosto de 2018 — Arts. 2, 4, 5, 6, 7, 8, 9, 10 y 11 y Disposición Primera"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html",
-      "name": "Me subió el precio a mitad de obra: ¿tengo que pagar?",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "Con precio único prefijado el Código lo prohíbe. Y si ya pagaste, puedes repetir lo pagado."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Te subió el precio a mitad de obra: no tienes que pagar",
-      "description": "Con precio único prefijado el Código lo prohíbe. Y si ya pagaste, puedes repetir lo pagado.",
-      "url": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html",
-      "datePublished": "2026-11-06T00:00:00-05:00",
-      "dateModified": "2026-11-06T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": "el constructor me subió el precio, aumento de precio contrato de obra Ecuador, precio único prefijado, artículo 1937 Código Civil, repetir lo pagado, pago de lo no debido, el constructor paró la obra, ejecución por tercero a expensas del deudor",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Ley General de Seguros, Libro III del Código Orgánico Monetario y Financiero — Arts. 25, 26 y 42"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Reglamento de Reclamos y Recursos en Materia de Seguros, Registro Oficial 299 de 6 de agosto de 2018 — Arts. 2, 4, 5, 6, 7, 8, 9, 10 y 11 y Disposición Primera"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Código de Comercio, Suplemento del Registro Oficial 497 de 29 de mayo de 2019 — Libro VI, El contrato de seguro, Arts. 690 y 729"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@id": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Inmobiliario",
-      "name": "Glosa del IESS: el monto no se negocia, el cálculo se revisa",
-      "wordCount": 4245
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Derecho Inmobiliario",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Aumento de precio en el contrato de obra",
-          "item": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html"
-        }
-      ],
-      "@id": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html#breadcrumb"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿El constructor puede subirme el precio porque subió el hierro o el cemento?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En un contrato por precio único prefijado, no. El Código Civil dispone que «el empresario no podrá pedir aumento de precio, a pretexto de haber encarecido los jornales o los materiales». El riesgo de que el mercado se mueva lo asumió el constructor cuando ofertó un precio total. La única excepción es que se haya ajustado un precio particular por una modificación concreta."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Le pedí un cambio al plano. ¿Eso sí justifica el aumento?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Por sí solo, no. La misma norma prohíbe el aumento «a pretexto… de haberse hecho agregaciones o modificaciones en el plan primitivo», y solo lo admite «salvo que se haya ajustado un precio particular por dichas agregaciones o modificaciones». La modificación tiene que tener su propio precio acordado. Que el cambio exista, que usted lo haya pedido y que se lo hayan avisado no basta: hace falta una cifra pactada para ese trabajo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Y si el aumento me llega en la planilla del mes?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Esa es precisamente la forma que queda fuera de la norma. Un rubro de «adicionales» en una planilla es un cobro posterior a la ejecución, no un precio ajustado antes de ella. Y la otra salida que la ley permite —los costos imprevisibles— exige que el constructor «deberá hacerse autorizar para ellos por el dueño», también antes. De modo que un recargo que aparece ya ejecutado y sin cotización previa aceptada no cumple ninguno de los dos supuestos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Dicen que apareció un problema en el suelo que nadie podía prever. ¿Debo pagar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hay una vía, pero con tres pasos y ninguno opcional. La circunstancia debe ser desconocida y ocasionar costos que «no pudieron preverse»; el constructor debe pedirle autorización a usted para esos costos; y si usted se niega, «podrá ocurrir al juez para que decida si ha debido o no preverse el recargo de obra, y fije el aumento de precio». Lo fija el juez, no el constructor. Y hay un contrapeso fuerte: la responsabilidad de diez años cubre el vicio del suelo que el constructor «haya debido conocer en razón de su oficio», así que lo que el oficio obligaba a prever no es imprevisible."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Paró la obra hasta que le pague. ¿Puedo hacer algo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, y es lo que casi nadie usa. Primero, «en los contratos bilaterales ninguno de los contratantes está en mora, dejando de cumplir lo pactado, mientras el otro no lo cumple por su parte»: si usted paga el precio convenido en los plazos convenidos, no hay incumplimiento suyo. Y segundo, tratándose de una obligación de hacer, constituido el constructor en mora, usted puede pedir que se le autorice a hacer ejecutar la obra por un tercero, a expensas de él, junto con la indemnización de la mora. La elección entre eso y la indemnización de perjuicios es suya."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Y si simplemente contrato a otro constructor y le cobro la diferencia?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Se puede, pero es la forma más difícil de cobrar. La norma habla de pedir «que se le autorice» para hacer ejecutar la obra por un tercero a expensas del deudor, y esa autorización es lo que convierte el sobrecosto en algo reclamable con base. Quien termina por su cuenta y después pretende cobrar la diferencia tiene que probar todo desde cero, incluida la razonabilidad de lo que gastó."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Ya pagué el aumento para que no se detuviera la obra. ¿Puedo recuperarlo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Código lo permite: «El que por error ha hecho un pago y prueba que no lo debía, tiene derecho para repetir lo pagado.» Y añade dos reglas que ayudan: se puede repetir aun lo pagado por error de derecho, de modo que no pierde el derecho por haber creído que la ley lo obligaba; y «del que da lo que no debe no se presume que lo dona, a menos de probarse que tuvo perfecto conocimiento de lo que hacía, tanto en el hecho como en el derecho». Lo que hay que probar es que el aumento no era debido, y eso se prueba con el contrato de precio único y la ausencia de precio ajustado para la modificación."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿A quién le toca probar qué en ese reclamo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La norma lo reparte con precisión: «Si el demandado confiesa el pago, el demandante debe probar que no era debido. Si el demandado niega el pago, toca al demandante probarlo; y probado, se presumirá indebido.» Es decir que si el constructor niega haber recibido el dinero y usted logra probar el pago, se presume indebido. Negar el cobro le sale caro a quien cobró, y por eso los comprobantes del pago son el primer documento que hay que guardar."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "No tengo contrato escrito. ¿Puede cobrarme lo que quiera?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. El Código dispone que si no se fijó precio «se presumirá que las partes han convenido en el que ordinariamente se paga por la misma especie de obra, y a falta de éste, por el que se estimare equitativo, a juicio de peritos». La referencia es el precio ordinario de mercado para esa clase de obra, no la cifra que diga una de las partes. En la práctica eso significa reunir dos o tres presupuestos comparables de obra equivalente, que es el material con el que se discute un cobro desproporcionado."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cómo se aprueba un cambio de obra para que sea cobrable?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Con cinco elementos, y los cinco salen de la exigencia de la norma de que se haya ajustado un precio particular: qué se cambia descrito con su alcance; cuánto cuesta, en una cifra; si mueve el plazo y en cuántos días; la aceptación escrita del dueño antes de ejecutarlo —un correo contestado o un mensaje con la cifra y un «de acuerdo» sirven—; y numeración para archivarlos. Al final de la obra, la suma de los cambios aprobados es el único recargo exigible."
-          }
-        }
-      ],
-      "@id": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html#faq"
+     "@type": "Legislation",
+     "name": "Código de Comercio, Suplemento del Registro Oficial 497 de 29 de mayo de 2019 — Libro VI, El contrato de seguro, Arts. 690 y 729"
     }
-  ]
-}</script>
+   ],
+   "mainEntityOfPage": {
+    "@id": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Inmobiliario",
+   "name": "Glosa del IESS: el monto no se negocia, el cálculo se revisa",
+   "wordCount": 4245
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Inmobiliario",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Aumento de precio en el contrato de obra",
+     "item": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html"
+    }
+   ],
+   "@id": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html#breadcrumb"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿El constructor puede subirme el precio porque subió el hierro o el cemento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En un contrato por precio único prefijado, no. El Código Civil dispone que «el empresario no podrá pedir aumento de precio, a pretexto de haber encarecido los jornales o los materiales». El riesgo de que el mercado se mueva lo asumió el constructor cuando ofertó un precio total. La única excepción es que se haya ajustado un precio particular por una modificación concreta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Le pedí un cambio al plano. ¿Eso sí justifica el aumento?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Por sí solo, no. La misma norma prohíbe el aumento «a pretexto… de haberse hecho agregaciones o modificaciones en el plan primitivo», y solo lo admite «salvo que se haya ajustado un precio particular por dichas agregaciones o modificaciones». La modificación tiene que tener su propio precio acordado. Que el cambio exista, que usted lo haya pedido y que se lo hayan avisado no basta: hace falta una cifra pactada para ese trabajo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Y si el aumento me llega en la planilla del mes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Esa es precisamente la forma que queda fuera de la norma. Un rubro de «adicionales» en una planilla es un cobro posterior a la ejecución, no un precio ajustado antes de ella. Y la otra salida que la ley permite —los costos imprevisibles— exige que el constructor «deberá hacerse autorizar para ellos por el dueño», también antes. De modo que un recargo que aparece ya ejecutado y sin cotización previa aceptada no cumple ninguno de los dos supuestos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Dicen que apareció un problema en el suelo que nadie podía prever. ¿Debo pagar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hay una vía, pero con tres pasos y ninguno opcional. La circunstancia debe ser desconocida y ocasionar costos que «no pudieron preverse»; el constructor debe pedirle autorización a usted para esos costos; y si usted se niega, «podrá ocurrir al juez para que decida si ha debido o no preverse el recargo de obra, y fije el aumento de precio». Lo fija el juez, no el constructor. Y hay un contrapeso fuerte: la responsabilidad de diez años cubre el vicio del suelo que el constructor «haya debido conocer en razón de su oficio», así que lo que el oficio obligaba a prever no es imprevisible."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Paró la obra hasta que le pague. ¿Puedo hacer algo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, y es lo que casi nadie usa. Primero, «en los contratos bilaterales ninguno de los contratantes está en mora, dejando de cumplir lo pactado, mientras el otro no lo cumple por su parte»: si usted paga el precio convenido en los plazos convenidos, no hay incumplimiento suyo. Y segundo, tratándose de una obligación de hacer, constituido el constructor en mora, usted puede pedir que se le autorice a hacer ejecutar la obra por un tercero, a expensas de él, junto con la indemnización de la mora. La elección entre eso y la indemnización de perjuicios es suya."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Y si simplemente contrato a otro constructor y le cobro la diferencia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Se puede, pero es la forma más difícil de cobrar. La norma habla de pedir «que se le autorice» para hacer ejecutar la obra por un tercero a expensas del deudor, y esa autorización es lo que convierte el sobrecosto en algo reclamable con base. Quien termina por su cuenta y después pretende cobrar la diferencia tiene que probar todo desde cero, incluida la razonabilidad de lo que gastó."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ya pagué el aumento para que no se detuviera la obra. ¿Puedo recuperarlo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Código lo permite: «El que por error ha hecho un pago y prueba que no lo debía, tiene derecho para repetir lo pagado.» Y añade dos reglas que ayudan: se puede repetir aun lo pagado por error de derecho, de modo que no pierde el derecho por haber creído que la ley lo obligaba; y «del que da lo que no debe no se presume que lo dona, a menos de probarse que tuvo perfecto conocimiento de lo que hacía, tanto en el hecho como en el derecho». Lo que hay que probar es que el aumento no era debido, y eso se prueba con el contrato de precio único y la ausencia de precio ajustado para la modificación."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿A quién le toca probar qué en ese reclamo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La norma lo reparte con precisión: «Si el demandado confiesa el pago, el demandante debe probar que no era debido. Si el demandado niega el pago, toca al demandante probarlo; y probado, se presumirá indebido.» Es decir que si el constructor niega haber recibido el dinero y usted logra probar el pago, se presume indebido. Negar el cobro le sale caro a quien cobró, y por eso los comprobantes del pago son el primer documento que hay que guardar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "No tengo contrato escrito. ¿Puede cobrarme lo que quiera?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El Código dispone que si no se fijó precio «se presumirá que las partes han convenido en el que ordinariamente se paga por la misma especie de obra, y a falta de éste, por el que se estimare equitativo, a juicio de peritos». La referencia es el precio ordinario de mercado para esa clase de obra, no la cifra que diga una de las partes. En la práctica eso significa reunir dos o tres presupuestos comparables de obra equivalente, que es el material con el que se discute un cobro desproporcionado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se aprueba un cambio de obra para que sea cobrable?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Con cinco elementos, y los cinco salen de la exigencia de la norma de que se haya ajustado un precio particular: qué se cambia descrito con su alcance; cuánto cuesta, en una cifra; si mueve el plazo y en cuántos días; la aceptación escrita del dueño antes de ejecutarlo —un correo contestado o un mensaje con la cifra y un «de acuerdo» sirven—; y numeración para archivarlos. Al final de la obra, la suma de los cambios aprobados es el único recargo exigible."
+     }
+    }
+   ],
+   "@id": "https://juristam.net/blog/constructor-subio-precio-obra-ecuador.html#faq"
+  }
+ ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 <style>
 :root{--primary:#9a6aff;--primary-dark:#7c3aed;--primary-light:#efe8ff;--primary-deep:#1e0a4e;--text:#1a1a2e;--text-secondary:#4a4a6a;--white:#fff;--danger:#dc2626;--danger-light:#fef2f2;--warning:#d97706;--warning-light:#fffbeb;--success:#059669;--success-light:#ecfdf5;--gray-light:#f9f9fb;--border:#e8e8f0;--gold:#c9a96e;}

@@ -34,241 +34,258 @@
 <meta name="twitter:image" content="https://juristam.net/assets/img/juristam-og-1200.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Reticencia en el contrato de seguro",
+    "Declaración del estado del riesgo",
+    "Nulidad relativa del contrato de seguro",
+    "Saneamiento de la nulidad",
+    "Preexistencia en seguros de salud",
+    "Error en la declaración de la edad",
+    "Carga de la prueba del dolo en seguros"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Defensa frente a objeciones por reticencia",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Asesoría y patrocinio frente a objeciones por reticencia o declaración inexacta del estado del riesgo, obtención de la solicitud de seguro y del expediente de suscripción, alegación del saneamiento de la nulidad relativa y reclamo ante la Superintendencia de Compañías, Valores y Seguros"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html",
+   "name": "«No declaró algo»: si no le preguntaron, no se lo pueden alegar",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "El Art. 710: sin pedir información adicional no puede alegar reticencia. Y la nulidad se sanea."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Si la aseguradora no preguntó, no puede alegarlo",
+   "description": "El Art. 710: sin pedir información adicional no puede alegar reticencia. Y la nulidad se sanea.",
+   "url": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html",
+   "datePublished": "2026-11-01T00:00:00-05:00",
+   "dateModified": "2026-11-01T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "la aseguradora dice que no declaré",
+    "reticencia seguro Ecuador",
+    "me anularon la póliza por no declarar",
+    "nulidad relativa contrato de seguro",
+    "preexistencia seguro de salud Ecuador",
+    "Art 710 Código de Comercio seguro",
+    "error en la edad seguro de vida",
+    "declaración del estado del riesgo"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Reticencia en el contrato de seguro",
-        "Declaración del estado del riesgo",
-        "Nulidad relativa del contrato de seguro",
-        "Saneamiento de la nulidad",
-        "Preexistencia en seguros de salud",
-        "Error en la declaración de la edad",
-        "Carga de la prueba del dolo en seguros"
-      ]
+     "@type": "Legislation",
+     "name": "Código de Comercio, Suplemento del Registro Oficial 497 de 29 de mayo de 2019 — Libro Sexto, El contrato de seguro: Arts. 710, 711, 712, 727 y 788"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Defensa frente a objeciones por reticencia",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Asesoría y patrocinio frente a objeciones por reticencia o declaración inexacta del estado del riesgo, obtención de la solicitud de seguro y del expediente de suscripción, alegación del saneamiento de la nulidad relativa y reclamo ante la Superintendencia de Compañías, Valores y Seguros"
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html",
-      "name": "«No declaró algo»: si no le preguntaron, no se lo pueden alegar",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "El Art. 710: sin pedir información adicional no puede alegar reticencia. Y la nulidad se sanea."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Si la aseguradora no preguntó, no puede alegarlo",
-      "description": "El Art. 710: sin pedir información adicional no puede alegar reticencia. Y la nulidad se sanea.",
-      "url": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html",
-      "datePublished": "2026-11-01T00:00:00-05:00",
-      "dateModified": "2026-11-01T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "la aseguradora dice que no declaré",
-        "reticencia seguro Ecuador",
-        "me anularon la póliza por no declarar",
-        "nulidad relativa contrato de seguro",
-        "preexistencia seguro de salud Ecuador",
-        "Art 710 Código de Comercio seguro",
-        "error en la edad seguro de vida",
-        "declaración del estado del riesgo"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Código de Comercio, Suplemento del Registro Oficial 497 de 29 de mayo de 2019 — Libro Sexto, El contrato de seguro: Arts. 710, 711, 712, 727 y 788"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Ley General de Seguros, Libro III del Código Orgánico Monetario y Financiero — Art. 42"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho de Seguros",
-      "name": "«No declaró algo»: si no le preguntaron, no se lo pueden alegar"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Derecho de Seguros",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Dicen que no declaré algo",
-          "item": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "La aseguradora dice que no declaré algo al contratar. ¿Puede anular la póliza?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No por sí misma. El Art. 710 del Código de Comercio dispone que la reticencia o falsedad acerca de la declaración del solicitante vician de nulidad relativa el contrato, y que conocida la existencia de vicios el asegurador tiene derecho a iniciar las acciones pertinentes bien para dar por terminado el contrato, bien para pedir su declaratoria de nulidad. Iniciar acciones y pedir la declaratoria no es declararla en la carta con la que le niegan el siniestro. Y la nulidad relativa, a diferencia de la absoluta, se sanea en los supuestos que el propio artículo prevé."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "No me preguntaron por eso en el formulario. ¿Igual tenía que declararlo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 710 establece que el solicitante declara el estado del riesgo según el cuestionario que le sea propuesto por el asegurador, y cierra con una regla decisiva: salvo que se pruebe el dolo o mala fe del solicitante, si el asegurador no solicita información adicional a la contenida en la declaración sobre el estado del riesgo, no puede alegar errores, reticencias, inexactitudes o circunstancias no señaladas en la solicitud. De modo que si la compañía se conformó con el cuestionario y no pidió más, después no puede apoyarse en lo que no preguntó, a menos que pruebe dolo o mala fe."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué estaba obligado a declarar exactamente?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hechos que cumplan tres condiciones a la vez. Que estuvieran en el cuestionario propuesto por el asegurador, porque la declaración se hace según ese cuestionario. Que fueran, en palabras del Art. 710, efectivamente conocidos por usted: no se puede ocultar lo que no se sabe, y una condición no diagnosticada o un antecedente que nadie le informó no es un hecho efectivamente conocido. Y que hubiesen podido influenciar la decisión del asegurador sobre aceptar o no el contrato, o de hacerlo con estipulaciones más gravosas o distintas. Muchas objeciones se construyen sobre el primer filtro y dan por sentados los otros dos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuándo queda saneada la nulidad?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 710 prevé tres supuestos: si el asegurador, antes de perfeccionarse el contrato, conocía las circunstancias encubiertas; si debía haber conocido esas circunstancias; o si después las acepta. En esos casos, dice el artículo, la nulidad se entiende como saneada. El segundo es el más potente porque no exige demostrar que la compañía lo sabía, sino que estaba en posición de saberlo: el examen que decidió no pedir, la inspección que no hizo, el dato que constaba en documentos que ella misma exigió. Y el tercero es el más fácil de probar, porque deja rastro: renovaciones, recibos de prima, endosos y correos posteriores al conocimiento del dato."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "La aseguradora siguió cobrándome la prima después de saberlo. ¿Eso importa?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Mucho, y suele ser el argumento que resuelve el caso. Si la compañía conoció el dato —porque se lo reportaron, porque apareció en un siniestro anterior o en un examen que ella ordenó— y continuó cobrando prima y renovando la póliza, aceptó esas circunstancias, que es exactamente el tercer supuesto de saneamiento del Art. 710. La prueba son documentos que usted ya tiene: las renovaciones, los comprobantes de pago de prima, los endosos y los correos. Es el primer lugar donde conviene buscar."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Es un seguro de salud y dicen que no informé que mi condición empeoró. ¿Es válido?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 712 del Código de Comercio establece que en los seguros de personas el tomador o el asegurado no tienen obligación de comunicar la variación de las circunstancias relativas al estado de salud del asegurado, y que ese hecho en ningún caso se considerará agravamiento del riesgo. El mismo artículo añade que la terminación del contrato y la sanción por falta de notificación de la agravación no son aplicables a los seguros de personas. De modo que una objeción construida sobre no haber informado cómo evolucionó su salud después de contratar invoca un deber que la norma expresamente no impone. Distinto es lo que ocurrió antes de contratar, que se rige por el Art. 710 y sus tres filtros."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Declaré mal mi edad en un seguro de vida. ¿Pierdo la póliza?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 788 del Código de Comercio es expreso: el error sobre la edad del asegurado no anula el seguro, a menos que la verdadera edad a la fecha de emitirse la póliza estuviese fuera de los límites previstos por las tarifas del asegurador. Lo que procede es un ajuste proporcional: si la edad real es mayor que la declarada, el valor del seguro se reduce proporcionalmente en relación matemática con la prima efectivamente pagada; y si la edad real es menor, el valor del seguro se aumenta proporcionalmente. Ese segundo supuesto casi nadie lo reclama, y es un derecho del asegurado. Es además la salvedad que el propio Art. 710 anuncia al tratar la nulidad relativa."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Quién tiene que probar que actué de mala fe?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La aseguradora, y además no puede declararlo ella. El Art. 727 del Código de Comercio dispone que la carga de la prueba, en caso de alegarse mala fe, dolo o fraude del asegurado, corresponde al asegurador y solo podrá ser declarada por el juez competente. Esto se combina con el Art. 710: si la compañía no pidió información adicional al cuestionario, la única puerta que le queda es probar dolo o mala fe, y esa declaración no está en sus manos. Por eso conviene revisar si la objeción menciona esos términos y con qué los respalda."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Si la objeción sí se sostiene, ¿qué me puede pasar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Conviene saberlo para medir el riesgo. El Art. 711 dispone que, terminado o rescindido el contrato por estos vicios, el asegurador tiene derecho a retener la prima por el tiempo transcurrido, notificando al asegurado. Y el Art. 727 agrega que, de demostrarse la reticencia o falsedad, el culpable está obligado a devolver las indemnizaciones cobradas más los intereses legales y responde por los daños y perjuicios soportados por el asegurador y por terceros perjudicados. La ley sí sanciona la reticencia probada, y por eso lo primero que corresponde es medir honestamente si la objeción se sostiene antes de decidir pelearla."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué me llevo de la asesoría si solo tengo la carta de la aseguradora?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Con la carta y la póliza se avanza, pero el documento que decide el caso es la solicitud de seguro que usted firmó, y conseguirla es parte del trabajo. La asesoría termina con cuatro cosas concretas: si lo que le imputan estaba en el cuestionario, si era un hecho efectivamente conocido por usted, si la compañía pidió información adicional o consintió el riesgo después de conocerlo, y qué se contesta y qué no conviene contestar, porque en esta objeción una respuesta improvisada puede entregar el elemento que la compañía debía probar. Si la objeción se sostiene, también se le dice con franqueza."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Ley General de Seguros, Libro III del Código Orgánico Monetario y Financiero — Art. 42"
     }
-  ]
-}</script>
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho de Seguros",
+   "name": "«No declaró algo»: si no le preguntaron, no se lo pueden alegar"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho de Seguros",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Dicen que no declaré algo",
+     "item": "https://juristam.net/blog/aseguradora-dice-que-no-declare-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "La aseguradora dice que no declaré algo al contratar. ¿Puede anular la póliza?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No por sí misma. El Art. 710 del Código de Comercio dispone que la reticencia o falsedad acerca de la declaración del solicitante vician de nulidad relativa el contrato, y que conocida la existencia de vicios el asegurador tiene derecho a iniciar las acciones pertinentes bien para dar por terminado el contrato, bien para pedir su declaratoria de nulidad. Iniciar acciones y pedir la declaratoria no es declararla en la carta con la que le niegan el siniestro. Y la nulidad relativa, a diferencia de la absoluta, se sanea en los supuestos que el propio artículo prevé."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "No me preguntaron por eso en el formulario. ¿Igual tenía que declararlo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 710 establece que el solicitante declara el estado del riesgo según el cuestionario que le sea propuesto por el asegurador, y cierra con una regla decisiva: salvo que se pruebe el dolo o mala fe del solicitante, si el asegurador no solicita información adicional a la contenida en la declaración sobre el estado del riesgo, no puede alegar errores, reticencias, inexactitudes o circunstancias no señaladas en la solicitud. De modo que si la compañía se conformó con el cuestionario y no pidió más, después no puede apoyarse en lo que no preguntó, a menos que pruebe dolo o mala fe."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué estaba obligado a declarar exactamente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hechos que cumplan tres condiciones a la vez. Que estuvieran en el cuestionario propuesto por el asegurador, porque la declaración se hace según ese cuestionario. Que fueran, en palabras del Art. 710, efectivamente conocidos por usted: no se puede ocultar lo que no se sabe, y una condición no diagnosticada o un antecedente que nadie le informó no es un hecho efectivamente conocido. Y que hubiesen podido influenciar la decisión del asegurador sobre aceptar o no el contrato, o de hacerlo con estipulaciones más gravosas o distintas. Muchas objeciones se construyen sobre el primer filtro y dan por sentados los otros dos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuándo queda saneada la nulidad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 710 prevé tres supuestos: si el asegurador, antes de perfeccionarse el contrato, conocía las circunstancias encubiertas; si debía haber conocido esas circunstancias; o si después las acepta. En esos casos, dice el artículo, la nulidad se entiende como saneada. El segundo es el más potente porque no exige demostrar que la compañía lo sabía, sino que estaba en posición de saberlo: el examen que decidió no pedir, la inspección que no hizo, el dato que constaba en documentos que ella misma exigió. Y el tercero es el más fácil de probar, porque deja rastro: renovaciones, recibos de prima, endosos y correos posteriores al conocimiento del dato."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La aseguradora siguió cobrándome la prima después de saberlo. ¿Eso importa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mucho, y suele ser el argumento que resuelve el caso. Si la compañía conoció el dato —porque se lo reportaron, porque apareció en un siniestro anterior o en un examen que ella ordenó— y continuó cobrando prima y renovando la póliza, aceptó esas circunstancias, que es exactamente el tercer supuesto de saneamiento del Art. 710. La prueba son documentos que usted ya tiene: las renovaciones, los comprobantes de pago de prima, los endosos y los correos. Es el primer lugar donde conviene buscar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Es un seguro de salud y dicen que no informé que mi condición empeoró. ¿Es válido?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 712 del Código de Comercio establece que en los seguros de personas el tomador o el asegurado no tienen obligación de comunicar la variación de las circunstancias relativas al estado de salud del asegurado, y que ese hecho en ningún caso se considerará agravamiento del riesgo. El mismo artículo añade que la terminación del contrato y la sanción por falta de notificación de la agravación no son aplicables a los seguros de personas. De modo que una objeción construida sobre no haber informado cómo evolucionó su salud después de contratar invoca un deber que la norma expresamente no impone. Distinto es lo que ocurrió antes de contratar, que se rige por el Art. 710 y sus tres filtros."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Declaré mal mi edad en un seguro de vida. ¿Pierdo la póliza?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 788 del Código de Comercio es expreso: el error sobre la edad del asegurado no anula el seguro, a menos que la verdadera edad a la fecha de emitirse la póliza estuviese fuera de los límites previstos por las tarifas del asegurador. Lo que procede es un ajuste proporcional: si la edad real es mayor que la declarada, el valor del seguro se reduce proporcionalmente en relación matemática con la prima efectivamente pagada; y si la edad real es menor, el valor del seguro se aumenta proporcionalmente. Ese segundo supuesto casi nadie lo reclama, y es un derecho del asegurado. Es además la salvedad que el propio Art. 710 anuncia al tratar la nulidad relativa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Quién tiene que probar que actué de mala fe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La aseguradora, y además no puede declararlo ella. El Art. 727 del Código de Comercio dispone que la carga de la prueba, en caso de alegarse mala fe, dolo o fraude del asegurado, corresponde al asegurador y solo podrá ser declarada por el juez competente. Esto se combina con el Art. 710: si la compañía no pidió información adicional al cuestionario, la única puerta que le queda es probar dolo o mala fe, y esa declaración no está en sus manos. Por eso conviene revisar si la objeción menciona esos términos y con qué los respalda."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Si la objeción sí se sostiene, ¿qué me puede pasar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Conviene saberlo para medir el riesgo. El Art. 711 dispone que, terminado o rescindido el contrato por estos vicios, el asegurador tiene derecho a retener la prima por el tiempo transcurrido, notificando al asegurado. Y el Art. 727 agrega que, de demostrarse la reticencia o falsedad, el culpable está obligado a devolver las indemnizaciones cobradas más los intereses legales y responde por los daños y perjuicios soportados por el asegurador y por terceros perjudicados. La ley sí sanciona la reticencia probada, y por eso lo primero que corresponde es medir honestamente si la objeción se sostiene antes de decidir pelearla."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué me llevo de la asesoría si solo tengo la carta de la aseguradora?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Con la carta y la póliza se avanza, pero el documento que decide el caso es la solicitud de seguro que usted firmó, y conseguirla es parte del trabajo. La asesoría termina con cuatro cosas concretas: si lo que le imputan estaba en el cuestionario, si era un hecho efectivamente conocido por usted, si la compañía pidió información adicional o consintió el riesgo después de conocerlo, y qué se contesta y qué no conviene contestar, porque en esta objeción una respuesta improvisada puede entregar el elemento que la compañía debía probar. Si la objeción se sostiene, también se le dice con franqueza."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 <style>
 :root{--primary:#9a6aff;--primary-dark:#7c3aed;--primary-light:#efe8ff;--primary-deep:#1e0a4e;--text:#1a1a2e;--text-secondary:#4a4a6a;--white:#fff;--danger:#dc2626;--danger-light:#fef2f2;--warning:#d97706;--warning-light:#fffbeb;--success:#059669;--success-light:#ecfdf5;--gray-light:#f9f9fb;--border:#e8e8f0;--gold:#c9a96e;}

@@ -36,94 +36,258 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Procedimiento monitorio",
+    "Cobro de deudas",
+    "COGEP",
+    "Ejecución",
+    "Medidas cautelares"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Procedimiento Monitorio y Cobro de Deudas",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Procedimiento monitorio, demanda de cobro, medidas cautelares, ejecución de títulos ejecutivos"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html",
+   "name": "Procedimiento monitorio en Ecuador: cobrar una deuda sin juicio largo",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Procedimiento monitorio: cobrar hasta $24.100 sin juicio",
+   "description": "El procedimiento monitorio en Ecuador permite cobrar deudas de hasta USD 24.100 sin juicio largo.",
+   "url": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html",
+   "datePublished": "2026-10-17",
+   "dateModified": "2026-10-17",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "procedimiento monitorio Ecuador",
+    "monitorio COGEP",
+    "cobrar deuda sin juicio",
+    "Art. 356 COGEP",
+    "mandamiento de pago",
+    "oposición monitorio"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Procedimiento monitorio","Cobro de deudas","COGEP","Ejecución","Medidas cautelares"]
+     "@type": "Legislation",
+     "name": "Código Orgánico General de Procesos (COGEP) — Arts. 356, 357, 358, 359, 360, 361"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Procedimiento Monitorio y Cobro de Deudas",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Procedimiento monitorio, demanda de cobro, medidas cautelares, ejecución de títulos ejecutivos"
+     "@type": "Legislation",
+     "name": "Código Orgánico General de Procesos (COGEP) — Arts. 64, 124, 125, 126, 127, 128, 129, 130, 131, 133, 289, 291, 347, 363"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Código Civil — Art. 2415"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html",
-      "name": "Procedimiento monitorio en Ecuador: cobrar una deuda sin juicio largo",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Procedimiento monitorio: cobrar hasta $24.100 sin juicio",
-      "description": "El procedimiento monitorio en Ecuador permite cobrar deudas de hasta USD 24.100 sin juicio largo.",
-      "url": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html",
-      "datePublished": "2026-10-17",
-      "dateModified": "2026-10-17",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["procedimiento monitorio Ecuador","monitorio COGEP","cobrar deuda sin juicio","Art. 356 COGEP","mandamiento de pago","oposición monitorio"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".resp-directa",".faq-answer",".respuesta-rapida",".callout-danger","h2","h3"]},
-      "citation": [
-        {"@type": "Legislation","name": "Código Orgánico General de Procesos (COGEP) — Arts. 356, 357, 358, 359, 360, 361"},
-        {"@type": "Legislation","name": "Código Orgánico General de Procesos (COGEP) — Arts. 64, 124, 125, 126, 127, 128, 129, 130, 131, 133, 289, 291, 347, 363"},
-        {"@type": "Legislation","name": "Código Civil — Art. 2415"},
-        {"@type": "Legislation","name": "Código de Comercio (RO-S 497, 29-may-2019) — Arts. 114, 187"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html#webpage"},
-      "articleSection": ["Derecho Civil","Cobro de Deudas","Procedimiento Monitorio"]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Derecho Civil","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 4,"name": "Cobro de deudas","item": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html"},
-        {"@type": "ListItem","position": 5,"name": "Procedimiento monitorio","item": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html"}
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Qué es el procedimiento monitorio en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "Es una vía sumaria para cobrar deudas determinadas de dinero, líquidas, exigibles y de plazo vencido, que no consten en título ejecutivo y cuyo monto no exceda 50 salarios básicos unificados (COGEP, Art. 356). Con el SBU de 2026 (USD 482), el tope es USD 24.100."}},
-        {"@type": "Question","name": "¿Cuánto es el monto máximo para el procedimiento monitorio en 2026?","acceptedAnswer": {"@type": "Answer","text": "Con el salario básico unificado de 2026 fijado en USD 482, el tope del monitorio es de USD 24.100 (50 salarios básicos). Si la deuda supera ese monto, la vía es la ejecución (si hay título ejecutivo) o el juicio ordinario."}},
-        {"@type": "Question","name": "¿Qué documentos sirven para probar la deuda en el monitorio?","acceptedAnswer": {"@type": "Answer","text": "Conforme al COGEP Art. 356, la deuda puede probarse con documento firmado por el deudor, facturas con comprobante de entrega, documentos electrónicos, certificación de administrador de condominio, contrato de arrendamiento, prueba de relación laboral y otros documentos que hagan creíble la relación previa. Si el documento fue creado unilateralmente por el acreedor, debe acompañar prueba que haga creíble la relación con el deudor."}},
-        {"@type": "Question","name": "¿Cuánto tiempo tiene el deudor para pagar u oponerse?","acceptedAnswer": {"@type": "Answer","text": "El juez, en el primer auto, dicta el mandamiento de pago y concede al deudor el término de 15 días para pagar u oponerse (COGEP, Art. 358). Si el deudor no paga ni se opone, el auto queda en firme con efecto de cosa juzgada y se procede a la ejecución."}},
-        {"@type": "Question","name": "¿Qué pasa si el deudor se opone al monitorio?","acceptedAnswer": {"@type": "Answer","text": "Si el deudor se opone, se convoca a audiencia única. En esa audiencia se discute la procedencia de la deuda y se resuelve. Si la oposición es infundada, el juez puede dictar sentencia ordenando el pago. Si es fundada, se declara la improcedencia del monitorio y el acreedor puede acudir a la vía ordinaria."}},
-        {"@type": "Question","name": "¿Se pueden pedir medidas cautelares en el monitorio?","acceptedAnswer": {"@type": "Answer","text": "Sí. Con la demanda de monitorio se pueden solicitar providencias preventivas —secuestro, retención, prohibición de enajenar inmuebles o arraigo— conforme a los Arts. 124 a 133 del COGEP, incluso antes de presentar la demanda. El juez convoca audiencia dentro del término de 48 horas y en ella resuelve (Art. 127)."}},
-        {"@type": "Question","name": "¿El monitorio sirve para cualquier tipo de deuda?","acceptedAnswer": {"@type": "Answer","text": "No. El monitorio solo procede para deudas determinadas de dinero, líquidas, exigibles y de plazo vencido, que no consten en título ejecutivo y cuyo monto no exceda 50 salarios básicos unificados. No procede para deudas que consten en pagaré, letra de cambio o cheque protestado (esos van a ejecución), ni para materias excluidas por ley."}},
-        {"@type": "Question","name": "¿Cuánto cuesta un procedimiento monitorio en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "El costo depende del monto de la deuda y de la complejidad del caso. La consulta de viabilidad de $45 (virtual) o $85 (presencial) revisa el documento, la procedencia del monitorio y las medidas cautelares aplicables. El acompañamiento completo tiene un costo desde $400."}},
-        {"@type": "Question","name": "¿Necesito abogado para un procedimiento monitorio?","acceptedAnswer": {"@type": "Answer","text": "Sí. El monitorio requiere patrocinio de abogado. Además, la estrategia procesal (qué prueba acompañar, qué medidas cautelares pedir, cómo manejar la oposición del deudor) determina el éxito del cobro. Un error en la demanda puede hacer perder tiempo y la oportunidad de cobrar."}}
-      ]
+     "@type": "Legislation",
+     "name": "Código de Comercio (RO-S 497, 29-may-2019) — Arts. 114, 187"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Derecho Civil",
+    "Cobro de Deudas",
+    "Procedimiento Monitorio"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Civil",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Cobro de deudas",
+     "item": "https://juristam.net/blog/me-deben-plata-no-me-pagan-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Procedimiento monitorio",
+     "item": "https://juristam.net/blog/procedimiento-monitorio-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es el procedimiento monitorio en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es una vía sumaria para cobrar deudas determinadas de dinero, líquidas, exigibles y de plazo vencido, que no consten en título ejecutivo y cuyo monto no exceda 50 salarios básicos unificados (COGEP, Art. 356). Con el SBU de 2026 (USD 482), el tope es USD 24.100."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto es el monto máximo para el procedimiento monitorio en 2026?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Con el salario básico unificado de 2026 fijado en USD 482, el tope del monitorio es de USD 24.100 (50 salarios básicos). Si la deuda supera ese monto, la vía es la ejecución (si hay título ejecutivo) o el juicio ordinario."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué documentos sirven para probar la deuda en el monitorio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Conforme al COGEP Art. 356, la deuda puede probarse con documento firmado por el deudor, facturas con comprobante de entrega, documentos electrónicos, certificación de administrador de condominio, contrato de arrendamiento, prueba de relación laboral y otros documentos que hagan creíble la relación previa. Si el documento fue creado unilateralmente por el acreedor, debe acompañar prueba que haga creíble la relación con el deudor."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tiempo tiene el deudor para pagar u oponerse?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El juez, en el primer auto, dicta el mandamiento de pago y concede al deudor el término de 15 días para pagar u oponerse (COGEP, Art. 358). Si el deudor no paga ni se opone, el auto queda en firme con efecto de cosa juzgada y se procede a la ejecución."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si el deudor se opone al monitorio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si el deudor se opone, se convoca a audiencia única. En esa audiencia se discute la procedencia de la deuda y se resuelve. Si la oposición es infundada, el juez puede dictar sentencia ordenando el pago. Si es fundada, se declara la improcedencia del monitorio y el acreedor puede acudir a la vía ordinaria."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Se pueden pedir medidas cautelares en el monitorio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Con la demanda de monitorio se pueden solicitar providencias preventivas —secuestro, retención, prohibición de enajenar inmuebles o arraigo— conforme a los Arts. 124 a 133 del COGEP, incluso antes de presentar la demanda. El juez convoca audiencia dentro del término de 48 horas y en ella resuelve (Art. 127)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El monitorio sirve para cualquier tipo de deuda?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El monitorio solo procede para deudas determinadas de dinero, líquidas, exigibles y de plazo vencido, que no consten en título ejecutivo y cuyo monto no exceda 50 salarios básicos unificados. No procede para deudas que consten en pagaré, letra de cambio o cheque protestado (esos van a ejecución), ni para materias excluidas por ley."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta un procedimiento monitorio en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El costo depende del monto de la deuda y de la complejidad del caso. La consulta de viabilidad de $45 (virtual) o $85 (presencial) revisa el documento, la procedencia del monitorio y las medidas cautelares aplicables. El acompañamiento completo tiene un costo desde $400."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Necesito abogado para un procedimiento monitorio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El monitorio requiere patrocinio de abogado. Además, la estrategia procesal (qué prueba acompañar, qué medidas cautelares pedir, cómo manejar la oposición del deudor) determina el éxito del cobro. Un error en la demanda puede hacer perder tiempo y la oportunidad de cobrar."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

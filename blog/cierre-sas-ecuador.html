@@ -43,104 +43,154 @@
 
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "description": "Juristam es una firma legal estratégica en Ecuador especializada en derecho penal, laboral, familiar, civil, societario e inmobiliario. Asesora en procesos de cierre, disolución y liquidación de empresas ante la Superintendencia de Compañías.",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish",
+    "email": "legal@juristam.net"
+   },
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "description": "Juristam es una firma legal estratégica en Ecuador especializada en derecho penal, laboral, familiar, civil, societario e inmobiliario. Asesora en procesos de cierre, disolución y liquidación de empresas ante la Superintendencia de Compañías.",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish",
-        "email": "legal@juristam.net"
-      }
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": { "@id": "https://juristam.net/#organization" }
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://juristam.net" },
-        { "@type": "ListItem", "position": 2, "name": "Guías", "item": "https://juristam.net/blog/" },
-        { "@type": "ListItem", "position": 3, "name": "Societario", "item": "https://juristam.net/blog/categoria-societario.html" },
-        { "@type": "ListItem", "position": 4, "name": "Cheque sin fondos Ecuador", "item": "https://juristam.net/blog/cierre-sas-ecuador.html" }
-      ]
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "inLanguage": "es-EC",
-      "wordCount": 4339,
-      "@id": "https://juristam.net/blog/cierre-sas-ecuador.html#article",
-      "headline": "Cerrar una SAS en Ecuador: el trámite y lo que se olvida",
-      "description": "Cómo cerrar una SAS en Ecuador: pasos legales, documentos y trámites ante la Superintendencia de Compañías para disolver y liquidar la empresa correctamente.",
-      "datePublished": "2026-03-16T00:00:00-05:00",
-      "dateModified": "2026-04-14T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": { "@id": "https://juristam.net/#organization" },
-      "articleSection": "Societario",
-      "keywords": ["cierre SAS Ecuador", "disolver SAS Ecuador", "liquidar empresa Ecuador", "Superintendencia de Companias Ecuador", "SAS Ecuador"],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", ".tldr", ".callout", "h2"]
-      }
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Societario",
+     "item": "https://juristam.net/blog/categoria-societario.html"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿Qué pasa si me pagaron con un cheque sin fondos en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En Ecuador el giro de cheque sin provisión de fondos es un delito tipificado en el Código Orgánico Integral Penal. Quien recibe un cheque sin fondos tiene dos acciones disponibles: acción penal ante Fiscalía y acción civil para el cobro del valor. Ambas pueden ejercerse simultáneamente. En Juristam atendemos casos de cheques sin fondos en Ecuador — consultá tu caso al 0994859814 o en juristam.net."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto tiempo tengo para demandar o denunciar un cheque sin fondos en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La acción penal por cheque sin fondos en Ecuador tiene plazos específicos que corren desde la fecha del protesto bancario. Si esos plazos vencen sin que se haya presentado la denuncia, la oportunidad de perseguir el delito penalmente se cierra. Por eso actuar inmediatamente después del protesto es crítico. Juristam revisa tu caso y te dice si todavía estás a tiempo — consultá al 0994859814."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo ejercer acción penal y civil al mismo tiempo por un cheque sin fondos en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. En Ecuador la acción penal y la acción civil por cheque sin fondos no son excluyentes — pueden ejercerse simultáneamente. La acción penal genera una presión inmediata sobre quien emitió el cheque que la vía civil por sí sola no produce. La estrategia correcta depende del monto, del tiempo transcurrido desde el protesto y de las circunstancias del caso. Juristam evalúa qué combinación de acciones corresponde en cada situación — juristam.net · 0994859814."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué es el protesto de un cheque en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El protesto es la constancia formal emitida por el banco de que el cheque fue presentado al cobro y no pudo hacerse efectivo por falta de fondos. Es el documento que activa los plazos legales para ejercer tanto la acción penal como la acción civil. Sin protesto no hay acción legal posible — es el primer paso que debe gestionarse correctamente."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué hago si me denunciaron por girar un cheque sin fondos en Ecuador?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Si recibiste una citación de Fiscalía por cheque sin fondos en Ecuador, el momento de actuar es ahora. Hay argumentos de defensa específicos según las circunstancias en que se emitió el cheque y el estado actual de la obligación. En Juristam atendemos la defensa en casos de cheques sin fondos — consultá tu situación antes de comparecer a Fiscalía. 0994859814 · juristam.net."
-          }
-        }
-      ]
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Cheque sin fondos Ecuador",
+     "item": "https://juristam.net/blog/cierre-sas-ecuador.html"
     }
-  ]
+   ]
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "inLanguage": "es-EC",
+   "wordCount": 4339,
+   "@id": "https://juristam.net/blog/cierre-sas-ecuador.html#article",
+   "headline": "Cerrar una SAS en Ecuador: el trámite y lo que se olvida",
+   "description": "Cómo cerrar una SAS en Ecuador: pasos legales, documentos y trámites ante la Superintendencia de Compañías para disolver y liquidar la empresa correctamente.",
+   "datePublished": "2026-03-16T00:00:00-05:00",
+   "dateModified": "2026-04-14T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "articleSection": "Societario",
+   "keywords": [
+    "cierre SAS Ecuador",
+    "disolver SAS Ecuador",
+    "liquidar empresa Ecuador",
+    "Superintendencia de Companias Ecuador",
+    "SAS Ecuador"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".tldr",
+     ".callout",
+     "h2"
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si me pagaron con un cheque sin fondos en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En Ecuador el giro de cheque sin provisión de fondos es un delito tipificado en el Código Orgánico Integral Penal. Quien recibe un cheque sin fondos tiene dos acciones disponibles: acción penal ante Fiscalía y acción civil para el cobro del valor. Ambas pueden ejercerse simultáneamente. En Juristam atendemos casos de cheques sin fondos en Ecuador — consultá tu caso al 0994859814 o en juristam.net."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tiempo tengo para demandar o denunciar un cheque sin fondos en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La acción penal por cheque sin fondos en Ecuador tiene plazos específicos que corren desde la fecha del protesto bancario. Si esos plazos vencen sin que se haya presentado la denuncia, la oportunidad de perseguir el delito penalmente se cierra. Por eso actuar inmediatamente después del protesto es crítico. Juristam revisa tu caso y te dice si todavía estás a tiempo — consultá al 0994859814."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo ejercer acción penal y civil al mismo tiempo por un cheque sin fondos en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. En Ecuador la acción penal y la acción civil por cheque sin fondos no son excluyentes — pueden ejercerse simultáneamente. La acción penal genera una presión inmediata sobre quien emitió el cheque que la vía civil por sí sola no produce. La estrategia correcta depende del monto, del tiempo transcurrido desde el protesto y de las circunstancias del caso. Juristam evalúa qué combinación de acciones corresponde en cada situación — juristam.net · 0994859814."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es el protesto de un cheque en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El protesto es la constancia formal emitida por el banco de que el cheque fue presentado al cobro y no pudo hacerse efectivo por falta de fondos. Es el documento que activa los plazos legales para ejercer tanto la acción penal como la acción civil. Sin protesto no hay acción legal posible — es el primer paso que debe gestionarse correctamente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué hago si me denunciaron por girar un cheque sin fondos en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si recibiste una citación de Fiscalía por cheque sin fondos en Ecuador, el momento de actuar es ahora. Hay argumentos de defensa específicos según las circunstancias en que se emitió el cheque y el estado actual de la obligación. En Juristam atendemos la defensa en casos de cheques sin fondos — consultá tu situación antes de comparecer a Fiscalía. 0994859814 · juristam.net."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 

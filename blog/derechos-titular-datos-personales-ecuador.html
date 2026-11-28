@@ -36,247 +36,262 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Protección de datos personales",
+    "Ley Orgánica de Protección de Datos Personales",
+    "Superintendencia de Protección de Datos Personales",
+    "Vulneraciones de seguridad de datos personales",
+    "Delegado de protección de datos",
+    "Registro de actividades de tratamiento",
+    "Procedimiento administrativo sancionador",
+    "Código Orgánico Administrativo"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Protección de Datos Personales y Cumplimiento Normativo",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Cumplimiento de la Ley Orgánica de Protección de Datos Personales, gestión y notificación de vulneraciones de seguridad, atención de solicitudes de titulares, delegado de protección de datos, registro de actividades de tratamiento y defensa ante la Superintendencia de Protección de Datos Personales"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html",
+   "name": "Un cliente le exige sus datos: tiene 15 días para responder",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "No contestar es infracción leve y la multa sale de tu facturación. Cuándo puedes negarte bien."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Un cliente pide sus datos: tienes quince días",
+   "description": "No contestar es infracción leve y la multa sale de tu facturación. Cuándo puedes negarte bien.",
+   "url": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html",
+   "datePublished": "2026-10-27T00:00:00-05:00",
+   "dateModified": "2026-10-27T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "derechos del titular datos personales Ecuador",
+    "solicitud de acceso a datos personales",
+    "eliminar mis datos personales Ecuador",
+    "plazo 15 días datos personales",
+    "Art. 18 LOPDP excepciones",
+    "cómo responder solicitud de datos personales",
+    "registro de solicitudes protección de datos"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Protección de datos personales",
-        "Ley Orgánica de Protección de Datos Personales",
-        "Superintendencia de Protección de Datos Personales",
-        "Vulneraciones de seguridad de datos personales",
-        "Delegado de protección de datos",
-        "Registro de actividades de tratamiento",
-        "Procedimiento administrativo sancionador",
-        "Código Orgánico Administrativo"
-      ]
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Protección de Datos Personales — Arts. 4, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 43, 46, 47, 67, 68, 69, 70, 71, 72, 73"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Protección de Datos Personales y Cumplimiento Normativo",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Cumplimiento de la Ley Orgánica de Protección de Datos Personales, gestión y notificación de vulneraciones de seguridad, atención de solicitudes de titulares, delegado de protección de datos, registro de actividades de tratamiento y defensa ante la Superintendencia de Protección de Datos Personales"
+     "@type": "Legislation",
+     "name": "Reglamento General a la Ley Orgánica de Protección de Datos Personales — Arts. 12, 13, 14, 15, 16, 24, 25, 26, 27, 28, 36, 38, 39, 48 a 60, 87, 89, 90"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 224, 229, 252"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html",
-      "name": "Un cliente le exige sus datos: tiene 15 días para responder",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "No contestar es infracción leve y la multa sale de tu facturación. Cuándo puedes negarte bien."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Un cliente pide sus datos: tienes quince días",
-      "description": "No contestar es infracción leve y la multa sale de tu facturación. Cuándo puedes negarte bien.",
-      "url": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html",
-      "datePublished": "2026-10-27T00:00:00-05:00",
-      "dateModified": "2026-10-27T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "derechos del titular datos personales Ecuador",
-        "solicitud de acceso a datos personales",
-        "eliminar mis datos personales Ecuador",
-        "plazo 15 días datos personales",
-        "Art. 18 LOPDP excepciones",
-        "cómo responder solicitud de datos personales",
-        "registro de solicitudes protección de datos"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Ley Orgánica de Protección de Datos Personales — Arts. 4, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 43, 46, 47, 67, 68, 69, 70, 71, 72, 73"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Reglamento General a la Ley Orgánica de Protección de Datos Personales — Arts. 12, 13, 14, 15, 16, 24, 25, 26, 27, 28, 36, 38, 39, 48 a 60, 87, 89, 90"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 224, 229, 252"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución SPDP-SPD-2025-0022-R de 16 de julio de 2025 — metodología para el cálculo de multas"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Corporativo",
-      "name": "Un cliente le exige sus datos: tiene 15 días para responder"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Protección de datos",
-          "item": "https://juristam.net/blog/proteccion-datos-personales-empresas-ecuador.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Solicitudes de titulares",
-          "item": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿En cuántos días tengo que contestar una solicitud de datos personales?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Quince días. Los Arts. 13, 14, 15 y 16 de la Ley Orgánica de Protección de Datos Personales fijan ese mismo plazo para el derecho de acceso, el de rectificación y actualización, el de eliminación y el de oposición. El plazo corre desde que la solicitud llegó a la empresa, no desde que el área legal se enteró, y lo único que lo interrumpe es el requerimiento de aclaración del Art. 14 del Reglamento, que debe hacerse por una sola vez y dentro del término de cinco días de recibida la solicitud. Ver el plazo de quince días."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué pasa si no contesto?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 67 numeral 1 de la Ley considera infracción leve no tramitar, tramitar fuera del término previsto o negar injustificadamente las peticiones o quejas realizadas por el titular. La multa de las infracciones leves, según el Art. 71, va del 0,1% al 0,7% del volumen de negocio del ejercicio económico inmediatamente anterior para organizaciones privadas. Y el último numeral del Art. 68 convierte en infracción grave incurrir de forma reiterada en faltas leves, lo que sube la multa a la banda del 0,7% al 1% por el Art. 72. Además, el Art. 16 del Reglamento permite al titular reclamar ante la Autoridad precisamente por no haber recibido respuesta en el plazo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo negarme a eliminar los datos de un cliente?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Puede, si concurre una de las diez causales del Art. 18 de la Ley y usted la invoca por escrito. Las más usadas son que los datos sean necesarios para el cumplimiento de una obligación legal o contractual, que sean necesarios para la formulación, ejercicio o defensa de reclamos o recursos, y que se puedan causar perjuicios a derechos o intereses legítimos de terceros, causal que la ley exige acreditar al momento de dar respuesta. Lo que no funciona es negar toda la base invocando una obligación legal que solo cubre parte de los datos: eso es, en la práctica, una negativa injustificada. Ver cuándo puede negarse."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Puedo negarme a darle acceso a sus datos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Es mucho más difícil. Las diez excepciones del Art. 18 operan sobre la rectificación, actualización, eliminación, oposición, anulación y portabilidad, y el acceso no está en esa lista. El Art. 13 establece que el titular accede gratuitamente, sin necesidad de presentar justificación alguna, y que el responsable deberá establecer métodos razonables que permitan ejercer ese derecho. El único límite que la norma reconoce es que el derecho de acceso no podrá ejercerse de forma tal que constituya abuso del derecho, y ese límite hay que poder sustentarlo caso por caso."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "El que escribe no acreditó que es el titular. ¿Entrego igual?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. El Art. 12 del Reglamento dispone que en todos los casos el requirente deberá demostrar la titularidad o la representación legal para ejercer el derecho, y el Art. 13 numeral 5 exige acompañar los documentos que acrediten la identidad o la representación. Entregar datos personales a quien no es el titular es una comunicación de datos sin cumplir los requisitos de la ley, que el Art. 68 numeral 3 califica como infracción grave, más severa que la de no contestar. La salida correcta es el requerimiento de aclaración, dentro de los cinco días. Ver qué debe traer la solicitud."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Basta con mandarle la ficha del cliente?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. El Art. 13 obliga a dar acceso a todos sus datos personales y a la información detallada en el artículo precedente, que es el Art. 12 y contiene catorce puntos: fines del tratamiento, base legal, tipos de tratamiento, tiempo de conservación, existencia de la base de datos, origen de los datos cuando no se obtuvieron del titular, otras finalidades y tratamientos ulteriores, identidad y contacto del responsable, identidad y contacto del delegado cuando corresponda, transferencias nacionales e internacionales con destinatarios y garantías, consecuencias de entregar o negarse a entregar, efecto de suministrar datos inexactos, posibilidad de revocar el consentimiento y la forma de hacer efectivos sus derechos. Ver cómo se redacta la respuesta."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Tengo que tener un formulario en mi página web para esto?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 12 del Reglamento dispone que el responsable habilitará, preferentemente, herramientas o canales informáticos simplificados de fácil acceso para el titular, que permitan una interacción segura, fiable y rápida, sin perjuicio de que las solicitudes también puedan presentarse por medios físicos. Menciona expresamente plataformas digitales, centros de contacto y líneas telefónicas. En la práctica, si no hay un canal visible para pedir acceso o eliminación, el requisito está incumplido antes de la primera solicitud, y el Art. 67 numeral 3 sanciona como leve no mantener disponibles políticas de protección de datos afines al tratamiento."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Un ex trabajador me pide todo su expediente. ¿Debo entregarlo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El derecho de acceso no depende de que la relación esté vigente, de modo que en principio sí. La discusión real es el alcance: la normativa laboral y tributaria obliga a conservar determinados documentos, y esa conservación encaja en la causal del Art. 18 numeral 2 respecto de esos documentos, no respecto de todo lo que la empresa tenga sobre esa persona. Y si existe reclamo o litigio laboral abierto, entra la causal del Art. 18 numeral 4, referida a los datos necesarios para la formulación, ejercicio o defensa de reclamos o recursos. En los dos casos la negativa debe delimitar qué se conserva y por qué norma."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Me pide que corrija un dato que yo ya reporté a un buró de crédito. ¿Qué hago?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Corregirlo y avisar. El Art. 14 de la Ley ordena atender el requerimiento en quince días y, en ese mismo plazo, informar al destinatario de los datos sobre la rectificación a fin de que lo actualice. Además, si su empresa reporta cartera, es fuente de información para efectos del Art. 29, que concede al titular de datos crediticios el derecho a exigir actualización, rectificación o eliminación frente a las fuentes mediante solicitud escrita, con quince días para resolverla admitiéndola o rechazándola motivadamente, y el derecho a pedir que los reportes señalen que la información está siendo revisada a su pedido."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Tengo que llevar algún registro de las solicitudes que recibo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. El Art. 15 del Reglamento obliga al responsable a registrar todas las solicitudes de ejercicio de derechos, incluyendo el detalle de la atención dada a las mismas, y dispone que la Autoridad de Protección de Datos determinará el contenido de dichos registros. En la práctica es la única prueba de que usted contestó en plazo: cuando el titular denuncia, el expediente se resuelve con documentos. No debe confundirse con el registro de actividades de tratamiento del Art. 38 del Reglamento, que es el inventario de los tratamientos de la empresa. Ver el registro de solicitudes."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Resolución SPDP-SPD-2025-0022-R de 16 de julio de 2025 — metodología para el cálculo de multas"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Corporativo",
+   "name": "Un cliente le exige sus datos: tiene 15 días para responder"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Protección de datos",
+     "item": "https://juristam.net/blog/proteccion-datos-personales-empresas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Solicitudes de titulares",
+     "item": "https://juristam.net/blog/derechos-titular-datos-personales-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿En cuántos días tengo que contestar una solicitud de datos personales?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Quince días. Los Arts. 13, 14, 15 y 16 de la Ley Orgánica de Protección de Datos Personales fijan ese mismo plazo para el derecho de acceso, el de rectificación y actualización, el de eliminación y el de oposición. El plazo corre desde que la solicitud llegó a la empresa, no desde que el área legal se enteró, y lo único que lo interrumpe es el requerimiento de aclaración del Art. 14 del Reglamento, que debe hacerse por una sola vez y dentro del término de cinco días de recibida la solicitud. Ver el plazo de quince días."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si no contesto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 67 numeral 1 de la Ley considera infracción leve no tramitar, tramitar fuera del término previsto o negar injustificadamente las peticiones o quejas realizadas por el titular. La multa de las infracciones leves, según el Art. 71, va del 0,1% al 0,7% del volumen de negocio del ejercicio económico inmediatamente anterior para organizaciones privadas. Y el último numeral del Art. 68 convierte en infracción grave incurrir de forma reiterada en faltas leves, lo que sube la multa a la banda del 0,7% al 1% por el Art. 72. Además, el Art. 16 del Reglamento permite al titular reclamar ante la Autoridad precisamente por no haber recibido respuesta en el plazo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo negarme a eliminar los datos de un cliente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Puede, si concurre una de las diez causales del Art. 18 de la Ley y usted la invoca por escrito. Las más usadas son que los datos sean necesarios para el cumplimiento de una obligación legal o contractual, que sean necesarios para la formulación, ejercicio o defensa de reclamos o recursos, y que se puedan causar perjuicios a derechos o intereses legítimos de terceros, causal que la ley exige acreditar al momento de dar respuesta. Lo que no funciona es negar toda la base invocando una obligación legal que solo cubre parte de los datos: eso es, en la práctica, una negativa injustificada. Ver cuándo puede negarse."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo negarme a darle acceso a sus datos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es mucho más difícil. Las diez excepciones del Art. 18 operan sobre la rectificación, actualización, eliminación, oposición, anulación y portabilidad, y el acceso no está en esa lista. El Art. 13 establece que el titular accede gratuitamente, sin necesidad de presentar justificación alguna, y que el responsable deberá establecer métodos razonables que permitan ejercer ese derecho. El único límite que la norma reconoce es que el derecho de acceso no podrá ejercerse de forma tal que constituya abuso del derecho, y ese límite hay que poder sustentarlo caso por caso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "El que escribe no acreditó que es el titular. ¿Entrego igual?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El Art. 12 del Reglamento dispone que en todos los casos el requirente deberá demostrar la titularidad o la representación legal para ejercer el derecho, y el Art. 13 numeral 5 exige acompañar los documentos que acrediten la identidad o la representación. Entregar datos personales a quien no es el titular es una comunicación de datos sin cumplir los requisitos de la ley, que el Art. 68 numeral 3 califica como infracción grave, más severa que la de no contestar. La salida correcta es el requerimiento de aclaración, dentro de los cinco días. Ver qué debe traer la solicitud."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Basta con mandarle la ficha del cliente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El Art. 13 obliga a dar acceso a todos sus datos personales y a la información detallada en el artículo precedente, que es el Art. 12 y contiene catorce puntos: fines del tratamiento, base legal, tipos de tratamiento, tiempo de conservación, existencia de la base de datos, origen de los datos cuando no se obtuvieron del titular, otras finalidades y tratamientos ulteriores, identidad y contacto del responsable, identidad y contacto del delegado cuando corresponda, transferencias nacionales e internacionales con destinatarios y garantías, consecuencias de entregar o negarse a entregar, efecto de suministrar datos inexactos, posibilidad de revocar el consentimiento y la forma de hacer efectivos sus derechos. Ver cómo se redacta la respuesta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Tengo que tener un formulario en mi página web para esto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 12 del Reglamento dispone que el responsable habilitará, preferentemente, herramientas o canales informáticos simplificados de fácil acceso para el titular, que permitan una interacción segura, fiable y rápida, sin perjuicio de que las solicitudes también puedan presentarse por medios físicos. Menciona expresamente plataformas digitales, centros de contacto y líneas telefónicas. En la práctica, si no hay un canal visible para pedir acceso o eliminación, el requisito está incumplido antes de la primera solicitud, y el Art. 67 numeral 3 sanciona como leve no mantener disponibles políticas de protección de datos afines al tratamiento."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Un ex trabajador me pide todo su expediente. ¿Debo entregarlo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El derecho de acceso no depende de que la relación esté vigente, de modo que en principio sí. La discusión real es el alcance: la normativa laboral y tributaria obliga a conservar determinados documentos, y esa conservación encaja en la causal del Art. 18 numeral 2 respecto de esos documentos, no respecto de todo lo que la empresa tenga sobre esa persona. Y si existe reclamo o litigio laboral abierto, entra la causal del Art. 18 numeral 4, referida a los datos necesarios para la formulación, ejercicio o defensa de reclamos o recursos. En los dos casos la negativa debe delimitar qué se conserva y por qué norma."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Me pide que corrija un dato que yo ya reporté a un buró de crédito. ¿Qué hago?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Corregirlo y avisar. El Art. 14 de la Ley ordena atender el requerimiento en quince días y, en ese mismo plazo, informar al destinatario de los datos sobre la rectificación a fin de que lo actualice. Además, si su empresa reporta cartera, es fuente de información para efectos del Art. 29, que concede al titular de datos crediticios el derecho a exigir actualización, rectificación o eliminación frente a las fuentes mediante solicitud escrita, con quince días para resolverla admitiéndola o rechazándola motivadamente, y el derecho a pedir que los reportes señalen que la información está siendo revisada a su pedido."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Tengo que llevar algún registro de las solicitudes que recibo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. El Art. 15 del Reglamento obliga al responsable a registrar todas las solicitudes de ejercicio de derechos, incluyendo el detalle de la atención dada a las mismas, y dispone que la Autoridad de Protección de Datos determinará el contenido de dichos registros. En la práctica es la única prueba de que usted contestó en plazo: cuando el titular denuncia, el expediente se resuelve con documentos. No debe confundirse con el registro de actividades de tratamiento del Art. 38 del Reglamento, que es el inventario de los tratamientos de la empresa. Ver el registro de solicitudes."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

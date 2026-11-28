@@ -34,107 +34,324 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Plazo de oposición de marca","Gaceta de Propiedad Intelectual","Días hábiles en el SENADI","Casillero electrónico del expediente","Nulidad de registro","Cancelación por falta de uso","Decisión 486 CAN","COESC"]
-    },
-    {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Cómputo de plazos y presentación de oposiciones de marca ante el SENADI",
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Servicios de marcas",
-        "itemListElement": [
-          {"@type": "Offer","name": "Asesoría inicial (virtual)","price": "45","priceCurrency": "USD"},
-          {"@type": "Offer","name": "Asesoría inicial (presencial en Guayaquil)","price": "85","priceCurrency": "USD"},
-          {"@type": "Offer","name": "Registro de marca ante el SENADI","price": "350","priceCurrency": "USD"},
-          {"@type": "Offer","name": "Presentación o defensa de oposición de marca","priceCurrency": "USD","priceSpecification": {"@type": "PriceSpecification","priceCurrency": "USD","minPrice": "400"}}
-        ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Plazo de oposición de marca",
+    "Gaceta de Propiedad Intelectual",
+    "Días hábiles en el SENADI",
+    "Casillero electrónico del expediente",
+    "Nulidad de registro",
+    "Cancelación por falta de uso",
+    "Decisión 486 CAN",
+    "COESC"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Cómputo de plazos y presentación de oposiciones de marca ante el SENADI",
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios de marcas",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "name": "Asesoría inicial (virtual)",
+      "price": "45",
+      "priceCurrency": "USD"
+     },
+     {
+      "@type": "Offer",
+      "name": "Asesoría inicial (presencial en Guayaquil)",
+      "price": "85",
+      "priceCurrency": "USD"
+     },
+     {
+      "@type": "Offer",
+      "name": "Registro de marca ante el SENADI",
+      "price": "350",
+      "priceCurrency": "USD"
+     },
+     {
+      "@type": "Offer",
+      "name": "Presentación o defensa de oposición de marca",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "priceCurrency": "USD",
+       "minPrice": "400"
       }
+     }
+    ]
+   },
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html#webpage",
+   "url": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html",
+   "name": "Plazo de oposición de marca en el SENADI Ecuador: cómo se cuenta",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html#article",
+   "inLanguage": "es-EC",
+   "headline": "El plazo de oposición corre desde la Gaceta, no después",
+   "description": "Se cuenta en días hábiles y es perentorio. Cómo se calcula exactamente y qué lo suspende.",
+   "url": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html",
+   "datePublished": "2026-05-01",
+   "dateModified": "2026-09-22",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "plazo oposición marca Ecuador",
+    "Gaceta de Propiedad Intelectual",
+    "días hábiles SENADI",
+    "término perentorio",
+    "casillero electrónico SENADI",
+    "contestación de oposición plazo"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-directa",
+     ".faq-answer",
+     "h2"
+    ]
+   },
+   "citation": [
+    {
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 146 (Oposiciones)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 148 (Traslado y contestación)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html#webpage",
-      "url": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html",
-      "name": "Plazo de oposición de marca en el SENADI Ecuador: cómo se cuenta",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html#article",
-      "inLanguage": "es-EC",
-      "headline": "El plazo de oposición corre desde la Gaceta, no después",
-      "description": "Se cuenta en días hábiles y es perentorio. Cómo se calcula exactamente y qué lo suspende.",
-      "url": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html",
-      "datePublished": "2026-05-01",
-      "dateModified": "2026-09-22",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["plazo oposición marca Ecuador","Gaceta de Propiedad Intelectual","días hábiles SENADI","término perentorio","casillero electrónico SENADI","contestación de oposición plazo"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-directa",".faq-answer","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 146 (Oposiciones)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 148 (Traslado y contestación)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 165 (Cancelación por falta de uso)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 172 (Nulidad del registro)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Resolución SENADI — Calendario de feriados y suspensiones de términos aplicables"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html#webpage"},
-      "articleSection": ["Marcas","Propiedad Intelectual","SENADI","Plazos"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 165 (Cancelación por falta de uso)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Plazos de oposición en el SENADI","item": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 172 (Nulidad del registro)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Desde cuándo corre el plazo para oponerse a una marca en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "Desde la publicación de la solicitud en la Gaceta de Propiedad Intelectual del SENADI, no desde que el titular afectado se entera. Esa fecha consta en la propia Gaceta y es la que determina todo el cómputo. Si no revisas la Gaceta de forma sistemática, el plazo corre igual y puede vencer sin que lo sepas."}},
-        {"@type": "Question","name": "¿Los fines de semana y feriados cuentan para el plazo de oposición?","acceptedAnswer": {"@type": "Answer","text": "No. El cómputo se hace en días hábiles: sábados, domingos y feriados nacionales no suman. Conviene verificar el calendario de feriados aplicable antes de fijar la fecha límite, porque un error de dos días cuesta el derecho completo."}},
-        {"@type": "Question","name": "¿Existe alguna prórroga del plazo de oposición?","acceptedAnswer": {"@type": "Answer","text": "El término de oposición es perentorio y en la práctica administrativa ordinaria no se prorroga. Por eso la decisión técnica sobre si existe caso conviene tomarla al inicio del plazo y no en los últimos días."}},
-        {"@type": "Question","name": "¿El SENADI me avisa si publican una marca parecida a la mía?","acceptedAnswer": {"@type": "Answer","text": "No. La institución publica en la Gaceta, pero no notifica personalmente a los titulares de derechos anteriores. Si nadie revisa la Gaceta de forma sistemática, el plazo corre y se vence sin que el afectado lo sepa. Por eso la vigilancia marcaria no es un lujo: es la única forma de que el plazo no venza en silencio."}},
-        {"@type": "Question","name": "¿El plazo para contestar una oposición es el mismo que para presentarla?","acceptedAnswer": {"@type": "Answer","text": "Son plazos distintos con puntos de partida distintos. El de oponerse corre desde la publicación en la Gaceta; el de contestar corre desde la notificación en el casillero electrónico del expediente. Confundirlos es un error frecuente y costoso."}},
-        {"@type": "Question","name": "¿Qué pasa si no contesto una oposición que me presentaron?","acceptedAnswer": {"@type": "Answer","text": "La autoridad puede resolver con los únicos elementos que tiene en el expediente, que son los del opositor. No contestar no es una posición neutra: en la práctica equivale a dejar el caso sin defensa."}},
-        {"@type": "Question","name": "¿Puedo hacer algo si el plazo ya venció?","acceptedAnswer": {"@type": "Answer","text": "Sí, pero por vías distintas y más exigentes: nulidad del registro concedido (Art. 172), cancelación por falta de uso (Art. 165), acción por infracción si además está usando el signo, o negociación directa. Cuál corresponde depende del derecho que tengas y de la prueba disponible."}},
-        {"@type": "Question","name": "¿Conviene presentar algo rápido aunque esté incompleto?","acceptedAnswer": {"@type": "Answer","text": "Presentar dentro del plazo con los argumentos correctos y la prueba mínima indispensable es mejor que presentar tarde. Lo que no funciona es un escrito genérico sin fundamento: ocupa la oportunidad sin aprovecharla, y el examinador resuelve con lo que tiene."}},
-        {"@type": "Question","name": "¿Qué son las suspensiones de términos del SENADI y cómo afectan el plazo?","acceptedAnswer": {"@type": "Answer","text": "Son resoluciones por las cuales el SENADI suspende el cómputo de términos durante cierto período — por ejemplo, ante caídas de plataforma o causas administrativas. Cuando ocurren, la fecha límite se corre. Nunca comprometas una fecha sin verificar si hubo suspensiones en el período."}},
-        {"@type": "Question","name": "¿Cómo sé la fecha exacta de publicación en la Gaceta?","acceptedAnswer": {"@type": "Answer","text": "La fecha consta en la propia Gaceta de Propiedad Intelectual y en el expediente del trámite. Es el dato del que cuelga todo el cómputo. Si tienes dudas sobre el número de trámite o la fecha de publicación, conviene revisar el expediente directamente antes de fijar tu fecha límite."}},
-        {"@type": "Question","name": "¿Qué pasa si un feriado cae en medio del cómputo?","acceptedAnswer": {"@type": "Answer","text": "No se cuenta. El cómputo es en días hábiles, así que sábados, domingos y feriados nacionales no suman. Esto puede correr la fecha límite uno o dos días respecto a un cálculo en días corridos. Verifica el calendario de feriados nacionales del período."}},
-        {"@type": "Question","name": "¿Cuánto cuesta que Juristam calcule el plazo y me asesore?","acceptedAnswer": {"@type": "Answer","text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la verificación de la fecha de publicación, el cálculo del término exacto y el análisis de si conviene presentar. Se descuenta del servicio completo. El servicio de oposición tiene un costo desde $400 según la complejidad del caso."}}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Resolución SENADI — Calendario de feriados y suspensiones de términos aplicables"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Propiedad Intelectual",
+    "SENADI",
+    "Plazos"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Plazos de oposición en el SENADI",
+     "item": "https://juristam.net/blog/plazo-oposicion-marca-senadi.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Desde cuándo corre el plazo para oponerse a una marca en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Desde la publicación de la solicitud en la Gaceta de Propiedad Intelectual del SENADI, no desde que el titular afectado se entera. Esa fecha consta en la propia Gaceta y es la que determina todo el cómputo. Si no revisas la Gaceta de forma sistemática, el plazo corre igual y puede vencer sin que lo sepas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Los fines de semana y feriados cuentan para el plazo de oposición?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El cómputo se hace en días hábiles: sábados, domingos y feriados nacionales no suman. Conviene verificar el calendario de feriados aplicable antes de fijar la fecha límite, porque un error de dos días cuesta el derecho completo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Existe alguna prórroga del plazo de oposición?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El término de oposición es perentorio y en la práctica administrativa ordinaria no se prorroga. Por eso la decisión técnica sobre si existe caso conviene tomarla al inicio del plazo y no en los últimos días."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El SENADI me avisa si publican una marca parecida a la mía?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. La institución publica en la Gaceta, pero no notifica personalmente a los titulares de derechos anteriores. Si nadie revisa la Gaceta de forma sistemática, el plazo corre y se vence sin que el afectado lo sepa. Por eso la vigilancia marcaria no es un lujo: es la única forma de que el plazo no venza en silencio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El plazo para contestar una oposición es el mismo que para presentarla?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Son plazos distintos con puntos de partida distintos. El de oponerse corre desde la publicación en la Gaceta; el de contestar corre desde la notificación en el casillero electrónico del expediente. Confundirlos es un error frecuente y costoso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si no contesto una oposición que me presentaron?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La autoridad puede resolver con los únicos elementos que tiene en el expediente, que son los del opositor. No contestar no es una posición neutra: en la práctica equivale a dejar el caso sin defensa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo hacer algo si el plazo ya venció?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, pero por vías distintas y más exigentes: nulidad del registro concedido (Art. 172), cancelación por falta de uso (Art. 165), acción por infracción si además está usando el signo, o negociación directa. Cuál corresponde depende del derecho que tengas y de la prueba disponible."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Conviene presentar algo rápido aunque esté incompleto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Presentar dentro del plazo con los argumentos correctos y la prueba mínima indispensable es mejor que presentar tarde. Lo que no funciona es un escrito genérico sin fundamento: ocupa la oportunidad sin aprovecharla, y el examinador resuelve con lo que tiene."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué son las suspensiones de términos del SENADI y cómo afectan el plazo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Son resoluciones por las cuales el SENADI suspende el cómputo de términos durante cierto período — por ejemplo, ante caídas de plataforma o causas administrativas. Cuando ocurren, la fecha límite se corre. Nunca comprometas una fecha sin verificar si hubo suspensiones en el período."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo sé la fecha exacta de publicación en la Gaceta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La fecha consta en la propia Gaceta de Propiedad Intelectual y en el expediente del trámite. Es el dato del que cuelga todo el cómputo. Si tienes dudas sobre el número de trámite o la fecha de publicación, conviene revisar el expediente directamente antes de fijar tu fecha límite."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si un feriado cae en medio del cómputo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No se cuenta. El cómputo es en días hábiles, así que sábados, domingos y feriados nacionales no suman. Esto puede correr la fecha límite uno o dos días respecto a un cálculo en días corridos. Verifica el calendario de feriados nacionales del período."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta que Juristam calcule el plazo y me asesore?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la verificación de la fecha de publicación, el cálculo del término exacto y el análisis de si conviene presentar. Se descuenta del servicio completo. El servicio de oposición tiene un costo desde $400 según la complejidad del caso."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

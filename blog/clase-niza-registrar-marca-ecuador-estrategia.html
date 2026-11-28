@@ -34,97 +34,290 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Clasificación de Niza",
+    "Clases de Niza Ecuador",
+    "Registro de marca SENADI",
+    "Estrategia multiclase",
+    "Conexión competitiva",
+    "Decisión 486 CAN",
+    "COESC"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Registro estratégico de marcas por clases de Niza ante el SENADI",
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/clases-niza-marca-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/clase-niza-registrar-marca-ecuador-estrategia.html",
+   "name": "Clases de Niza en Ecuador: cuál elegir para tu marca",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/clases-niza-marca-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Estrategia de clases de Niza: cuántas registrar y por qué",
+   "description": "Cada clase cuesta aparte. Cómo cubrir tu mercado real sin pagar de más ni quedarte corto.",
+   "url": "https://juristam.net/blog/clase-niza-registrar-marca-ecuador-estrategia.html",
+   "datePublished": "2026-05-12",
+   "dateModified": "2026-09-23",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "clases de Niza Ecuador",
+    "clasificación de Niza",
+    "clase correcta marca",
+    "registro multiclase",
+    "SENADI",
+    "conexión competitiva",
+    "estrategia marcaria"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-directa",
+     ".faq-answer",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Clasificación de Niza","Clases de Niza Ecuador","Registro de marca SENADI","Estrategia multiclase","Conexión competitiva","Decisión 486 CAN","COESC"]
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 134 (Signos registrables)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Registro estratégico de marcas por clases de Niza ante el SENADI"
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 136 (Riesgo de confusión)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Requisitos y trámite de la solicitud de registro"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/clases-niza-marca-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/clase-niza-registrar-marca-ecuador-estrategia.html",
-      "name": "Clases de Niza en Ecuador: cuál elegir para tu marca",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/clases-niza-marca-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Estrategia de clases de Niza: cuántas registrar y por qué",
-      "description": "Cada clase cuesta aparte. Cómo cubrir tu mercado real sin pagar de más ni quedarte corto.",
-      "url": "https://juristam.net/blog/clase-niza-registrar-marca-ecuador-estrategia.html",
-      "datePublished": "2026-05-12",
-      "dateModified": "2026-09-23",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["clases de Niza Ecuador","clasificación de Niza","clase correcta marca","registro multiclase","SENADI","conexión competitiva","estrategia marcaria"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-directa",".faq-answer","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 134 (Signos registrables)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 136 (Riesgo de confusión)"},
-        {"@type": "Legislation","name": "Decisión 486 — Requisitos y trámite de la solicitud de registro"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 151 (Registro de varios productos o servicios)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Arreglo de Niza — Clasificación Internacional de Productos y Servicios (versión vigente)"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/clases-niza-marca-ecuador.html#webpage"},
-      "articleSection": ["Marcas","Propiedad Intelectual","SENADI","Clases de Niza"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 151 (Registro de varios productos o servicios)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Clases de Niza en Ecuador","item": "https://juristam.net/blog/clases-niza-marca-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Qué es la Clasificación de Niza?","acceptedAnswer": {"@type": "Answer","text": "Es el sistema internacional que organiza todos los productos y servicios en 45 clases para efectos del registro de marcas. Las clases 1 a 34 corresponden a productos y las 35 a 45 a servicios. La marca solo protege en las clases que se registraron."}},
-        {"@type": "Question","name": "¿Puedo corregir la clase después de registrada la marca?","acceptedAnswer": {"@type": "Answer","text": "No. La clase se fija al presentar la solicitud y no se modifica. Cubrir un frente adicional exige una solicitud nueva, con su propia tasa y su propio examen desde cero."}},
-        {"@type": "Question","name": "¿Cuántas clases necesita un negocio?","acceptedAnswer": {"@type": "Answer","text": "Tantas como frentes tenga hoy y en el corto plazo. Producir y vender al público suelen ser clases distintas, igual que desarrollar un software y prestar servicio sobre él. La cobertura se define por modelo de negocio, no por intuición."}},
-        {"@type": "Question","name": "¿Qué pasa si registro en una sola clase?","acceptedAnswer": {"@type": "Answer","text": "La protección queda limitada a esa clase. Si el negocio compite en varios frentes, los demás quedan libres y un competidor puede operar en ellos sin infringir el registro."}},
-        {"@type": "Question","name": "¿El SENADI revisa si elegí bien la clase?","acceptedAnswer": {"@type": "Answer","text": "No. El examen se hace sobre la clase indicada por el solicitante. Si esa clase no cubre el mercado donde la empresa compite, el registro se concede igual con protección limitada. El examen de registrabilidad no corrige errores de clasificación."}},
-        {"@type": "Question","name": "¿Cuánto cuesta cada clase adicional?","acceptedAnswer": {"@type": "Answer","text": "La tasa oficial del SENADI se paga por clase y se actualiza periódicamente. Conviene consultar la tasa vigente publicada por el SENADI antes de presupuestar, en lugar de guiarse por cifras de internet."}},
-        {"@type": "Question","name": "¿Una marca registrada en la clase 35 me protege contra cualquier tipo de negocio?","acceptedAnswer": {"@type": "Answer","text": "No. La clase 35 cubre servicios empresariales específicos (publicidad, gestión de negocios, venta al por menor) y no equivale a una protección general. Solo cubre lo que corresponde a esa clase, con su propia descripción de productos o servicios."}},
-        {"@type": "Question","name": "¿Cómo audito si mi registro actual cubre mi negocio?","acceptedAnswer": {"@type": "Answer","text": "Cruzando tres variables: el certificado real y sus clases, el modelo de negocio actual con sus canales de venta, y las clases donde ya opera la competencia. Ese análisis identifica los frentes descubiertos y la estrategia para cerrarlos."}},
-        {"@type": "Question","name": "¿Qué pasa si registro en clase 25 pero vendo online?","acceptedAnswer": {"@type": "Answer","text": "La clase 25 cubre las prendas como producto, pero no la actividad de venta al por menor, que corresponde a la clase 35. Si la marca solo está en clase 25, un tercero puede abrir una tienda con el mismo nombre sin infringir el registro."}},
-        {"@type": "Question","name": "¿Puedo usar una clase como comodín para cubrir varios frentes?","acceptedAnswer": {"@type": "Answer","text": "No. Cada clase tiene un alcance específico y la descripción de productos o servicios dentro de la clase debe coincidir con lo que realmente se comercializa. Usar una clase fuera de su alcance no genera protección sobre lo que no cubre."}},
-        {"@type": "Question","name": "¿Qué es la conexión competitiva entre clases?","acceptedAnswer": {"@type": "Answer","text": "Es el criterio desarrollado por el Tribunal Andino: puede existir riesgo de confusión entre productos o servicios de clases distintas cuando el consumidor los atribuye al mismo origen empresarial. Afecta tanto la estrategia de registro como el análisis de una oposición."}},
-        {"@type": "Question","name": "¿Cuánto cuesta la asesoría para definir las clases correctas?","acceptedAnswer": {"@type": "Answer","text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye el análisis del modelo de negocio, la definición de las clases aplicables y la estrategia de cobertura. Se descuenta del servicio completo. El servicio de registro tiene un costo de $350 más la tasa oficial del SENADI (~$208 por clase)."}}
-      ]
+     "@type": "Legislation",
+     "name": "Arreglo de Niza — Clasificación Internacional de Productos y Servicios (versión vigente)"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/clases-niza-marca-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Propiedad Intelectual",
+    "SENADI",
+    "Clases de Niza"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Clases de Niza en Ecuador",
+     "item": "https://juristam.net/blog/clases-niza-marca-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es la Clasificación de Niza?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es el sistema internacional que organiza todos los productos y servicios en 45 clases para efectos del registro de marcas. Las clases 1 a 34 corresponden a productos y las 35 a 45 a servicios. La marca solo protege en las clases que se registraron."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo corregir la clase después de registrada la marca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. La clase se fija al presentar la solicitud y no se modifica. Cubrir un frente adicional exige una solicitud nueva, con su propia tasa y su propio examen desde cero."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuántas clases necesita un negocio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tantas como frentes tenga hoy y en el corto plazo. Producir y vender al público suelen ser clases distintas, igual que desarrollar un software y prestar servicio sobre él. La cobertura se define por modelo de negocio, no por intuición."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si registro en una sola clase?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La protección queda limitada a esa clase. Si el negocio compite en varios frentes, los demás quedan libres y un competidor puede operar en ellos sin infringir el registro."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El SENADI revisa si elegí bien la clase?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El examen se hace sobre la clase indicada por el solicitante. Si esa clase no cubre el mercado donde la empresa compite, el registro se concede igual con protección limitada. El examen de registrabilidad no corrige errores de clasificación."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta cada clase adicional?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La tasa oficial del SENADI se paga por clase y se actualiza periódicamente. Conviene consultar la tasa vigente publicada por el SENADI antes de presupuestar, en lugar de guiarse por cifras de internet."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Una marca registrada en la clase 35 me protege contra cualquier tipo de negocio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. La clase 35 cubre servicios empresariales específicos (publicidad, gestión de negocios, venta al por menor) y no equivale a una protección general. Solo cubre lo que corresponde a esa clase, con su propia descripción de productos o servicios."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo audito si mi registro actual cubre mi negocio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cruzando tres variables: el certificado real y sus clases, el modelo de negocio actual con sus canales de venta, y las clases donde ya opera la competencia. Ese análisis identifica los frentes descubiertos y la estrategia para cerrarlos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si registro en clase 25 pero vendo online?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La clase 25 cubre las prendas como producto, pero no la actividad de venta al por menor, que corresponde a la clase 35. Si la marca solo está en clase 25, un tercero puede abrir una tienda con el mismo nombre sin infringir el registro."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo usar una clase como comodín para cubrir varios frentes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Cada clase tiene un alcance específico y la descripción de productos o servicios dentro de la clase debe coincidir con lo que realmente se comercializa. Usar una clase fuera de su alcance no genera protección sobre lo que no cubre."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es la conexión competitiva entre clases?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es el criterio desarrollado por el Tribunal Andino: puede existir riesgo de confusión entre productos o servicios de clases distintas cuando el consumidor los atribuye al mismo origen empresarial. Afecta tanto la estrategia de registro como el análisis de una oposición."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta la asesoría para definir las clases correctas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye el análisis del modelo de negocio, la definición de las clases aplicables y la estrategia de cobertura. Se descuenta del servicio completo. El servicio de registro tiene un costo de $350 más la tasa oficial del SENADI (~$208 por clase)."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

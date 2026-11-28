@@ -36,100 +36,299 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Licencia de marca",
+    "Uso no autorizado",
+    "Infracción de marca",
+    "Consentimiento tácito",
+    "Decisión 486 CAN",
+    "COESC",
+    "SENADI"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Licencias de marca, regularización de uso no autorizado, acciones por infracción y defensa marcaria ante el SENADI",
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html",
+   "name": "Uso de marca sin licencia en Ecuador: qué puedes hacer",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Usan tu marca sin permiso: regularizar o perseguir",
+   "description": "Ex distribuidores, franquiciados salientes, ex socios y proveedores que siguen usando tu signo. Cuándo conviene regularizar con una licencia y cuándo perseguir.",
+   "url": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html",
+   "datePublished": "2026-09-20",
+   "dateModified": "2026-09-29",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "uso de marca sin licencia Ecuador",
+    "licencia de marca",
+    "ex distribuidor marca",
+    "franquiciado saliente",
+    "tolerancia marcaria",
+    "consentimiento tácito"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-rapida",
+     ".faq-answer",
+     ".callout-warning",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Licencia de marca","Uso no autorizado","Infracción de marca","Consentimiento tácito","Decisión 486 CAN","COESC","SENADI"]
+     "@type": "Legislation",
+     "name": "Decisión 486 de la Comunidad Andina — Art. 155 (Derechos conferidos por el registro)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Licencias de marca, regularización de uso no autorizado, acciones por infracción y defensa marcaria ante el SENADI"
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 238 (Acción por infracción)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 245 (Medidas cautelares)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html",
-      "name": "Uso de marca sin licencia en Ecuador: qué puedes hacer",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Usan tu marca sin permiso: regularizar o perseguir",
-      "description": "Ex distribuidores, franquiciados salientes, ex socios y proveedores que siguen usando tu signo. Cuándo conviene regularizar con una licencia y cuándo perseguir.",
-      "url": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html",
-      "datePublished": "2026-09-20",
-      "dateModified": "2026-09-29",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["uso de marca sin licencia Ecuador","licencia de marca","ex distribuidor marca","franquiciado saliente","tolerancia marcaria","consentimiento tácito"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-rapida",".faq-answer",".callout-warning","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Decisión 486 de la Comunidad Andina — Art. 155 (Derechos conferidos por el registro)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 238 (Acción por infracción)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 245 (Medidas cautelares)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 162 (Licencia de marca)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 157 (Límites al derecho sobre la marca)"},
-        {"@type": "Legislation","name": "Decisión 486 — Art. 243 (Criterios de indemnización)"},
-        {"@type": "Legislation","name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"},
-        {"@type": "Legislation","name": "Código Orgánico General de Procesos (COGEP)"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html#webpage"},
-      "articleSection": ["Marcas","Propiedad Intelectual","Licencias","Infracción"]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 162 (Licencia de marca)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Marcas y Propiedad Intelectual","item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Uso de marca sin licencia","item": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html"}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 157 (Límites al derecho sobre la marca)"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "¿Qué es una licencia de marca?","acceptedAnswer": {"@type": "Answer","text": "Es la autorización del titular para que un tercero use el signo, con alcance definido: productos o servicios cubiertos, territorio, plazo, estándares de calidad y contraprestación (Art. 162 Decisión 486). Hay que inscribirla ante el SENADI, porque sin registro la norma dice que no surte efectos frente a terceros (Art. 162)."}},
-        {"@type": "Question","name": "¿Un ex distribuidor puede seguir usando mi marca?","acceptedAnswer": {"@type": "Answer","text": "Depende de lo pactado. Si el contrato previó el cese del uso al terminar la relación y qué ocurre con el inventario remanente, la respuesta está escrita. Si no se pactó nada, la discusión se traslada a qué alcance tenía la autorización — y ahí cada parte recuerda el acuerdo a su favor. Lo que decide no es quién tiene razón, sino quién llega con la posición mejor construida."}},
-        {"@type": "Question","name": "¿Puedo prohibir que un revendedor mencione mi marca?","acceptedAnswer": {"@type": "Answer","text": "Hay que distinguir. Quien revende producto original y se limita a identificarlo está en una situación distinta de quien se presenta como distribuidor autorizado sin serlo, o usa el signo como propio en su rótulo y publicidad. El límite está en si el uso es informativo o actúa como signo distintivo, y el Art. 157 ampara expresamente el primero. Reclamarle a quien está dentro de ese límite no solo no prospera: te deja expuesto."}},
-        {"@type": "Question","name": "¿Autorizar de palabra tiene algún valor?","acceptedAnswer": {"@type": "Answer","text": "Genera una situación de hecho difícil de administrar. Sin documento no hay alcance, plazo ni obligación de cese, y cuando la relación termina el titular queda discutiendo dónde empezaba y terminaba un permiso que nadie escribió. Se puede reconstruir, pero se reconstruye con prueba, y esa prueba se arma antes de reclamar, no después."}},
-        {"@type": "Question","name": "¿Pierdo el derecho si tolero el uso mucho tiempo?","acceptedAnswer": {"@type": "Answer","text": "No automáticamente, pero la posición se debilita: la tolerancia prolongada le da al otro el argumento del consentimiento tácito. Un requerimiento por escrito, aunque no se persiga de inmediato, corta esa defensa — pero mal redactado o enviado en el momento equivocado hace lo contrario: lo alerta y le da tiempo de prepararse."}},
-        {"@type": "Question","name": "¿Conviene licenciar en vez de perseguir?","acceptedAnswer": {"@type": "Answer","text": "A veces sí. Si el tercero opera correctamente, tiene capacidad de pago y no compite de frente, formalizar una licencia convierte un conflicto en ingreso recurrente y da control sobre cómo se usa el signo. Si el uso confunde al mercado o desplaza al titular, la vía es otra. Elegir mal cuesta en las dos direcciones: perseguir un canal rentable destruye ingreso, y licenciar a quien te está desplazando le da tu permiso por escrito para seguir."}},
-        {"@type": "Question","name": "¿Qué hago si un ex socio sigue usando la marca?","acceptedAnswer": {"@type": "Answer","text": "Lo primero es verificar a nombre de quién está el registro y qué dicen las actas societarias sobre la titularidad del signo. Ese dato define el escenario completo, y es distinto de la discusión sobre quién construyó el negocio. Es también el caso donde más gente actúa primero y verifica después, y ahí es donde el titular termina siendo el demandado."}},
-        {"@type": "Question","name": "¿Necesito registro para actuar?","acceptedAnswer": {"@type": "Answer","text": "Para la vía fuerte, sí. Sin registro quedan caminos apoyados en el uso previo documentado del nombre comercial, más lentos y con carga probatoria mayor. Y el alcance importa: si el uso ajeno cae en clases que el registro no cubre, no hay base sobre la que actuar."}},
-        {"@type": "Question","name": "¿Cómo se inscribe una licencia de marca en el SENADI?","acceptedAnswer": {"@type": "Answer","text": "La licencia debe constar por escrito y se inscribe ante el SENADI conforme al Art. 162 de la Decisión 486. La inscripción es la que la hace oponible frente a terceros. Sin inscripción, la licencia vale entre las partes pero no se puede invocar contra terceros de buena fe."}},
-        {"@type": "Question","name": "¿Qué cláusulas debe tener un contrato de licencia de marca?","acceptedAnswer": {"@type": "Answer","text": "Alcance (productos o servicios cubiertos), territorio, plazo, estándares de calidad que debe mantener el licenciatario, contraprestación, causales de terminación, cese post-contractual y qué ocurre con el inventario remanente. La ausencia de la cláusula de cese es el error más costoso cuando la relación termina."}},
-        {"@type": "Question","name": "¿Puedo prohibir que un ex distribuidor venda el inventario que le quedó?","acceptedAnswer": {"@type": "Answer","text": "Depende de lo pactado. Si el contrato previó un período de agotamiento de inventario, el ex distribuidor puede venderlo bajo esas condiciones. Si no se pactó nada, la posición de cada parte depende de la interpretación del alcance original de la autorización. Conviene regularlo por escrito antes de terminar la relación."}},
-        {"@type": "Question","name": "¿Cuánto cuesta una asesoría por uso de marca sin licencia?","acceptedAnswer": {"@type": "Answer","text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la evaluación del registro, el análisis de la relación previa y la recomendación entre licenciar o perseguir. Se descuenta del servicio completo. Las acciones por infracción tienen un costo desde $400 según complejidad."}}
-      ]
+     "@type": "Legislation",
+     "name": "Decisión 486 — Art. 243 (Criterios de indemnización)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Orgánico de la Economía Social de los Conocimientos (COESC)"
+    },
+    {
+     "@type": "Legislation",
+     "name": "Código Orgánico General de Procesos (COGEP)"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Marcas",
+    "Propiedad Intelectual",
+    "Licencias",
+    "Infracción"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marcas y Propiedad Intelectual",
+     "item": "https://juristam.net/blog/propiedad-intelectual-marcas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Uso de marca sin licencia",
+     "item": "https://juristam.net/blog/uso-marca-sin-licencia-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es una licencia de marca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es la autorización del titular para que un tercero use el signo, con alcance definido: productos o servicios cubiertos, territorio, plazo, estándares de calidad y contraprestación (Art. 162 Decisión 486). Hay que inscribirla ante el SENADI, porque sin registro la norma dice que no surte efectos frente a terceros (Art. 162)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Un ex distribuidor puede seguir usando mi marca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de lo pactado. Si el contrato previó el cese del uso al terminar la relación y qué ocurre con el inventario remanente, la respuesta está escrita. Si no se pactó nada, la discusión se traslada a qué alcance tenía la autorización — y ahí cada parte recuerda el acuerdo a su favor. Lo que decide no es quién tiene razón, sino quién llega con la posición mejor construida."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo prohibir que un revendedor mencione mi marca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hay que distinguir. Quien revende producto original y se limita a identificarlo está en una situación distinta de quien se presenta como distribuidor autorizado sin serlo, o usa el signo como propio en su rótulo y publicidad. El límite está en si el uso es informativo o actúa como signo distintivo, y el Art. 157 ampara expresamente el primero. Reclamarle a quien está dentro de ese límite no solo no prospera: te deja expuesto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Autorizar de palabra tiene algún valor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Genera una situación de hecho difícil de administrar. Sin documento no hay alcance, plazo ni obligación de cese, y cuando la relación termina el titular queda discutiendo dónde empezaba y terminaba un permiso que nadie escribió. Se puede reconstruir, pero se reconstruye con prueba, y esa prueba se arma antes de reclamar, no después."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Pierdo el derecho si tolero el uso mucho tiempo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No automáticamente, pero la posición se debilita: la tolerancia prolongada le da al otro el argumento del consentimiento tácito. Un requerimiento por escrito, aunque no se persiga de inmediato, corta esa defensa — pero mal redactado o enviado en el momento equivocado hace lo contrario: lo alerta y le da tiempo de prepararse."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Conviene licenciar en vez de perseguir?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A veces sí. Si el tercero opera correctamente, tiene capacidad de pago y no compite de frente, formalizar una licencia convierte un conflicto en ingreso recurrente y da control sobre cómo se usa el signo. Si el uso confunde al mercado o desplaza al titular, la vía es otra. Elegir mal cuesta en las dos direcciones: perseguir un canal rentable destruye ingreso, y licenciar a quien te está desplazando le da tu permiso por escrito para seguir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué hago si un ex socio sigue usando la marca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Lo primero es verificar a nombre de quién está el registro y qué dicen las actas societarias sobre la titularidad del signo. Ese dato define el escenario completo, y es distinto de la discusión sobre quién construyó el negocio. Es también el caso donde más gente actúa primero y verifica después, y ahí es donde el titular termina siendo el demandado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Necesito registro para actuar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Para la vía fuerte, sí. Sin registro quedan caminos apoyados en el uso previo documentado del nombre comercial, más lentos y con carga probatoria mayor. Y el alcance importa: si el uso ajeno cae en clases que el registro no cubre, no hay base sobre la que actuar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se inscribe una licencia de marca en el SENADI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La licencia debe constar por escrito y se inscribe ante el SENADI conforme al Art. 162 de la Decisión 486. La inscripción es la que la hace oponible frente a terceros. Sin inscripción, la licencia vale entre las partes pero no se puede invocar contra terceros de buena fe."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué cláusulas debe tener un contrato de licencia de marca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Alcance (productos o servicios cubiertos), territorio, plazo, estándares de calidad que debe mantener el licenciatario, contraprestación, causales de terminación, cese post-contractual y qué ocurre con el inventario remanente. La ausencia de la cláusula de cese es el error más costoso cuando la relación termina."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo prohibir que un ex distribuidor venda el inventario que le quedó?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de lo pactado. Si el contrato previó un período de agotamiento de inventario, el ex distribuidor puede venderlo bajo esas condiciones. Si no se pactó nada, la posición de cada parte depende de la interpretación del alcance original de la autorización. Conviene regularlo por escrito antes de terminar la relación."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta una asesoría por uso de marca sin licencia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La asesoría inicial de $45 (virtual) o $85 (presencial) incluye la evaluación del registro, el análisis de la relación previa y la recomendación entre licenciar o perseguir. Se descuenta del servicio completo. Las acciones por infracción tienen un costo desde $400 según complejidad."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

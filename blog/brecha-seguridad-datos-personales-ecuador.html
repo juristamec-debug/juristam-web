@@ -36,251 +36,266 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Derecho sanitario",
+    "Procedimiento administrativo sancionador",
+    "ARCSA",
+    "ACESS",
+    "Clausura de establecimientos",
+    "Medidas provisionales de protección",
+    "Código Orgánico Administrativo",
+    "Permiso de funcionamiento sanitario"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Protección de Datos Personales y Cumplimiento Normativo",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Defensa en procedimientos sancionatorios de ARCSA, impugnación de sanciones sanitarias, levantamiento de clausura, retención y decomiso de producto, permisos de funcionamiento"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html",
+   "name": "Filtración de datos: a quién avisar primero y en qué plazo",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "El reloj corre desde que supiste, no desde que entendiste. Notificar a tiempo es atenuante; callarse es grave."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Filtración de datos: al titular en 3 días, a la Super en 5",
+   "description": "El reloj corre desde que supiste, no desde que entendiste. Notificar a tiempo es atenuante; callarse es grave.",
+   "url": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html",
+   "datePublished": "2026-10-26T00:00:00-05:00",
+   "dateModified": "2026-10-26T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "sanciones ARCSA",
+    "clausura ARCSA",
+    "impugnar sanción ARCSA",
+    "medidas provisionales de protección",
+    "Código Orgánico Administrativo Art 181",
+    "caducidad potestad sancionadora",
+    "permiso de funcionamiento ARCSA 2026"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Derecho sanitario",
-        "Procedimiento administrativo sancionador",
-        "ARCSA",
-        "ACESS",
-        "Clausura de establecimientos",
-        "Medidas provisionales de protección",
-        "Código Orgánico Administrativo",
-        "Permiso de funcionamiento sanitario"
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 180, 181, 182, 203, 204, 219, 224, 244, 245, 251, 252, 257, 259, 260"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Protección de Datos Personales y Cumplimiento Normativo",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Defensa en procedimientos sancionatorios de ARCSA, impugnación de sanciones sanitarias, levantamiento de clausura, retención y decomiso de producto, permisos de funcionamiento"
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Salud — Arts. 217, 240, 247, 254"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Resolución ARCSA-DE-2023-001-AKRG (Registro Oficial 238, 26-ene-2023) — permiso de funcionamiento sanitario"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html",
-      "name": "Filtración de datos: a quién avisar primero y en qué plazo",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "El reloj corre desde que supiste, no desde que entendiste. Notificar a tiempo es atenuante; callarse es grave."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Filtración de datos: al titular en 3 días, a la Super en 5",
-      "description": "El reloj corre desde que supiste, no desde que entendiste. Notificar a tiempo es atenuante; callarse es grave.",
-      "url": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html",
-      "datePublished": "2026-10-26T00:00:00-05:00",
-      "dateModified": "2026-10-26T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "sanciones ARCSA",
-        "clausura ARCSA",
-        "impugnar sanción ARCSA",
-        "medidas provisionales de protección",
-        "Código Orgánico Administrativo Art 181",
-        "caducidad potestad sancionadora",
-        "permiso de funcionamiento ARCSA 2026"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 180, 181, 182, 203, 204, 219, 224, 244, 245, 251, 252, 257, 259, 260"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Ley Orgánica de Salud — Arts. 217, 240, 247, 254"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución ARCSA-DE-2023-001-AKRG (Registro Oficial 238, 26-ene-2023) — permiso de funcionamiento sanitario"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Resolución ARCSA-ARCSA-2026-0007-R (10-mar-2026) — tasas de permisos de funcionamiento"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Corte Constitucional del Ecuador — sentencias 591-15-EP/20, 2242-18-EP/23, 1050-19-EP/24 y 232-21-EP/25"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Corporativo",
-      "name": "Filtración de datos: a quién avisar primero y en qué plazo"
+     "@type": "Legislation",
+     "name": "Resolución ARCSA-ARCSA-2026-0007-R (10-mar-2026) — tasas de permisos de funcionamiento"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Protección de datos",
-          "item": "https://juristam.net/blog/proteccion-datos-personales-empresas-ecuador.html"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Filtración de datos",
-          "item": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿En cuántos días debo notificar una filtración de datos?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Son tres plazos que corren a la vez. El encargado del tratamiento debe notificar al responsable cuanto antes y a más tardar dentro del término de dos días desde que tuvo conocimiento, según el Art. 43 de la Ley Orgánica de Protección de Datos Personales. El responsable debe notificar al titular sin dilación, dentro del término de tres días desde que tuvo conocimiento del riesgo, conforme al Art. 46. Y debe notificar a la Autoridad de Protección de Datos Personales y a la Agencia de Regulación y Control de las Telecomunicaciones cuanto antes y a más tardar en el término de cinco días desde que tuvo constancia, por el Art. 43. Ver los tres relojes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿A quién aviso primero, a la Superintendencia o a mis clientes?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A los titulares. El plazo hacia el titular es de tres días y el plazo hacia la Autoridad es de cinco, de modo que el orden natural que siguen casi todas las empresas está invertido respecto de lo que manda la ley. Además, el Art. 46 señala que la notificación oportuna al titular y la ejecución oportuna de medidas de respuesta serán consideradas atenuante, mientras que el Art. 68 numerales 7 y 8 califica como infracción grave no notificar a la Autoridad y al titular cuando se afectan derechos fundamentales y libertades individuales."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué cuenta como brecha o vulneración de seguridad?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "La ley define la vulneración de la seguridad de los datos personales como el incidente de seguridad que afecta la confidencialidad, disponibilidad o integridad de los datos personales. El Art. 24 del Reglamento precisa cuándo esa vulneración constituye un riesgo que obliga a notificar, y basta que concurra cualquiera de cuatro causales: que los datos hayan sido destruidos o ya no estén disponibles de forma útil; que hayan sido alterados, corrompidos o dejen de estar completos; que el responsable haya perdido el control o el acceso a ellos; o que el tratamiento no haya sido autorizado o sea ilícito, incluida la divulgación o el acceso por destinatarios no autorizados. Ver si es una brecha notificable."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Perdimos una laptop con datos de clientes. ¿Eso hay que notificarlo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Encaja en la tercera causal del Art. 24 del Reglamento, que se configura cuando el responsable ha perdido el control o el acceso a los datos, o estos ya no obran en su poder. No hace falta un ataque informático: un equipo extraviado, un USB olvidado o un ex empleado que conservó una copia entran en ese supuesto. Si los datos estaban protegidos con medidas que se pueda demostrar que son efectivas, el Art. 46 contempla una excepción para no notificar al titular, pero esa excepción la califica la Autoridad, previa información dentro de los plazos del Art. 43."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Los datos estaban encriptados. ¿Igual tengo que avisar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A la Autoridad, sí. El Art. 46 contempla como excepción para no notificar al titular que el responsable haya adoptado medidas técnicas, organizativas o de cualquier otra índole apropiadas aplicadas a los datos afectados, que se pueda demostrar que son efectivas. Pero el mismo artículo establece que la procedencia de esa excepción deberá ser calificada por la Autoridad de Protección de Datos, una vez informada tan pronto sea posible y dentro de los plazos del Art. 43. El Art. 28 del Reglamento añade que la Autoridad velará por que estas excepciones se usen de manera restringida y justificada. Ver las excepciones."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué tiene que decir la notificación?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 26 del Reglamento fija ocho contenidos: la naturaleza y tipo de vulneración; la identificación de los titulares afectados; el detalle inicial de los sistemas vulnerados; la causa presunta; el volumen y tipos de datos expuestos o comprometidos; las medidas adoptadas y previstas para responder y remediar; la evaluación del riesgo para los derechos y libertades de los titulares; y otros aspectos que determine la Autoridad. El Art. 27 precisa que la notificación del encargado al responsable lleva lo mismo salvo la evaluación del riesgo, y el Art. 28 que la notificación al titular se hace en lenguaje claro y sencillo. Ver el contenido."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Se me pasaron los cinco días. ¿Qué hago?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Notificar igual, motivando la demora. El Art. 43 dispone que si la notificación a la Autoridad no tiene lugar dentro del término de cinco días, deberá ir acompañada de la indicación de los motivos de la dilación. No es una multa automática por llegar tarde, es una carga de motivación. Lo que agrava el cuadro es no notificar: el Art. 68 numerales 7 y 8 califica esa omisión como infracción grave, con multa de entre el 0,7% y el 1% del volumen de negocio del ejercicio anterior."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "La filtración ocurrió en mi proveedor. ¿Quién responde?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Los dos, por obligaciones distintas. El proveedor que trata datos por cuenta suya es encargado del tratamiento y, según el Art. 43 de la Ley, debe notificarle a usted cuanto antes y a más tardar en el término de dos días desde que tuvo conocimiento; no hacerlo o hacerlo con retraso injustificado es infracción grave del encargado por el Art. 70 numeral 9. Usted, como responsable, mantiene sus propios plazos frente al titular y a la Autoridad. Y el Art. 67 numeral 4 califica como infracción leve del responsable haber elegido un encargado que no ofrezca garantías suficientes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Notificar es admitir que cometí una infracción?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. El Art. 25 del Reglamento explica que la finalidad principal de estas notificaciones es que la Autoridad y ARCOTEL lleven un registro estadístico sobre vulneraciones, determinen posibles medidas de seguridad, identifiquen los sectores o instituciones más vulnerables y promuevan la adopción de estándares internacionales y mejores prácticas en la gestión de incidentes. Lo que sí constituye infracción, y grave, es no notificar cuando correspondía. Dicho esto, lo que se declara en la notificación queda en el expediente, y por eso conviene redactarla con cuidado."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué pasa si después me abren un expediente?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 90 del Reglamento dispone que el procedimiento administrativo sancionatorio se sustancia conforme al Código Orgánico Administrativo. De ahí salen los plazos: diez días de término para contestar el acto de inicio, tres días para pedir que la sanción no se ejecute mientras se discute, y diez días para impugnar la resolución. Además, el Art. 87 del Reglamento crea un registro público de responsables y encargados incumplidos, cuyos datos se conservan hasta siete años desde la resolución firme según el Art. 89. El panorama completo de obligaciones y multas está en la guía de protección de datos para empresas."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Corte Constitucional del Ecuador — sentencias 591-15-EP/20, 2242-18-EP/23, 1050-19-EP/24 y 232-21-EP/25"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Corporativo",
+   "name": "Filtración de datos: a quién avisar primero y en qué plazo"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Protección de datos",
+     "item": "https://juristam.net/blog/proteccion-datos-personales-empresas-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Filtración de datos",
+     "item": "https://juristam.net/blog/brecha-seguridad-datos-personales-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿En cuántos días debo notificar una filtración de datos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Son tres plazos que corren a la vez. El encargado del tratamiento debe notificar al responsable cuanto antes y a más tardar dentro del término de dos días desde que tuvo conocimiento, según el Art. 43 de la Ley Orgánica de Protección de Datos Personales. El responsable debe notificar al titular sin dilación, dentro del término de tres días desde que tuvo conocimiento del riesgo, conforme al Art. 46. Y debe notificar a la Autoridad de Protección de Datos Personales y a la Agencia de Regulación y Control de las Telecomunicaciones cuanto antes y a más tardar en el término de cinco días desde que tuvo constancia, por el Art. 43. Ver los tres relojes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿A quién aviso primero, a la Superintendencia o a mis clientes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A los titulares. El plazo hacia el titular es de tres días y el plazo hacia la Autoridad es de cinco, de modo que el orden natural que siguen casi todas las empresas está invertido respecto de lo que manda la ley. Además, el Art. 46 señala que la notificación oportuna al titular y la ejecución oportuna de medidas de respuesta serán consideradas atenuante, mientras que el Art. 68 numerales 7 y 8 califica como infracción grave no notificar a la Autoridad y al titular cuando se afectan derechos fundamentales y libertades individuales."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué cuenta como brecha o vulneración de seguridad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La ley define la vulneración de la seguridad de los datos personales como el incidente de seguridad que afecta la confidencialidad, disponibilidad o integridad de los datos personales. El Art. 24 del Reglamento precisa cuándo esa vulneración constituye un riesgo que obliga a notificar, y basta que concurra cualquiera de cuatro causales: que los datos hayan sido destruidos o ya no estén disponibles de forma útil; que hayan sido alterados, corrompidos o dejen de estar completos; que el responsable haya perdido el control o el acceso a ellos; o que el tratamiento no haya sido autorizado o sea ilícito, incluida la divulgación o el acceso por destinatarios no autorizados. Ver si es una brecha notificable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Perdimos una laptop con datos de clientes. ¿Eso hay que notificarlo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Encaja en la tercera causal del Art. 24 del Reglamento, que se configura cuando el responsable ha perdido el control o el acceso a los datos, o estos ya no obran en su poder. No hace falta un ataque informático: un equipo extraviado, un USB olvidado o un ex empleado que conservó una copia entran en ese supuesto. Si los datos estaban protegidos con medidas que se pueda demostrar que son efectivas, el Art. 46 contempla una excepción para no notificar al titular, pero esa excepción la califica la Autoridad, previa información dentro de los plazos del Art. 43."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Los datos estaban encriptados. ¿Igual tengo que avisar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A la Autoridad, sí. El Art. 46 contempla como excepción para no notificar al titular que el responsable haya adoptado medidas técnicas, organizativas o de cualquier otra índole apropiadas aplicadas a los datos afectados, que se pueda demostrar que son efectivas. Pero el mismo artículo establece que la procedencia de esa excepción deberá ser calificada por la Autoridad de Protección de Datos, una vez informada tan pronto sea posible y dentro de los plazos del Art. 43. El Art. 28 del Reglamento añade que la Autoridad velará por que estas excepciones se usen de manera restringida y justificada. Ver las excepciones."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué tiene que decir la notificación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 26 del Reglamento fija ocho contenidos: la naturaleza y tipo de vulneración; la identificación de los titulares afectados; el detalle inicial de los sistemas vulnerados; la causa presunta; el volumen y tipos de datos expuestos o comprometidos; las medidas adoptadas y previstas para responder y remediar; la evaluación del riesgo para los derechos y libertades de los titulares; y otros aspectos que determine la Autoridad. El Art. 27 precisa que la notificación del encargado al responsable lleva lo mismo salvo la evaluación del riesgo, y el Art. 28 que la notificación al titular se hace en lenguaje claro y sencillo. Ver el contenido."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Se me pasaron los cinco días. ¿Qué hago?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Notificar igual, motivando la demora. El Art. 43 dispone que si la notificación a la Autoridad no tiene lugar dentro del término de cinco días, deberá ir acompañada de la indicación de los motivos de la dilación. No es una multa automática por llegar tarde, es una carga de motivación. Lo que agrava el cuadro es no notificar: el Art. 68 numerales 7 y 8 califica esa omisión como infracción grave, con multa de entre el 0,7% y el 1% del volumen de negocio del ejercicio anterior."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La filtración ocurrió en mi proveedor. ¿Quién responde?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los dos, por obligaciones distintas. El proveedor que trata datos por cuenta suya es encargado del tratamiento y, según el Art. 43 de la Ley, debe notificarle a usted cuanto antes y a más tardar en el término de dos días desde que tuvo conocimiento; no hacerlo o hacerlo con retraso injustificado es infracción grave del encargado por el Art. 70 numeral 9. Usted, como responsable, mantiene sus propios plazos frente al titular y a la Autoridad. Y el Art. 67 numeral 4 califica como infracción leve del responsable haber elegido un encargado que no ofrezca garantías suficientes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Notificar es admitir que cometí una infracción?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. El Art. 25 del Reglamento explica que la finalidad principal de estas notificaciones es que la Autoridad y ARCOTEL lleven un registro estadístico sobre vulneraciones, determinen posibles medidas de seguridad, identifiquen los sectores o instituciones más vulnerables y promuevan la adopción de estándares internacionales y mejores prácticas en la gestión de incidentes. Lo que sí constituye infracción, y grave, es no notificar cuando correspondía. Dicho esto, lo que se declara en la notificación queda en el expediente, y por eso conviene redactarla con cuidado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si después me abren un expediente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 90 del Reglamento dispone que el procedimiento administrativo sancionatorio se sustancia conforme al Código Orgánico Administrativo. De ahí salen los plazos: diez días de término para contestar el acto de inicio, tres días para pedir que la sanción no se ejecute mientras se discute, y diez días para impugnar la resolución. Además, el Art. 87 del Reglamento crea un registro público de responsables y encargados incumplidos, cuyos datos se conservan hasta siete años desde la resolución firme según el Art. 89. El panorama completo de obligaciones y multas está en la guía de protección de datos para empresas."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>

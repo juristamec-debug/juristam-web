@@ -34,259 +34,276 @@
 <meta name="twitter:image" content="https://juristam.net/assets/img/juristam-og-1200.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Clausura municipal de locales",
+    "Ordenanzas municipales sancionadoras",
+    "COOTAD",
+    "Licencia Única Anual de Funcionamiento",
+    "Patente municipal",
+    "Certificado de uso de suelo",
+    "Procedimiento administrativo sancionador",
+    "Código Orgánico Administrativo",
+    "Coactiva municipal"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Defensa frente a clausuras y multas municipales",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Defensa frente a clausuras y multas municipales, revisión de ordenanzas cantonales sancionadoras, impugnación de actos por falta de tipicidad o de competencia, peticiones de suspensión del acto administrativo y defensa en coactivas municipales"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html",
+   "name": "Le clausuró el Municipio: la facultad no está en el COOTAD",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "La palabra clausura aparece una vez, y es para el presupuesto. Si la ordenanza no tipifica, el acto es nulo."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "El COOTAD no le da al Municipio facultad de clausurar",
+   "description": "La palabra clausura aparece una vez, y es para el presupuesto. Si la ordenanza no tipifica, el acto es nulo.",
+   "url": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html",
+   "datePublished": "2026-11-01T00:00:00-05:00",
+   "dateModified": "2026-11-01T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "clausura municipal local Ecuador",
+    "me clausuró el municipio Ecuador",
+    "ordenanza municipal clausura local",
+    "permiso de funcionamiento municipal Ecuador",
+    "COOTAD clausura establecimientos",
+    "patente municipal uso de suelo LUAF",
+    "coactiva municipal Ecuador",
+    "multa municipal impugnar Ecuador"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Clausura municipal de locales",
-        "Ordenanzas municipales sancionadoras",
-        "COOTAD",
-        "Licencia Única Anual de Funcionamiento",
-        "Patente municipal",
-        "Certificado de uso de suelo",
-        "Procedimiento administrativo sancionador",
-        "Código Orgánico Administrativo",
-        "Coactiva municipal"
-      ]
+     "@type": "Legislation",
+     "name": "Código Orgánico de Organización Territorial, Autonomía y Descentralización (COOTAD) — Arts. 7, 54 letras g), m) y o), 263, 340 y 350 a 353 (derogados)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Defensa frente a clausuras y multas municipales",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Defensa frente a clausuras y multas municipales, revisión de ordenanzas cantonales sancionadoras, impugnación de actos por falta de tipicidad o de competencia, peticiones de suspensión del acto administrativo y defensa en coactivas municipales"
+     "@type": "Legislation",
+     "name": "Constitución de la República del Ecuador — Art. 76 numeral 3 y numeral 7 letras a) y l)"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
+     "@type": "Legislation",
+     "name": "Código Orgánico Administrativo — Arts. 65, 105, 108, 224, 229, 230, 244, 245, 246, 248, 253, 261, 271 y 281"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html",
-      "name": "Le clausuró el Municipio: la facultad no está en el COOTAD",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "La palabra clausura aparece una vez, y es para el presupuesto. Si la ordenanza no tipifica, el acto es nulo."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "El COOTAD no le da al Municipio facultad de clausurar",
-      "description": "La palabra clausura aparece una vez, y es para el presupuesto. Si la ordenanza no tipifica, el acto es nulo.",
-      "url": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html",
-      "datePublished": "2026-11-01T00:00:00-05:00",
-      "dateModified": "2026-11-01T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": [
-        "clausura municipal local Ecuador",
-        "me clausuró el municipio Ecuador",
-        "ordenanza municipal clausura local",
-        "permiso de funcionamiento municipal Ecuador",
-        "COOTAD clausura establecimientos",
-        "patente municipal uso de suelo LUAF",
-        "coactiva municipal Ecuador",
-        "multa municipal impugnar Ecuador"
-      ],
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico de Organización Territorial, Autonomía y Descentralización (COOTAD) — Arts. 7, 54 letras g), m) y o), 263, 340 y 350 a 353 (derogados)"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Constitución de la República del Ecuador — Art. 76 numeral 3 y numeral 7 letras a) y l)"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Código Orgánico Administrativo — Arts. 65, 105, 108, 224, 229, 230, 244, 245, 246, 248, 253, 261, 271 y 281"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Ley de Turismo — Art. 10 letra e)"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Reglamento Turístico de Alimentos y Bebidas — Art. 12"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Ley Orgánica de Transparencia y Acceso a la Información Pública — Art. 7"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Administrativo",
-      "name": "Le clausuró el Municipio: la facultad no está en el COOTAD"
+     "@type": "Legislation",
+     "name": "Ley de Turismo — Art. 10 letra e)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Derecho Administrativo",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Clausura municipal",
-          "item": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html"
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Reglamento Turístico de Alimentos y Bebidas — Art. 12"
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿El Municipio puede clausurarme el local?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Puede, pero no con la base que suele citar. El COOTAD no contiene ninguna facultad de clausurar establecimientos: la palabra «clausura» aparece en ese código una sola vez, en el Art. 263, referida al cierre del presupuesto anual. Su Art. 54 letras g), m) y o) atribuye al municipio regular y controlar la actividad turística cantonal, el uso del espacio público y las construcciones, no sancionar. Y la única facultad sancionadora que el COOTAD menciona está en el Art. 340, pertenece a la máxima autoridad financiera y se deriva de la gestión tributaria. La potestad de clausurar llega por el Art. 7, que reconoce al concejo la capacidad de dictar ordenanzas, y por tanto tiene que estar en la ordenanza de su cantón."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "El acto solo cita el COOTAD. ¿Eso sirve?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Es el vicio más frecuente de esta materia. El Art. 248 numeral 3 del Código Orgánico Administrativo exige que al presunto responsable se le notifiquen los hechos imputados, las infracciones que esos hechos puedan constituir, las sanciones posibles, la identidad del instructor, la autoridad competente para imponer la sanción y la norma que atribuye tal competencia. Si el acto cita el COOTAD, la Constitución o «la normativa vigente» sin identificar la ordenanza y el artículo que crean la infracción y la sanción, falta la norma que habilita lo que se está haciendo, y eso se alega por el Art. 105 del mismo código."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Dónde encuentro la ordenanza de mi cantón?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En la gaceta oficial del municipio y en su portal de transparencia, que el Art. 7 de la Ley Orgánica de Transparencia y Acceso a la Información Pública obliga a mantener actualizado con la normativa vigente de la institución. Si no está publicada, eso es por sí mismo un argumento: una norma sancionadora que no se publicó no puede oponerse al administrado. Y conviene pedirla por escrito al municipio, porque la respuesta —o su ausencia— queda en el expediente."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuánto tiempo tengo para defenderme de una clausura municipal?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende de la ordenanza de su cantón, y cualquiera que le dé un número sin haberla leído está inventando. Lo que sí es nacional son los plazos del Código Orgánico Administrativo, que se aplica a todo procedimiento administrativo: tres días desde la notificación para pedir la suspensión de la ejecución por el Art. 229, diez días para la apelación por el Art. 224, un mes para que la resuelvan por el Art. 230, y diez días de pago voluntario antes de la coactiva por el Art. 271. El plazo de tres días es el que vence primero y el único que puede devolverle la operación mientras se discute."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Tengo la LUAF y me exigen otro permiso de funcionamiento. ¿Es correcto?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 10 letra e) de la Ley de Turismo dispone que la Licencia Única Anual de Funcionamiento permite al establecimiento no tener que sujetarse a la obtención de otro tipo de licencias de funcionamiento, salvo las licencias ambientales que por disposición de la ley de la materia deban ser solicitadas y emitidas. Es una exención contenida en una ley, y es el argumento más fuerte que tiene un establecimiento turístico frente al municipio. No lo exime, en cambio, del certificado de uso de suelo ni de la patente municipal, que no son licencias de funcionamiento."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Me pidieron requisitos que no están en ninguna parte. ¿Puedo negarme?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Conviene revisarlo con la norma en la mano. El Art. 12 del Reglamento Turístico de Alimentos y Bebidas establece que los requisitos de la Licencia Única Anual de Funcionamiento, además del registro de turismo y del certificado de estar al día en las contribuciones, son los que cada gobierno autónomo descentralizado considere, y precisa que eso «deberá ser realizado mediante ordenanza». Un requisito exigido por circular, por instructivo, por formulario o por práctica de ventanilla no cumple esa condición. Lo que corresponde es pedir por escrito el fundamento normativo del requisito."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Qué diferencia hay entre patente, uso de suelo y LUAF?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Son tres cosas con tres regímenes. La patente municipal es un tributo por el ejercicio de actividad económica, y los problemas de patente se discuten por la vía tributaria y la reclamación administrativa, no por el procedimiento sancionador. El certificado de uso de suelo determina si en esa dirección puede funcionar esa actividad según el plan de uso y gestión de suelo del cantón, y un problema de uso de suelo no se arregla pagando: la discusión es de zonificación. La Licencia Única Anual de Funcionamiento es la licencia turística que el municipio emite y que activa la exención del Art. 10 letra e) de la Ley de Turismo. Que le falte uno no significa que le falten todos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "El mismo funcionario me inspeccionó, me notificó y me sancionó. ¿Eso es válido?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "El Art. 248 numeral 1 del Código Orgánico Administrativo exige que en los procedimientos sancionadores se disponga la debida separación entre la función instructora y la sancionadora, y que esa última corresponda a servidores públicos distintos. Es una garantía del procedimiento, no una recomendación de buena práctica, y no admite excusa de tamaño de la institución. Es un vicio que se alega sin discutir un solo hecho, y encaja además en la segunda circunstancia del Art. 229 para pedir la suspensión de la ejecución, porque se funda en una causal de nulidad."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿La multa municipal puede cobrarse con coactiva?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, pero no con las normas que muchos actos todavía citan. Los Arts. 350 a 353 del COOTAD, que regulaban la coactiva municipal, el procedimiento, el título de crédito y las excepciones, fueron derogados por la Disposición Derogatoria Séptima de la ley publicada en el Segundo Suplemento del Registro Oficial 31 de 7 de julio de 2017, que es el Código Orgánico Administrativo. Hoy rige el COA: su Art. 271 obliga a requerir el pago voluntario dentro de diez días desde la notificación antes de proceder con la ejecución coactiva, y para obligaciones originadas en instrumentos distintos de una resolución exige notificar el requerimiento junto con una copia certificada de la fuente o título. Y el Art. 281 faculta al ejecutor a dictar medidas cautelares."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Ya corregí lo que me observaron. ¿Eso me ayuda?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ayuda si queda acreditado. El Art. 253 del Código Orgánico Administrativo dispone que si el inculpado corrige su conducta y acredita ese hecho en el expediente, puede obtener las reducciones o exenciones previstas en el ordenamiento jurídico, y que el cumplimiento voluntario en cualquier momento anterior a la resolución implica la terminación del procedimiento. Lo que cuenta es el documento ingresado con sus respaldos, no la obra hecha en el local: para el expediente, corregir sin acreditar equivale a no haber corregido."
-          }
-        }
-      ]
+     "@type": "Legislation",
+     "name": "Ley Orgánica de Transparencia y Acceso a la Información Pública — Art. 7"
     }
-  ]
-}</script>
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Administrativo",
+   "name": "Le clausuró el Municipio: la facultad no está en el COOTAD"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Administrativo",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Clausura municipal",
+     "item": "https://juristam.net/blog/clausura-municipal-local-ordenanza-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿El Municipio puede clausurarme el local?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Puede, pero no con la base que suele citar. El COOTAD no contiene ninguna facultad de clausurar establecimientos: la palabra «clausura» aparece en ese código una sola vez, en el Art. 263, referida al cierre del presupuesto anual. Su Art. 54 letras g), m) y o) atribuye al municipio regular y controlar la actividad turística cantonal, el uso del espacio público y las construcciones, no sancionar. Y la única facultad sancionadora que el COOTAD menciona está en el Art. 340, pertenece a la máxima autoridad financiera y se deriva de la gestión tributaria. La potestad de clausurar llega por el Art. 7, que reconoce al concejo la capacidad de dictar ordenanzas, y por tanto tiene que estar en la ordenanza de su cantón."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "El acto solo cita el COOTAD. ¿Eso sirve?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es el vicio más frecuente de esta materia. El Art. 248 numeral 3 del Código Orgánico Administrativo exige que al presunto responsable se le notifiquen los hechos imputados, las infracciones que esos hechos puedan constituir, las sanciones posibles, la identidad del instructor, la autoridad competente para imponer la sanción y la norma que atribuye tal competencia. Si el acto cita el COOTAD, la Constitución o «la normativa vigente» sin identificar la ordenanza y el artículo que crean la infracción y la sanción, falta la norma que habilita lo que se está haciendo, y eso se alega por el Art. 105 del mismo código."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Dónde encuentro la ordenanza de mi cantón?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En la gaceta oficial del municipio y en su portal de transparencia, que el Art. 7 de la Ley Orgánica de Transparencia y Acceso a la Información Pública obliga a mantener actualizado con la normativa vigente de la institución. Si no está publicada, eso es por sí mismo un argumento: una norma sancionadora que no se publicó no puede oponerse al administrado. Y conviene pedirla por escrito al municipio, porque la respuesta —o su ausencia— queda en el expediente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tiempo tengo para defenderme de una clausura municipal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de la ordenanza de su cantón, y cualquiera que le dé un número sin haberla leído está inventando. Lo que sí es nacional son los plazos del Código Orgánico Administrativo, que se aplica a todo procedimiento administrativo: tres días desde la notificación para pedir la suspensión de la ejecución por el Art. 229, diez días para la apelación por el Art. 224, un mes para que la resuelvan por el Art. 230, y diez días de pago voluntario antes de la coactiva por el Art. 271. El plazo de tres días es el que vence primero y el único que puede devolverle la operación mientras se discute."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Tengo la LUAF y me exigen otro permiso de funcionamiento. ¿Es correcto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 10 letra e) de la Ley de Turismo dispone que la Licencia Única Anual de Funcionamiento permite al establecimiento no tener que sujetarse a la obtención de otro tipo de licencias de funcionamiento, salvo las licencias ambientales que por disposición de la ley de la materia deban ser solicitadas y emitidas. Es una exención contenida en una ley, y es el argumento más fuerte que tiene un establecimiento turístico frente al municipio. No lo exime, en cambio, del certificado de uso de suelo ni de la patente municipal, que no son licencias de funcionamiento."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Me pidieron requisitos que no están en ninguna parte. ¿Puedo negarme?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Conviene revisarlo con la norma en la mano. El Art. 12 del Reglamento Turístico de Alimentos y Bebidas establece que los requisitos de la Licencia Única Anual de Funcionamiento, además del registro de turismo y del certificado de estar al día en las contribuciones, son los que cada gobierno autónomo descentralizado considere, y precisa que eso «deberá ser realizado mediante ordenanza». Un requisito exigido por circular, por instructivo, por formulario o por práctica de ventanilla no cumple esa condición. Lo que corresponde es pedir por escrito el fundamento normativo del requisito."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué diferencia hay entre patente, uso de suelo y LUAF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Son tres cosas con tres regímenes. La patente municipal es un tributo por el ejercicio de actividad económica, y los problemas de patente se discuten por la vía tributaria y la reclamación administrativa, no por el procedimiento sancionador. El certificado de uso de suelo determina si en esa dirección puede funcionar esa actividad según el plan de uso y gestión de suelo del cantón, y un problema de uso de suelo no se arregla pagando: la discusión es de zonificación. La Licencia Única Anual de Funcionamiento es la licencia turística que el municipio emite y que activa la exención del Art. 10 letra e) de la Ley de Turismo. Que le falte uno no significa que le falten todos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "El mismo funcionario me inspeccionó, me notificó y me sancionó. ¿Eso es válido?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 248 numeral 1 del Código Orgánico Administrativo exige que en los procedimientos sancionadores se disponga la debida separación entre la función instructora y la sancionadora, y que esa última corresponda a servidores públicos distintos. Es una garantía del procedimiento, no una recomendación de buena práctica, y no admite excusa de tamaño de la institución. Es un vicio que se alega sin discutir un solo hecho, y encaja además en la segunda circunstancia del Art. 229 para pedir la suspensión de la ejecución, porque se funda en una causal de nulidad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La multa municipal puede cobrarse con coactiva?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, pero no con las normas que muchos actos todavía citan. Los Arts. 350 a 353 del COOTAD, que regulaban la coactiva municipal, el procedimiento, el título de crédito y las excepciones, fueron derogados por la Disposición Derogatoria Séptima de la ley publicada en el Segundo Suplemento del Registro Oficial 31 de 7 de julio de 2017, que es el Código Orgánico Administrativo. Hoy rige el COA: su Art. 271 obliga a requerir el pago voluntario dentro de diez días desde la notificación antes de proceder con la ejecución coactiva, y para obligaciones originadas en instrumentos distintos de una resolución exige notificar el requerimiento junto con una copia certificada de la fuente o título. Y el Art. 281 faculta al ejecutor a dictar medidas cautelares."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ya corregí lo que me observaron. ¿Eso me ayuda?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ayuda si queda acreditado. El Art. 253 del Código Orgánico Administrativo dispone que si el inculpado corrige su conducta y acredita ese hecho en el expediente, puede obtener las reducciones o exenciones previstas en el ordenamiento jurídico, y que el cumplimiento voluntario en cualquier momento anterior a la resolución implica la terminación del procedimiento. Lo que cuenta es el documento ingresado con sus respaldos, no la obra hecha en el local: para el expediente, corregir sin acreditar equivale a no haber corregido."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 <style>
 :root{--primary:#9a6aff;--primary-dark:#7c3aed;--primary-light:#efe8ff;--primary-deep:#1e0a4e;--text:#1a1a2e;--text-secondary:#4a4a6a;--white:#fff;--danger:#dc2626;--danger-light:#fef2f2;--warning:#d97706;--warning-light:#fffbeb;--success:#059669;--success-light:#ecfdf5;--gray-light:#f9f9fb;--border:#e8e8f0;--gold:#c9a96e;}

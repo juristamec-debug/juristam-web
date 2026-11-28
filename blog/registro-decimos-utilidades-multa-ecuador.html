@@ -34,239 +34,256 @@
 <meta name="twitter:image" content="https://juristam.net/assets/img/juristam-og-1200.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Inspección del Ministerio del Trabajo",
+    "Facultad sancionadora del Ministerio del Trabajo",
+    "Justificación documental en el término de diez días",
+    "Graduación de multas por número de trabajadores",
+    "Sanciones especiales por registro de contratos y actas de finiquito",
+    "Registro del reglamento interno de trabajo",
+    "Reincidencia y duplo de la multa",
+    "Coactiva de multas laborales"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Registro de décimos y utilidades: multas y defensa",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Asesoría y patrocinio al empleador en procesos de inspección del Ministerio del Trabajo: justificación documental dentro del término, audiencia ante el inspector, cálculo y reducción de la multa, impugnación de la resolución sancionatoria y defensa en coactiva."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html",
+   "name": "Décimos y utilidades: pagar no es lo mismo que registrar",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC",
+   "description": "La ventana depende del noveno dígito de su RUC. Por eso hay multas a quienes pagaron a tiempo."
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Pagar el décimo no es registrarlo: $200 por formulario",
+   "description": "La ventana depende del noveno dígito de su RUC. Por eso hay multas a quienes pagaron a tiempo.",
+   "url": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html",
+   "datePublished": "2026-11-06T00:00:00-05:00",
+   "dateModified": "2026-11-06T00:00:00-05:00",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": "registro de décimos y utilidades Ecuador, cronograma noveno dígito RUC décimo tercero, cuándo registrar el décimo cuarto, multa por no registrar formulario de utilidades, reparto del 15% de utilidades, utilidades de extrabajadores, cargas familiares utilidades, MDT-2023-140",
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".resp-directa",
+     ".faq-answer",
+     ".respuesta-rapida",
+     ".callout-danger",
+     "h2",
+     "h3"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Guayaquil",
-        "addressCountry": "EC"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+593994859814",
-        "email": "legal@juristam.net",
-        "contactType": "legal services",
-        "areaServed": "EC",
-        "availableLanguage": "Spanish"
-      },
-      "knowsAbout": [
-        "Inspección del Ministerio del Trabajo",
-        "Facultad sancionadora del Ministerio del Trabajo",
-        "Justificación documental en el término de diez días",
-        "Graduación de multas por número de trabajadores",
-        "Sanciones especiales por registro de contratos y actas de finiquito",
-        "Registro del reglamento interno de trabajo",
-        "Reincidencia y duplo de la multa",
-        "Coactiva de multas laborales"
-      ]
+     "@type": "Legislation",
+     "name": "Ley General de Seguros, Libro III del Código Orgánico Monetario y Financiero — Arts. 25, 26 y 42"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Registro de décimos y utilidades: multas y defensa",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Asesoría y patrocinio al empleador en procesos de inspección del Ministerio del Trabajo: justificación documental dentro del término, audiencia ante el inspector, cálculo y reducción de la multa, impugnación de la resolución sancionatoria y defensa en coactiva."
+     "@type": "Legislation",
+     "name": "Reglamento de Reclamos y Recursos en Materia de Seguros, Registro Oficial 299 de 6 de agosto de 2018 — Arts. 2, 4, 5, 6, 7, 8, 9, 10 y 11 y Disposición Primera"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html",
-      "name": "Décimos y utilidades: pagar no es lo mismo que registrar",
-      "isPartOf": {
-        "@id": "https://juristam.net/#website"
-      },
-      "inLanguage": "es-EC",
-      "description": "La ventana depende del noveno dígito de su RUC. Por eso hay multas a quienes pagaron a tiempo."
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Pagar el décimo no es registrarlo: $200 por formulario",
-      "description": "La ventana depende del noveno dígito de su RUC. Por eso hay multas a quienes pagaron a tiempo.",
-      "url": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html",
-      "datePublished": "2026-11-06T00:00:00-05:00",
-      "dateModified": "2026-11-06T00:00:00-05:00",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {
-        "@id": "https://juristam.net/#organization"
-      },
-      "keywords": "registro de décimos y utilidades Ecuador, cronograma noveno dígito RUC décimo tercero, cuándo registrar el décimo cuarto, multa por no registrar formulario de utilidades, reparto del 15% de utilidades, utilidades de extrabajadores, cargas familiares utilidades, MDT-2023-140",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".resp-directa",
-          ".faq-answer",
-          ".respuesta-rapida",
-          ".callout-danger",
-          "h2",
-          "h3"
-        ]
-      },
-      "citation": [
-        {
-          "@type": "Legislation",
-          "name": "Ley General de Seguros, Libro III del Código Orgánico Monetario y Financiero — Arts. 25, 26 y 42"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Reglamento de Reclamos y Recursos en Materia de Seguros, Registro Oficial 299 de 6 de agosto de 2018 — Arts. 2, 4, 5, 6, 7, 8, 9, 10 y 11 y Disposición Primera"
-        },
-        {
-          "@type": "Legislation",
-          "name": "Código de Comercio, Suplemento del Registro Oficial 497 de 29 de mayo de 2019 — Libro VI, El contrato de seguro, Arts. 690 y 729"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@id": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html#webpage"
-      },
-      "articleSection": "Derecho Laboral",
-      "name": "Glosa del IESS: el monto no se negocia, el cálculo se revisa",
-      "wordCount": 4715
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Inicio",
-          "item": "https://juristam.net/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Guías",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Derecho Laboral",
-          "item": "https://juristam.net/blog/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Registro de décimos y utilidades: multas y cronograma",
-          "item": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html"
-        }
-      ],
-      "@id": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html#breadcrumb"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Pagué los décimos a tiempo. ¿Por qué me multan?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Porque pagar y registrar son dos obligaciones distintas. El pago se hace al trabajador; el registro del pago se hace en la plataforma del Ministerio del Trabajo, en una ventana propia que depende del noveno dígito de su RUC o cédula. No registrar el formulario se sanciona con USD 200, y registrarlo tarde con USD 100, aunque el pago al trabajador haya sido puntual."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cuándo tengo que registrar el décimo tercero?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende del noveno dígito. Si va del 1 al 5, la ventana es del 5 de enero al 5 de febrero. Si va del 6 al 0, del 6 de febrero al 6 de marzo. El pago, en cambio, es hasta el 24 de diciembre para todos. Y es una ventana, no una fecha tope: antes de la apertura no se puede registrar y después del cierre ya está tarde."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Y el décimo cuarto?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Depende de la región y del noveno dígito. En Costa e Insular el pago es hasta el 15 de marzo, y el registro va del 20 de marzo al 20 de abril para los dígitos 1 al 5, o del 21 de abril al 21 de mayo para los dígitos 6 al 0. En Sierra y Amazonía el pago es hasta el 15 de agosto, y el registro del 20 de agosto al 20 de septiembre, o del 21 de septiembre al 21 de octubre. Si tiene personal en las dos regiones, maneja dos calendarios para el mismo beneficio."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿De cuánto es la multa por formulario?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "USD 200 por cada formulario no registrado y USD 100 por cada registro tardío. Como son hasta cuatro registros al año —décimo tercero, décimo cuarto y utilidades— un ejercicio sin registrar acumula varias infracciones de doscientos. Y las multas acumuladas a un mismo empleador no pueden sobrepasar en conjunto veinte salarios básicos unificados, de modo que ese tope conviene calcularlo antes de discutir cada formulario."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Se me pasó la ventana. ¿Registro igual o ya no?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Registre igual, y cuanto antes. No borra el incumplimiento anterior, pero cambia la calificación de no registro a registro tardío, y eso es la mitad de la multa: de USD 200 a USD 100 por formulario. Además el reglamento es expreso en que el pago de la multa no exime del cumplimiento de la obligación, de modo que el registro hay que hacerlo de todas formas."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿El décimo tercero se paga en diciembre o mensualmente?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Mensualmente, por regla. El Código del Trabajo dispone que los trabajadores tienen derecho a que sus empleadores les paguen mensualmente la parte proporcional a la doceava parte de las remuneraciones, y que «a pedido escrito» del trabajador ese valor podrá recibirse de forma acumulada hasta el 24 de diciembre. La acumulación es la excepción y necesita solicitud escrita, que según el reglamento se presenta durante los primeros quince días de enero, o hasta quince días después del inicio de labores en vinculaciones nuevas."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Quién está obligado a pagar utilidades?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Los empleadores, personas naturales o jurídicas, obligados a llevar contabilidad, incluidas las sociedades de hecho, sucesiones indivisas, sociedades y patrimonios autónomos. Con una excepción expresa: los obligados a llevar contabilidad que realicen actividades económicas sin fines de lucro no están obligados al pago ni al registro de utilidades. No basta con llevar contabilidad: hace falta fin de lucro."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Un trabajador salió en septiembre. ¿Le debo utilidades?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, por la parte proporcional a los días que laboró. El reparto se hace entre los trabajadores y extrabajadores del ejercicio fiscal correspondiente, no entre quienes están en la nómina el día del pago. El acta de finiquito cierra la relación laboral; no extingue el derecho a las utilidades del ejercicio. Es el olvido que más reclamos individuales genera, y la diferencia se calcula con la declaración del Impuesto a la Renta en la mano."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Cómo se reparte el 15% de utilidades?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "En dos partes. El 10% se divide entre todos los trabajadores y extrabajadores del ejercicio en proporción a los días laborados por cada uno sobre el total de días laborados por todos, y el Código precisa que se divide sin consideración a las remuneraciones recibidas. El 5% restante se divide en proporción a las cargas familiares mediante la fórmula del reglamento: el cinco por ciento por el Factor A, dividido para el Factor B, donde el Factor A es el tiempo laborado en días multiplicado por el número de cargas acreditadas, y el Factor B es la suma del Factor A de todas las personas. Las cargas se acreditan hasta el 31 de marzo: lo que no se acredita hasta esa fecha no entra en la fórmula."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Tengo una trabajadora doméstica. ¿Aplica el cronograma?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Los derechos y las fechas de pago son los mismos que para cualquier trabajador: el reglamento dispone que los empleadores del servicio doméstico tienen los mismos derechos, por lo que las reglas de cálculo y fecha de pago serán las mismas. Pero el registro funciona distinto: se hace en el módulo respectivo del sistema, «el cual será impreso y contará con las firmas del empleador y del trabajador como evidencia del pago efectuado», y la norma añade que por la naturaleza de las actividades el registro no está sujeto al cronograma. Guarde esa impresión firmada: en la práctica es la única prueba del pago que va a tener."
-          }
-        }
-      ],
-      "@id": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html#faq"
+     "@type": "Legislation",
+     "name": "Código de Comercio, Suplemento del Registro Oficial 497 de 29 de mayo de 2019 — Libro VI, El contrato de seguro, Arts. 690 y 729"
     }
-  ]
-}</script>
+   ],
+   "mainEntityOfPage": {
+    "@id": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html#webpage"
+   },
+   "articleSection": "Derecho Laboral",
+   "name": "Glosa del IESS: el monto no se negocia, el cálculo se revisa",
+   "wordCount": 4715
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guías",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Laboral",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Registro de décimos y utilidades: multas y cronograma",
+     "item": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html"
+    }
+   ],
+   "@id": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html#breadcrumb"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Pagué los décimos a tiempo. ¿Por qué me multan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Porque pagar y registrar son dos obligaciones distintas. El pago se hace al trabajador; el registro del pago se hace en la plataforma del Ministerio del Trabajo, en una ventana propia que depende del noveno dígito de su RUC o cédula. No registrar el formulario se sanciona con USD 200, y registrarlo tarde con USD 100, aunque el pago al trabajador haya sido puntual."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuándo tengo que registrar el décimo tercero?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende del noveno dígito. Si va del 1 al 5, la ventana es del 5 de enero al 5 de febrero. Si va del 6 al 0, del 6 de febrero al 6 de marzo. El pago, en cambio, es hasta el 24 de diciembre para todos. Y es una ventana, no una fecha tope: antes de la apertura no se puede registrar y después del cierre ya está tarde."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Y el décimo cuarto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de la región y del noveno dígito. En Costa e Insular el pago es hasta el 15 de marzo, y el registro va del 20 de marzo al 20 de abril para los dígitos 1 al 5, o del 21 de abril al 21 de mayo para los dígitos 6 al 0. En Sierra y Amazonía el pago es hasta el 15 de agosto, y el registro del 20 de agosto al 20 de septiembre, o del 21 de septiembre al 21 de octubre. Si tiene personal en las dos regiones, maneja dos calendarios para el mismo beneficio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿De cuánto es la multa por formulario?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "USD 200 por cada formulario no registrado y USD 100 por cada registro tardío. Como son hasta cuatro registros al año —décimo tercero, décimo cuarto y utilidades— un ejercicio sin registrar acumula varias infracciones de doscientos. Y las multas acumuladas a un mismo empleador no pueden sobrepasar en conjunto veinte salarios básicos unificados, de modo que ese tope conviene calcularlo antes de discutir cada formulario."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Se me pasó la ventana. ¿Registro igual o ya no?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Registre igual, y cuanto antes. No borra el incumplimiento anterior, pero cambia la calificación de no registro a registro tardío, y eso es la mitad de la multa: de USD 200 a USD 100 por formulario. Además el reglamento es expreso en que el pago de la multa no exime del cumplimiento de la obligación, de modo que el registro hay que hacerlo de todas formas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El décimo tercero se paga en diciembre o mensualmente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mensualmente, por regla. El Código del Trabajo dispone que los trabajadores tienen derecho a que sus empleadores les paguen mensualmente la parte proporcional a la doceava parte de las remuneraciones, y que «a pedido escrito» del trabajador ese valor podrá recibirse de forma acumulada hasta el 24 de diciembre. La acumulación es la excepción y necesita solicitud escrita, que según el reglamento se presenta durante los primeros quince días de enero, o hasta quince días después del inicio de labores en vinculaciones nuevas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Quién está obligado a pagar utilidades?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los empleadores, personas naturales o jurídicas, obligados a llevar contabilidad, incluidas las sociedades de hecho, sucesiones indivisas, sociedades y patrimonios autónomos. Con una excepción expresa: los obligados a llevar contabilidad que realicen actividades económicas sin fines de lucro no están obligados al pago ni al registro de utilidades. No basta con llevar contabilidad: hace falta fin de lucro."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Un trabajador salió en septiembre. ¿Le debo utilidades?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, por la parte proporcional a los días que laboró. El reparto se hace entre los trabajadores y extrabajadores del ejercicio fiscal correspondiente, no entre quienes están en la nómina el día del pago. El acta de finiquito cierra la relación laboral; no extingue el derecho a las utilidades del ejercicio. Es el olvido que más reclamos individuales genera, y la diferencia se calcula con la declaración del Impuesto a la Renta en la mano."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se reparte el 15% de utilidades?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En dos partes. El 10% se divide entre todos los trabajadores y extrabajadores del ejercicio en proporción a los días laborados por cada uno sobre el total de días laborados por todos, y el Código precisa que se divide sin consideración a las remuneraciones recibidas. El 5% restante se divide en proporción a las cargas familiares mediante la fórmula del reglamento: el cinco por ciento por el Factor A, dividido para el Factor B, donde el Factor A es el tiempo laborado en días multiplicado por el número de cargas acreditadas, y el Factor B es la suma del Factor A de todas las personas. Las cargas se acreditan hasta el 31 de marzo: lo que no se acredita hasta esa fecha no entra en la fórmula."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Tengo una trabajadora doméstica. ¿Aplica el cronograma?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los derechos y las fechas de pago son los mismos que para cualquier trabajador: el reglamento dispone que los empleadores del servicio doméstico tienen los mismos derechos, por lo que las reglas de cálculo y fecha de pago serán las mismas. Pero el registro funciona distinto: se hace en el módulo respectivo del sistema, «el cual será impreso y contará con las firmas del empleador y del trabajador como evidencia del pago efectuado», y la norma añade que por la naturaleza de las actividades el registro no está sujeto al cronograma. Guarde esa impresión firmada: en la práctica es la única prueba del pago que va a tener."
+     }
+    }
+   ],
+   "@id": "https://juristam.net/blog/registro-decimos-utilidades-multa-ecuador.html#faq"
+  }
+ ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 <style>
 :root{--primary:#9a6aff;--primary-dark:#7c3aed;--primary-light:#efe8ff;--primary-deep:#1e0a4e;--text:#1a1a2e;--text-secondary:#4a4a6a;--white:#fff;--danger:#dc2626;--danger-light:#fef2f2;--warning:#d97706;--warning-light:#fffbeb;--success:#059669;--success-light:#ecfdf5;--gray-light:#f9f9fb;--border:#e8e8f0;--gold:#c9a96e;}

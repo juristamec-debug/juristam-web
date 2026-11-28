@@ -36,98 +36,288 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://juristam.net/#organization",
+   "name": "Juristam",
+   "url": "https://juristam.net",
+   "logo": "https://juristam.net/assets/img/juristam-logo.png",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Guayaquil",
+    "addressCountry": "EC"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+593994859814",
+    "email": "legal@juristam.net",
+    "contactType": "legal services",
+    "areaServed": "EC",
+    "availableLanguage": "Spanish"
+   },
+   "knowsAbout": [
+    "Seguro de responsabilidad civil médica",
+    "Póliza claims-made",
+    "Exclusiones de cobertura",
+    "Defensa penal médica",
+    "Reclamación de seguros",
+    "Derecho médico"
+   ],
+   "sameAs": [
+    "https://www.facebook.com/people/Juristam/61555737811658/",
+    "https://www.instagram.com/juristam.ec/",
+    "https://x.com/Juristam_ec"
+   ]
+  },
+  {
+   "@type": "LegalService",
+   "@id": "https://juristam.net/#legalservice",
+   "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
+   "url": "https://juristam.net",
+   "email": "legal@juristam.net",
+   "telephone": "+593994859814",
+   "provider": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "areaServed": "Ecuador",
+   "priceRange": "$45 - $85",
+   "serviceType": "Revisión de pólizas de RC médica, coordinación de defensa con aseguradoras, reclamos de cobertura y análisis de exposición patrimonial sin seguro"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://juristam.net/#website",
+   "url": "https://juristam.net",
+   "name": "Juristam",
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html#webpage",
+   "url": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html",
+   "name": "Seguro de responsabilidad civil médica en Ecuador: qué cubre y qué no",
+   "isPartOf": {
+    "@id": "https://juristam.net/#website"
+   },
+   "inLanguage": "es-EC"
+  },
+  {
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://juristam.net/assets/img/juristam-og-1200.png",
+    "width": 1200,
+    "height": 630
+   },
+   "@type": "Article",
+   "@id": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html#article",
+   "inLanguage": "es-EC",
+   "headline": "Seguro de responsabilidad civil médica: qué cubre y qué no",
+   "description": "Qué cubre una póliza de RC médica, qué exclusiones tiene, cómo se activa la cobertura y por qué no reemplaza la defensa técnica.",
+   "url": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html",
+   "datePublished": "2026-10-03",
+   "dateModified": "2026-10-03",
+   "author": {
+    "@type": "Person",
+    "name": "Jimmy Chichande",
+    "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+   },
+   "publisher": {
+    "@id": "https://juristam.net/#organization"
+   },
+   "keywords": [
+    "seguro responsabilidad civil médica Ecuador",
+    "póliza RC médica",
+    "claims-made",
+    "exclusiones seguro médico",
+    "cobertura defensa penal médica",
+    "exposición patrimonial médica"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".tldr",
+     ".respuesta-rapida",
+     ".faq-answer",
+     ".callout-danger",
+     "h2"
+    ]
+   },
+   "citation": [
     {
-      "@type": "Organization",
-      "@id": "https://juristam.net/#organization",
-      "name": "Juristam",
-      "url": "https://juristam.net",
-      "logo": "https://juristam.net/assets/img/juristam-logo.png",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "address": {"@type": "PostalAddress","addressLocality": "Guayaquil","addressCountry": "EC"},
-      "contactPoint": {"@type": "ContactPoint","telephone": "+593994859814","email": "legal@juristam.net","contactType": "legal services","areaServed": "EC","availableLanguage": "Spanish"},
-      "knowsAbout": ["Seguro de responsabilidad civil médica","Póliza claims-made","Exclusiones de cobertura","Defensa penal médica","Reclamación de seguros","Derecho médico"]
+     "@type": "Legislation",
+     "name": "Código de Comercio del Ecuador — Arts. 1 y siguientes (Contrato de seguro)"
     },
     {
-      "@type": "LegalService",
-      "@id": "https://juristam.net/#legalservice",
-      "name": "Juristam — Asesoría Legal para Profesionales de la Salud",
-      "url": "https://juristam.net",
-      "email": "legal@juristam.net",
-      "telephone": "+593994859814",
-      "provider": {"@id": "https://juristam.net/#organization"},
-      "areaServed": "Ecuador",
-      "priceRange": "$45 - $85",
-      "serviceType": "Revisión de pólizas de RC médica, coordinación de defensa con aseguradoras, reclamos de cobertura y análisis de exposición patrimonial sin seguro"
+     "@type": "Legislation",
+     "name": "Ley General de Seguros del Ecuador"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://juristam.net/#website",
-      "url": "https://juristam.net",
-      "name": "Juristam",
-      "publisher": {"@id": "https://juristam.net/#organization"}
+     "@type": "Legislation",
+     "name": "Código Civil del Ecuador — Art. 2229 (Responsabilidad extracontractual)"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html#webpage",
-      "url": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html",
-      "name": "Seguro de responsabilidad civil médica en Ecuador: qué cubre y qué no",
-      "isPartOf": {"@id": "https://juristam.net/#website"},
-      "inLanguage": "es-EC"
-    },
-    {"image":{"@type":"ImageObject","url":"https://juristam.net/assets/img/juristam-og-1200.png","width":1200,"height":630},
-      "@type": "Article",
-      "@id": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html#article",
-      "inLanguage": "es-EC",
-      "headline": "Seguro de responsabilidad civil médica: qué cubre y qué no",
-      "description": "Qué cubre una póliza de RC médica, qué exclusiones tiene, cómo se activa la cobertura y por qué no reemplaza la defensa técnica.",
-      "url": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html",
-      "datePublished": "2026-10-03",
-      "dateModified": "2026-10-03",
-      "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-      "publisher": {"@id": "https://juristam.net/#organization"},
-      "keywords": ["seguro responsabilidad civil médica Ecuador","póliza RC médica","claims-made","exclusiones seguro médico","cobertura defensa penal médica","exposición patrimonial médica"],
-      "speakable": {"@type": "SpeakableSpecification","cssSelector": [".tldr",".respuesta-rapida",".faq-answer",".callout-danger","h2"]},
-      "citation": [
-        {"@type": "Legislation","name": "Código de Comercio del Ecuador — Arts. 1 y siguientes (Contrato de seguro)"},
-        {"@type": "Legislation","name": "Ley General de Seguros del Ecuador"},
-        {"@type": "Legislation","name": "Código Civil del Ecuador — Art. 2229 (Responsabilidad extracontractual)"},
-        {"@type": "Legislation","name": "Código Orgánico Integral Penal (COIP) — Art. 146 (Homicidio culposo por mala práctica profesional)"},
-        {"@type": "Legislation","name": "Superintendencia de Compañías, Valores y Seguros — Regulación de pólizas de RC profesional"}
-      ],
-      "mainEntityOfPage": {"@type": "WebPage","@id": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html#webpage"},
-      "articleSection": ["Derecho Médico","Seguros","Responsabilidad Profesional"]
+     "@type": "Legislation",
+     "name": "Código Orgánico Integral Penal (COIP) — Art. 146 (Homicidio culposo por mala práctica profesional)"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem","position": 1,"name": "Inicio","item": "https://juristam.net"},
-        {"@type": "ListItem","position": 2,"name": "Blog legal","item": "https://juristam.net/blog/"},
-        {"@type": "ListItem","position": 3,"name": "Derecho Médico","item": "https://juristam.net/blog/derecho-medico-ecuador.html"},
-        {"@type": "ListItem","position": 4,"name": "Seguro de responsabilidad civil médica","item": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html"}
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question","name": "La aseguradora me negó el pago. ¿Qué puedo hacer?","acceptedAnswer": {"@type": "Answer","text": "El Art. 42 del Libro III del Código Orgánico Monetario y Financiero obliga a la aseguradora a pagar u objetar por escrito y motivadamente dentro de treinta días desde la presentación de la reclamación con los documentos de la póliza. Si el asegurado no se allana a la objeción, presenta un reclamo ante la Superintendencia de Compañías, Valores y Seguros, que dirime administrativamente en treinta días y puede ordenar el pago en diez. El incumplimiento del pago ordenado es causal de liquidación forzosa de la aseguradora, y los recursos judiciales no suspenden la orden de pago. La presentación del reclamo suspende la prescripción. No se aplica el procedimiento de la Ley Orgánica de Defensa del Consumidor."}},
-        {"@type": "Question","name": "¿Es obligatorio el seguro de responsabilidad civil médica en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "No es obligatorio por ley para el ejercicio individual de la medicina. Sin embargo, para especialidades de alto riesgo (cirugía, anestesiología, obstetricia, trasplantes) es prácticamente indispensable. Algunos establecimientos y aseguradoras de salud lo exigen como requisito para el ejercicio o para la acreditación. La ausencia de cobertura significa que cualquier indemnización recae directamente sobre el patrimonio del médico."}},
-        {"@type": "Question","name": "¿Qué cubre una póliza de responsabilidad civil médica?","acceptedAnswer": {"@type": "Answer","text": "Las coberturas típicas incluyen: indemnización por daño civil derivado de negligencia, defensa jurídica en procesos civiles, honorarios de defensa penal, y en algunos casos daño moral y gastos de representación. Las coberturas específicas varían según la aseguradora, la especialidad y el nivel contratado. Es indispensable revisar la póliza concreta y no asumir coberturas que no figuran expresamente."}},
-        {"@type": "Question","name": "¿Qué es una póliza claims-made?","acceptedAnswer": {"@type": "Answer","text": "Es la modalidad en la que la cobertura aplica según la fecha en que se reclama el siniestro, no la fecha en que ocurrió el hecho. Si el reclamo se presenta mientras la póliza está vigente, hay cobertura, aunque el hecho médico haya ocurrido años antes. Su contraparte es la póliza occurrence, donde la cobertura aplica según la fecha del hecho, sin importar cuándo se reclame. La mayoría de pólizas de RC médica en el mercado ecuatoriano son claims-made."}},
-        {"@type": "Question","name": "¿Qué exclusiones típicas tiene una póliza de RC médica?","acceptedAnswer": {"@type": "Answer","text": "Las exclusiones más comunes son: procedimientos estéticos no terapéuticos, actos realizados fuera de la especialidad o competencia del profesional, tratamientos experimentales sin autorización, actos dolosos o intencionales, sanciones penales y administrativas, y daños derivados de la falta de habilitación profesional. Cada póliza tiene su propio listado de exclusiones y debe leerse íntegramente antes de contratar."}},
-        {"@type": "Question","name": "¿El seguro cubre la defensa penal?","acceptedAnswer": {"@type": "Answer","text": "No todas las pólizas. Algunas cubren únicamente la indemnización civil y excluyen expresamente la defensa penal o los honorarios derivados de un proceso penal. Para especialidades de alto riesgo esto es crítico: la defensa penal puede costar más que la indemnización civil, y su ausencia recae directamente sobre el patrimonio del médico. La cobertura de defensa penal debe verificarse expresamente en la póliza."}},
-        {"@type": "Question","name": "¿Qué hago si recibo una reclamación o demanda?","acceptedAnswer": {"@type": "Answer","text": "Lo primero es notificar a la aseguradora dentro del plazo contractual. Muchas pólizas tienen plazos específicos de notificación y su omisión puede afectar la cobertura. En paralelo, debe contactar a un abogado especializado en derecho médico. La notificación a la aseguradora y la coordinación con la defensa técnica son actuaciones que deben realizarse de forma simultánea, no una después de la otra."}},
-        {"@type": "Question","name": "¿Qué pasa si no tengo seguro y me demandan?","acceptedAnswer": {"@type": "Answer","text": "Toda indemnización, honorarios de defensa y costas procesales recaen directamente sobre el patrimonio del médico. En casos de indemnización significativa, eso puede afectar bienes personales, cuentas, propiedades y patrimonio familiar. La exposición es total. Si no tiene seguro, la prioridad es contratar abogado especializado desde el primer momento y evaluar la posibilidad de contratar una póliza retroactiva si el hecho ocurrió después de la fecha de inicio de cobertura."}},
-        {"@type": "Question","name": "¿Cuándo conviene contratar un seguro de RC médica?","acceptedAnswer": {"@type": "Answer","text": "Desde el inicio del ejercicio profesional. La cobertura aplica a hechos ocurridos después de la fecha de inicio de la póliza (retroactividad) y a reclamos presentados durante su vigencia. Contratar después de un hecho adverso no cubre ese hecho. En especialidades de alto riesgo, la póliza debería estar activa antes de la primera cirugía o procedimiento."}},
-        {"@type": "Question","name": "¿Qué monto de cobertura es suficiente?","acceptedAnswer": {"@type": "Answer","text": "Depende de la especialidad, el volumen de procedimientos y el nivel patrimonial. En Ecuador, las indemnizaciones por responsabilidad civil médica pueden alcanzar seis cifras. La cobertura debe considerar el peor escenario razonable, no el promedio. Para especialidades de alto riesgo, una cobertura insuficiente equivale a no tener seguro en el caso concreto. Conviene revisar la cobertura con un especialista y ajustarla periódicamente."}},
-        {"@type": "Question","name": "¿El seguro cubre daño moral?","acceptedAnswer": {"@type": "Answer","text": "Depende de la póliza. Algunas cubren daño moral expresamente y otras lo excluyen. En Ecuador, el daño moral es una de las condenas más frecuentes en responsabilidad civil médica y puede representar la mayor parte de la indemnización. La cobertura de daño moral debe verificarse expresamente; su ausencia reduce significativamente la utilidad de la póliza en la práctica."}},
-        {"@type": "Question","name": "¿La aseguradora elige al abogado o puedo elegirlo yo?","acceptedAnswer": {"@type": "Answer","text": "Depende de la póliza y del tipo de cobertura. En algunas pólizas la aseguradora designa el abogado de su lista; en otras el asegurado puede elegir libremente y la aseguradora reembolsa los honorarios hasta un límite. Cuando está en juego la defensa penal, la elección de un abogado especializado es crítica: la póliza debe permitir la elección libre o al menos contar con abogados con experiencia específica en derecho médico."}},
-        {"@type": "Question","name": "¿Cuánto cuesta una póliza de responsabilidad civil médica en Ecuador?","acceptedAnswer": {"@type": "Answer","text": "El costo depende de la especialidad, el volumen de procedimientos, el monto de cobertura contratado, las coberturas adicionales (defensa penal, daño moral) y el historial de siniestralidad. Para especialidades de alto riesgo, la prima anual puede ir desde algunos cientos hasta varios miles de dólares. La relación entre el costo anual de la póliza y la exposición patrimonial sin cobertura es el cálculo central que debe hacerse. La revisión técnica de la póliza se incluye en la asesoría de $45."}}
-      ]
+     "@type": "Legislation",
+     "name": "Superintendencia de Compañías, Valores y Seguros — Regulación de pólizas de RC profesional"
     }
-  ]
+   ],
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html#webpage"
+   },
+   "articleSection": [
+    "Derecho Médico",
+    "Seguros",
+    "Responsabilidad Profesional"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://juristam.net"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog legal",
+     "item": "https://juristam.net/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Derecho Médico",
+     "item": "https://juristam.net/blog/derecho-medico-ecuador.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Seguro de responsabilidad civil médica",
+     "item": "https://juristam.net/blog/seguro-responsabilidad-civil-medica-ecuador.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "La aseguradora me negó el pago. ¿Qué puedo hacer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El Art. 42 del Libro III del Código Orgánico Monetario y Financiero obliga a la aseguradora a pagar u objetar por escrito y motivadamente dentro de treinta días desde la presentación de la reclamación con los documentos de la póliza. Si el asegurado no se allana a la objeción, presenta un reclamo ante la Superintendencia de Compañías, Valores y Seguros, que dirime administrativamente en treinta días y puede ordenar el pago en diez. El incumplimiento del pago ordenado es causal de liquidación forzosa de la aseguradora, y los recursos judiciales no suspenden la orden de pago. La presentación del reclamo suspende la prescripción. No se aplica el procedimiento de la Ley Orgánica de Defensa del Consumidor."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Es obligatorio el seguro de responsabilidad civil médica en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No es obligatorio por ley para el ejercicio individual de la medicina. Sin embargo, para especialidades de alto riesgo (cirugía, anestesiología, obstetricia, trasplantes) es prácticamente indispensable. Algunos establecimientos y aseguradoras de salud lo exigen como requisito para el ejercicio o para la acreditación. La ausencia de cobertura significa que cualquier indemnización recae directamente sobre el patrimonio del médico."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué cubre una póliza de responsabilidad civil médica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Las coberturas típicas incluyen: indemnización por daño civil derivado de negligencia, defensa jurídica en procesos civiles, honorarios de defensa penal, y en algunos casos daño moral y gastos de representación. Las coberturas específicas varían según la aseguradora, la especialidad y el nivel contratado. Es indispensable revisar la póliza concreta y no asumir coberturas que no figuran expresamente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué es una póliza claims-made?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es la modalidad en la que la cobertura aplica según la fecha en que se reclama el siniestro, no la fecha en que ocurrió el hecho. Si el reclamo se presenta mientras la póliza está vigente, hay cobertura, aunque el hecho médico haya ocurrido años antes. Su contraparte es la póliza occurrence, donde la cobertura aplica según la fecha del hecho, sin importar cuándo se reclame. La mayoría de pólizas de RC médica en el mercado ecuatoriano son claims-made."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué exclusiones típicas tiene una póliza de RC médica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Las exclusiones más comunes son: procedimientos estéticos no terapéuticos, actos realizados fuera de la especialidad o competencia del profesional, tratamientos experimentales sin autorización, actos dolosos o intencionales, sanciones penales y administrativas, y daños derivados de la falta de habilitación profesional. Cada póliza tiene su propio listado de exclusiones y debe leerse íntegramente antes de contratar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El seguro cubre la defensa penal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No todas las pólizas. Algunas cubren únicamente la indemnización civil y excluyen expresamente la defensa penal o los honorarios derivados de un proceso penal. Para especialidades de alto riesgo esto es crítico: la defensa penal puede costar más que la indemnización civil, y su ausencia recae directamente sobre el patrimonio del médico. La cobertura de defensa penal debe verificarse expresamente en la póliza."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué hago si recibo una reclamación o demanda?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Lo primero es notificar a la aseguradora dentro del plazo contractual. Muchas pólizas tienen plazos específicos de notificación y su omisión puede afectar la cobertura. En paralelo, debe contactar a un abogado especializado en derecho médico. La notificación a la aseguradora y la coordinación con la defensa técnica son actuaciones que deben realizarse de forma simultánea, no una después de la otra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si no tengo seguro y me demandan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Toda indemnización, honorarios de defensa y costas procesales recaen directamente sobre el patrimonio del médico. En casos de indemnización significativa, eso puede afectar bienes personales, cuentas, propiedades y patrimonio familiar. La exposición es total. Si no tiene seguro, la prioridad es contratar abogado especializado desde el primer momento y evaluar la posibilidad de contratar una póliza retroactiva si el hecho ocurrió después de la fecha de inicio de cobertura."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuándo conviene contratar un seguro de RC médica?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Desde el inicio del ejercicio profesional. La cobertura aplica a hechos ocurridos después de la fecha de inicio de la póliza (retroactividad) y a reclamos presentados durante su vigencia. Contratar después de un hecho adverso no cubre ese hecho. En especialidades de alto riesgo, la póliza debería estar activa antes de la primera cirugía o procedimiento."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué monto de cobertura es suficiente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de la especialidad, el volumen de procedimientos y el nivel patrimonial. En Ecuador, las indemnizaciones por responsabilidad civil médica pueden alcanzar seis cifras. La cobertura debe considerar el peor escenario razonable, no el promedio. Para especialidades de alto riesgo, una cobertura insuficiente equivale a no tener seguro en el caso concreto. Conviene revisar la cobertura con un especialista y ajustarla periódicamente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿El seguro cubre daño moral?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de la póliza. Algunas cubren daño moral expresamente y otras lo excluyen. En Ecuador, el daño moral es una de las condenas más frecuentes en responsabilidad civil médica y puede representar la mayor parte de la indemnización. La cobertura de daño moral debe verificarse expresamente; su ausencia reduce significativamente la utilidad de la póliza en la práctica."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La aseguradora elige al abogado o puedo elegirlo yo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende de la póliza y del tipo de cobertura. En algunas pólizas la aseguradora designa el abogado de su lista; en otras el asegurado puede elegir libremente y la aseguradora reembolsa los honorarios hasta un límite. Cuando está en juego la defensa penal, la elección de un abogado especializado es crítica: la póliza debe permitir la elección libre o al menos contar con abogados con experiencia específica en derecho médico."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuesta una póliza de responsabilidad civil médica en Ecuador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El costo depende de la especialidad, el volumen de procedimientos, el monto de cobertura contratado, las coberturas adicionales (defensa penal, daño moral) y el historial de siniestralidad. Para especialidades de alto riesgo, la prima anual puede ir desde algunos cientos hasta varios miles de dólares. La relación entre el costo anual de la póliza y la exposición patrimonial sin cobertura es el cálculo central que debe hacerse. La revisión técnica de la póliza se incluye en la asesoría de $45."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
