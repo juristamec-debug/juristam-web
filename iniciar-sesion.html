@@ -546,7 +546,7 @@ function notificarJuristam(asunto, mensaje) {
     fd.append('_subject', asunto);
     fd.append('_captcha', 'false');
     fd.append('message', mensaje);
-    fetch('https://formsubmit.co/juristam.ec@gmail.com', { method: 'POST', body: fd }).catch(function(){});
+    fetch('https://formsubmit.co/legal@juristam.net', { method: 'POST', body: fd }).catch(function(){});
   } catch(e) {}
   // Guardar en Firestore para el panel
   try {
@@ -2158,7 +2158,7 @@ async function marcarCompletado(tramiteId, desc, ciudad, monto, solicitanteId) {
     fd.append('_subject','✅ Trámite completado - ' + tramiteId);
     fd.append('_captcha','false');
     fd.append('message','✅ COMPLETADO\nEjecutor: ' + currentUserData.nombre + '\nTrámite: ' + desc + '\nCiudad: ' + ciudad + '\nMonto al ejecutor: $' + (monto*0.922).toFixed(2) + '\nEvidencia: ' + (evidencia||'Sin descripción'));
-    fetch('https://formsubmit.co/juristam.ec@gmail.com',{method:'POST',body:fd});
+    fetch('https://formsubmit.co/legal@juristam.net',{method:'POST',body:fd});
     // Notificar al panel de Juristam para revisión
     var fotosEv2 = window._fotosEvidencia && window._fotosEvidencia[tramiteId] ? window._fotosEvidencia[tramiteId] : [];
     await F.addDoc(F.collection(F.db,'notificaciones_juristam'), {
@@ -2271,7 +2271,7 @@ async function enviarMensaje(tramiteId) {
     fdBlocked.append('_subject', '⚠️ Intento de contacto bloqueado - ' + tramiteId);
     fdBlocked.append('_captcha', 'false');
     fdBlocked.append('message', '⚠️ MENSAJE BLOQUEADO\nDe: ' + currentUserData.nombre + '\nTrámite: ' + tramiteId + '\nTexto: ' + texto);
-    fetch('https://formsubmit.co/juristam.ec@gmail.com', {method:'POST', body:fdBlocked}).catch(function(){});
+    fetch('https://formsubmit.co/legal@juristam.net', {method:'POST', body:fdBlocked}).catch(function(){});
     // Guardar en panel Juristam
     try {
       var Fb = window._firebase;
@@ -2432,7 +2432,7 @@ async function enviarComprobante() {
   fd.append('_subject', 'Comprobante - ' + _tramitePagoId + ' - ' + currentUserData.nombre);
   fd.append('_captcha', 'false');
   fd.append('message', 'COMPROBANTE DE PAGO - Solicitante: ' + currentUserData.nombre + ' - Tramite: ' + _tramitePagoId + ' - Monto: $' + _tramitePagoMonto + (comprobanteUrl ? ' - Ver: ' + comprobanteUrl : '') + ' - Confirmar en panel Juristam.');
-  fetch('https://formsubmit.co/juristam.ec@gmail.com', {method:'POST', body:fd});
+  fetch('https://formsubmit.co/legal@juristam.net', {method:'POST', body:fd});
 
   msg.textContent = '✅ Comprobante enviado. Juristam confirmará tu pago en breve.';
   msg.style.color = '#1A7F5A';

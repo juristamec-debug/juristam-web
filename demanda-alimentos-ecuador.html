@@ -938,7 +938,7 @@
       <div class="comprobante-form">
         <p style="font-size:.85rem; font-weight:600; margin-bottom:.5rem; color:var(--text);">O envía el comprobante por correo:</p>
         <form id="payment-form"
-              action="https://formsubmit.co/juristam.ec@gmail.com"
+              action="https://formsubmit.co/legal@juristam.net"
               method="POST"
               enctype="multipart/form-data"
               target="formsubmit_iframe">
@@ -1316,7 +1316,7 @@ ${abogado}`.trim();
       payload.append('correo', datos.actor_email);
       payload.append('demanda', texto);
 
-      await fetch('https://formsubmit.co/ajax/juristam.ec@gmail.com', { method: 'POST', body: payload });
+      await fetch('https://formsubmit.co/ajax/legal@juristam.net', { method: 'POST', body: payload });
 
       // Mostrar pantalla de pago
       document.getElementById('form-view').style.display = 'none';

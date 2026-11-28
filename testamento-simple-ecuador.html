@@ -672,7 +672,7 @@
       const btn=formPago.querySelector('button[type="submit"]');
       btn.disabled=true; btn.textContent='Enviando...';
       const fd=new FormData(formPago);
-      fetch('https://formsubmit.co/ajax/juristam.ec@gmail.com',{method:'POST',body:fd,headers:{Accept:'application/json'}})
+      fetch('https://formsubmit.co/ajax/legal@juristam.net',{method:'POST',body:fd,headers:{Accept:'application/json'}})
         .then(r=>r.ok?r.json():Promise.reject())
         .then(()=>{document.getElementById('modalPagoExito').style.display='flex';formPago.reset();btn.disabled=false;btn.textContent='Enviar comprobante a Juristam';})
         .catch(()=>{alert('Problema al enviar. Intenta nuevamente o escríbenos a WhatsApp.');btn.disabled=false;btn.textContent='Enviar comprobante a Juristam';});
