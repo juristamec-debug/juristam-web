@@ -395,6 +395,11 @@ details[open] summary{background:var(--primary-light);}
 .modal-nota{font-size:.7rem;color:var(--text-secondary);background:var(--gray-light);border-radius:8px;padding:.5rem .65rem;margin-bottom:.8rem;line-height:1.4;}
 .btn-modal-wa{display:block;background:#25d366;color:#fff;text-align:center;padding:.7rem;border-radius:9px;font-weight:700;font-size:.86rem;}
 .btn-modal-wa:hover{background:#1da851;color:#fff;}
+
+/* tablas anchas: scroll horizontal en pantallas estrechas */
+@media(max-width:560px){
+  .tabla{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+}
 </style><header><div class="container header-inner">
   <a href="/blog/"><img class="brand-logo" src="https://juristam.net/assets/img/juristam-logo.png" alt="Juristam" loading="eager" width="120" height="90"/></a>
   <a class="btn-back" href="/blog/">&larr; Volver al blog</a>

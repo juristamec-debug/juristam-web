@@ -311,6 +311,11 @@ details[open] summary{background:var(--primary-light);}
 .wa-price-note{font-size:.6rem;color:#6b7280;margin-top:3px;}
 .wa-modal-note{font-size:.72rem;color:var(--text-secondary);text-align:center;line-height:1.6;}
 @media(min-width:640px){.wa-modal-overlay{align-items:center;padding:0;}}
+
+/* tablas anchas: scroll horizontal en pantallas estrechas */
+@media(max-width:560px){
+  .compare-table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+}
 </style>
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JL51SCEKRL"></script>

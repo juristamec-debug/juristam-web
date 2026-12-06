@@ -414,6 +414,11 @@
   .wa-float-text{white-space:nowrap;}
   @keyframes waPulse{0%,100%{box-shadow:0 8px 24px rgba(37,211,102,.45);}50%{box-shadow:0 8px 24px rgba(37,211,102,.75),0 0 0 12px rgba(37,211,102,.15);}}
   @media(max-width:600px){.wa-float{padding:.85rem;border-radius:50%;} .wa-float-text{display:none;}}
+
+/* tablas anchas: scroll horizontal en pantallas estrechas */
+@media(max-width:560px){
+  .compare-table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+}
 </style>
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JL51SCEKRL"></script>

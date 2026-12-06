@@ -440,6 +440,11 @@ details[open] summary{background:var(--primary-light);}
 .btn-modal-wa{background:#25d366;color:#fff;padding:.88rem 1.2rem;border-radius:10px;font-size:.93rem;font-weight:700;text-align:center;cursor:pointer;border:none;width:100%;}
 .btn-modal-wa:hover{background:#1da851;}
 .modal-close{position:absolute;top:1rem;right:1rem;background:rgba(255,255,255,.15);border:none;color:#fff;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1.1rem;display:flex;align-items:center;justify-content:center;}
+
+/* tablas anchas: scroll horizontal en pantallas estrechas */
+@media(max-width:560px){
+  .tabla{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+}
 </style>
 <meta property="article:published_time" content="2026-01-01T00:00:00-05:00" />
 <meta property="article:modified_time" content="2026-05-16T00:00:00-05:00" />

@@ -877,6 +877,11 @@
     .pricing-option:first-child { border-right: none; border-bottom: 1px solid var(--primary-light); }
     .modal-prices { grid-template-columns: 1fr; }
   }
+
+/* tablas anchas: scroll horizontal en pantallas estrechas */
+@media(max-width:560px){
+  .compare-table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+}
 </style>
 <meta property="article:author" content="Juristam" />
 <!-- Google Analytics 4 -->

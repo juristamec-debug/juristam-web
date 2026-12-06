@@ -306,7 +306,12 @@ footer a{color:var(--primary);text-decoration:none;}footer strong{color:var(--wh
     y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   })(window, document, "clarity", "script", "ykk7rlhcr0");
 </script>
-<style>.jx-entradilla{font-size:1.05rem;line-height:1.72;color:var(--text-secondary,#4a4a6a);margin:0 0 1.25rem;max-width:62ch;}</style>
+<style>.jx-entradilla{font-size:1.05rem;line-height:1.72;color:var(--text-secondary,#4a4a6a);margin:0 0 1.25rem;max-width:62ch;}
+/* tablas anchas: scroll horizontal en pantallas estrechas */
+@media(max-width:560px){
+  .tabla{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+}
+</style>
 </head><body><div class="modal-overlay" id="waModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal">
     <div class="modal-top">

@@ -560,7 +560,12 @@ footer a{color:var(--primary);}footer strong{color:var(--white);}
     y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   })(window, document, "clarity", "script", "ykk7rlhcr0");
 </script>
-<style>.jx-entradilla{font-size:1.05rem;line-height:1.72;color:var(--text-secondary,#4a4a6a);margin:0 0 1.25rem;max-width:62ch;}</style>
+<style>.jx-entradilla{font-size:1.05rem;line-height:1.72;color:var(--text-secondary,#4a4a6a);margin:0 0 1.25rem;max-width:62ch;}
+/* ajuste movil: la rejilla de dos columnas pasa a una */
+@media(max-width:560px){
+  .oferta-box [style*="grid-template-columns"]{grid-template-columns:1fr !important;}
+}
+</style>
 </head><body>
 
 <header><div class="container header-inner">

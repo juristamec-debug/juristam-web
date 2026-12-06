@@ -390,6 +390,11 @@ footer a{color:var(--primary);text-decoration:none;}footer strong{color:var(--wh
 @media(max-width:600px){.casos-wrap{border-radius:0;padding:2.2rem 1.1rem 2rem;}.casos-head{font-size:1.3rem;}.caso-top{flex-direction:column;align-items:flex-start;gap:.2rem;}}
 @media(min-width:640px){.wa-modal-overlay{align-items:center;padding:0;}.wa-modal{max-width:400px;}}
 @media(max-width:600px){h1{font-size:1.6rem;}.cta-block{padding:1.5rem 1rem;}.cta-urgente{flex-direction:column;align-items:flex-start;}.compare-table{font-size:.82rem;}.compare-table th,.compare-table td{padding:.6rem .7rem;}.respuesta-rapida{grid-template-columns:1fr;}.reloj-box{padding:1.2rem;}}
+
+/* tablas anchas: scroll horizontal en pantallas estrechas */
+@media(max-width:560px){
+  .compare-table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+}
 </style>
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JL51SCEKRL"></script>

@@ -146,6 +146,11 @@ footer{background:var(--text);color:#ccc;padding:2rem 0;text-align:center;font-s
 footer a{color:var(--primary);text-decoration:none;}
 footer strong{color:var(--white);}
 @media(max-width:600px){h1{font-size:1.6rem;}.cta-urgente{flex-direction:column;}.precio-cards{grid-template-columns:1fr;}.precio-card-item:first-child{border-right:none;border-bottom:1px solid var(--border);}.modal-precios{grid-template-columns:1fr;}.compare-table{font-size:.82rem;}}
+
+/* tablas anchas: scroll horizontal en pantallas estrechas */
+@media(max-width:560px){
+  .compare-table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+}
 </style>
   <script type="application/ld+json">
 {

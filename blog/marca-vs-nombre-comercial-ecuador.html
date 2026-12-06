@@ -310,6 +310,11 @@ details[open] summary{background:var(--primary-light);}
 .errores li{margin-bottom:.6rem;}
 .desde{display:block;font-size:.55em;font-weight:600;letter-spacing:.04em;opacity:.8;}
 @media(max-width:600px){.respuesta-rapida{grid-template-columns:1fr;}.compare-table{font-size:.82rem;}.compare-table th,.compare-table td{padding:.55rem .6rem;}}
+
+/* tablas anchas: scroll horizontal en pantallas estrechas */
+@media(max-width:560px){
+  .compare-table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+}
 </style>
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JL51SCEKRL"></script>

@@ -457,6 +457,11 @@ footer a{color:var(--primary);text-decoration:none;}footer strong{color:var(--wh
     .cursor-dot { position: fixed; top: 0; left: 0; z-index: 9999; width: 7px; height: 7px; background: var(--primary); border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%); will-change: transform; }
     .cursor-trail { position: fixed; top: 0; left: 0; z-index: 9997; width: 5px; height: 5px; background: var(--primary); border-radius: 50%; pointer-events: none; transform: translate(-50%,-50%); will-change: transform; }
   }
+
+/* tablas anchas: scroll horizontal en pantallas estrechas */
+@media(max-width:560px){
+  .compare-table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JL51SCEKRL"></script>
