@@ -40,84 +40,118 @@
   <meta name="twitter:image" content="https://juristam.net/assets/img/juristam-og-1200.png" />
 
   <!-- JSON-LD -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://juristam.net/#organization",
-        "name": "Juristam",
-        "url": "https://juristam.net/",
-        "logo": {"@type": "ImageObject", "url": "https://juristam.net/assets/img/juristam-logo.png"},
-        "description": "Juristam: asesoría legal estratégica en Ecuador.",
-        "areaServed": {"@type": "Country", "name": "Ecuador"}
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://juristam.net/#organization",
+      "name": "Juristam",
+      "url": "https://juristam.net/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://juristam.net/assets/img/juristam-logo.png"
       },
-      {
-        "@type": "WebPage",
-        "@id": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html#webpage",
-        "url": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html",
-        "name": "Ocultar datos judiciales en SATJE Ecuador: guía | Juristam",
-        "isPartOf": {"@id": "https://juristam.net/#website"},
-        "inLanguage": "es-EC",
-        "breadcrumb": {"@id": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html#breadcrumb"}
+      "description": "Juristam: asesoría legal estratégica en Ecuador.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Ecuador"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html#webpage",
+      "url": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html",
+      "name": "Ocultar datos judiciales en SATJE Ecuador: guía | Juristam",
+      "isPartOf": {
+        "@id": "https://juristam.net/#website"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Guías", "item": "https://juristam.net/blog/"},
-          {"@type": "ListItem", "position": 2, "name": "Datos judiciales SATJE", "item": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html"}
+      "inLanguage": "es-EC",
+      "breadcrumb": {
+        "@id": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Guías",
+          "item": "https://juristam.net/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Datos judiciales SATJE",
+          "item": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "wordCount": 1561,
+      "@id": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html#article",
+      "headline": "Ocultamiento del SATJE: el trámite paso a paso",
+      "description": "Si cumpliste la pena o fuiste sobreseído pero tus datos siguen en SATJE, puedes pedir ocultamiento. Vía correcta según Res. CJ 043-2024 y riesgos de hacerlo mal.",
+      "inLanguage": "es-EC",
+      "mainEntityOfPage": {
+        "@id": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html#webpage"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://juristam.net/conocenos.html#jimmy-chichande",
+        "name": "Jimmy Chichande",
+        "url": "https://juristam.net/conocenos.html#jimmy-chichande"
+      },
+      "publisher": {
+        "@id": "https://juristam.net/#organization"
+      },
+      "datePublished": "2025-12-20",
+      "dateModified": "2026-01-13",
+      "image": "https://juristam.net/assets/img/juristam-logo.png",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".callout",
+          "h2"
         ]
       },
-      {
-        "@type": "Article",
-      "wordCount": 1561,
-        "@id": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html#article",
-        "headline": "Ocultamiento del SATJE: el trámite paso a paso",
-        "description": "Si cumpliste la pena o fuiste sobreseído pero tus datos siguen en SATJE, puedes pedir ocultamiento. Vía correcta según Res. CJ 043-2024 y riesgos de hacerlo mal.",
-        "inLanguage": "es-EC",
-        "mainEntityOfPage": {"@id": "https://juristam.net/blog/ocultar-datos-satje-proteccion-datos-judiciales-ecuador.html#webpage"},
-        "author":{"@type":"Person","name":"Jimmy Chichande","url":"https://juristam.net/conocenos.html#jimmy-chichande"},
-        "publisher": {"@id": "https://juristam.net/#organization"},
-        "datePublished": "2025-12-20",
-        "dateModified": "2026-01-13",
-        "image": "https://juristam.net/assets/img/juristam-logo.png",
-        "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".callout", "h2"]},
       "articleSection": "Antecedentes Judiciales"
     },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Puedo ocultar mis datos judiciales del SATJE en Ecuador?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sí. La Resolución CJ 043-2024 permite solicitar el ocultamiento o rectificación de datos judiciales cuando el proceso terminó (cumpliste la pena, fuiste sobreseído o absuelto). No es automático: debes presentar una solicitud formal con los argumentos y documentos correctos."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué es la Resolución CJ 043-2024 sobre datos judiciales en Ecuador?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Es el reglamento del Consejo de la Judicatura que regula el acceso, rectificación y ocultamiento de información en el SATJE. Establece qué casos son elegibles para ocultamiento y cuál es la vía procesal correcta para solicitarlo."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué pasa si uso la vía equivocada para pedir ocultamiento de datos en SATJE?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Usar la vía incorrecta puede hacer que tu solicitud sea negada y que pierdas tiempo valioso. En algunos casos, una estrategia mal planteada puede generar precedentes negativos para tu caso específico. Es importante saber si corresponde una acción de habeas data, una solicitud administrativa o una vía distinta."
-            }
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Puedo ocultar mis datos judiciales del SATJE en Ecuador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La Resolución CJ 043-2024 permite solicitar el ocultamiento o rectificación de datos judiciales cuando el proceso terminó (cumpliste la pena, fuiste sobreseído o absuelto). No es automático: debes presentar una solicitud formal con los argumentos y documentos correctos."
           }
-        ]
-      }
-    ]
-  }
-  </script>
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es la Resolución CJ 043-2024 sobre datos judiciales en Ecuador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es el reglamento del Consejo de la Judicatura que regula el acceso, rectificación y ocultamiento de información en el SATJE. Establece qué casos son elegibles para ocultamiento y cuál es la vía procesal correcta para solicitarlo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si uso la vía equivocada para pedir ocultamiento de datos en SATJE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usar la vía incorrecta puede hacer que tu solicitud sea negada y que pierdas tiempo valioso. En algunos casos, una estrategia mal planteada puede generar precedentes negativos para tu caso específico. Es importante saber si corresponde una acción de habeas data, una solicitud administrativa o una vía distinta."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 
     <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">

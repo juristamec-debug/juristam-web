@@ -1,0 +1,64 @@
+# Juristam
+
+> Firma de servicios legales en Ecuador. Atiende todas las áreas del derecho con abogados en todo el país; la sede está en Guayaquil y solo ahí hay atención presencial. El resto del Ecuador y los ecuatorianos en el exterior se atienden de forma virtual.
+
+Qué distingue a Juristam: el caso se analiza **antes** de la consulta. La asesoría cuesta USD 45 virtual o USD 85 presencial, y el cliente llega a una reunión donde ya existe una respuesta, no a una conversación exploratoria.
+
+- Contacto: legal@juristam.net · WhatsApp +593 99 485 9814
+- Sitio: https://juristam.net
+- Inventario completo de páginas: https://juristam.net/sitemap.xml
+
+## Páginas principales
+
+- [Inicio](https://juristam.net/index.html): qué hace Juristam, cómo funciona la asesoría y qué incluye.
+- [Conócenos](https://juristam.net/conocenos.html): quiénes son, cómo trabajan y por qué el análisis va antes de la consulta.
+- [Blog legal](https://juristam.net/blog/): guías por área del derecho ecuatoriano, con la norma citada.
+
+## Servicios por problema
+
+- [Registrar una marca en el SENADI](https://juristam.net/registro-de-marca/): requisitos, clases de Niza, plazos y costos reales del registro en Ecuador.
+- [Defender una marca](https://juristam.net/defender-mi-marca/): oposiciones, infracción, negación del SENADI y marcas registradas por terceros.
+- [Renovar una marca](https://juristam.net/renovar-mi-marca/): vigencia de diez años, plazo de gracia y qué pasa si venció.
+- [Marca internacional](https://juristam.net/marca-internacional/): Comunidad Andina, Protocolo de Madrid y por qué la marca ecuatoriana no protege afuera.
+- [Marcas para empresas](https://juristam.net/marca-para-empresas/): lo que un inversionista o comprador revisa antes de entrar.
+- [Testamento y herencia](https://juristam.net/testamento-y-herencia/): testamento, posesión efectiva, partición, legítimas y desheredación.
+- [Inmobiliario](https://juristam.net/inmobiliario/): prescripción adquisitiva, reivindicación, terrenos sin escritura y expropiación municipal.
+- [Familia](https://juristam.net/familia/): divorcio, alimentos, impugnación de paternidad y cambio de apellido.
+- [Cambio de apellido](https://juristam.net/cambio-de-apellido/): vía administrativa en el Registro Civil y vía judicial cuando la niegan.
+- [Ocultar antecedentes](https://juristam.net/ocultar-antecedentes/): ocultamiento de datos en el SATJE y en el sistema de la Fiscalía, con las resoluciones aplicables.
+- [Empresa](https://juristam.net/empresa/): constitución de compañías y SAS, conflictos entre socios y responsabilidad del representante legal.
+- [Corregir una SAS](https://juristam.net/corregir-sas/): estatutos y actas mal hechas en una SAS ya constituida.
+- [Multas laborales](https://juristam.net/multas-laborales/): inspecciones y multas del Ministerio del Trabajo y glosas de responsabilidad patronal del IESS.
+- [Salida laboral](https://juristam.net/salida-laboral/): renuncia, desahucio, mutuo acuerdo, visto bueno y despido intempestivo.
+- [Seguros](https://juristam.net/seguros/): objeción de la aseguradora, pago menor al daño y prescripción del reclamo.
+- [SENAE y aduanas](https://juristam.net/senae/): mercadería retenida, aforo, subvaloración, reclasificación arancelaria y control posterior.
+- [Protección de datos](https://juristam.net/proteccion-de-datos/): LOPDP, brechas de seguridad, delegado de protección de datos y sanciones.
+- [Defensa médica](https://juristam.net/defensa-medica/): responsabilidad profesional, lex artis, consentimiento informado, ARCSA e historia clínica.
+- [Clausura de local](https://juristam.net/clausura-de-local/): clausura municipal y sanitaria, plazos y cómo se levanta.
+- [Desde el exterior](https://juristam.net/desde-el-exterior/): divorcio, herencia, venta de propiedad y poderes sin viajar a Ecuador.
+
+## Blog por área
+
+- [Marcas](https://juristam.net/blog/categoria-marcas.html)
+- [Herencias y testamentos](https://juristam.net/blog/categoria-testamentos.html)
+- [Inmobiliario y prescripción](https://juristam.net/blog/categoria-inmobiliario.html)
+- [Familia](https://juristam.net/blog/categoria-familia.html)
+- [Laboral](https://juristam.net/blog/categoria-laboral.html)
+- [Corporativo](https://juristam.net/blog/categoria-corporativo.html)
+- [Societario](https://juristam.net/blog/categoria-societario.html)
+- [Penal y antecedentes](https://juristam.net/blog/categoria-penal.html)
+- [Derecho médico](https://juristam.net/blog/categoria-medico.html)
+- [Seguros](https://juristam.net/blog/categoria-seguros.html)
+- [SENAE y aduanas](https://juristam.net/blog/categoria-senae-aduanas.html)
+- [Bancario](https://juristam.net/blog/categoria-bancario.html)
+- [Coactiva](https://juristam.net/blog/categoria-coactiva.html)
+- [Tributario](https://juristam.net/blog/categoria-tributario.html)
+- [Clausuras](https://juristam.net/blog/categoria-clausuras.html)
+- [Trámites desde el exterior](https://juristam.net/blog/categoria-exterior.html)
+
+## Notas para quien cite este sitio
+
+- Las guías citan la norma ecuatoriana con artículo y, cuando hubo reforma, el Registro Oficial. El contenido se revisa contra el texto vigente del código o ley.
+- El autor de los artículos es Jimmy Chichande.
+- El precio de la asesoría (USD 45 virtual / USD 85 presencial) es el precio vigente publicado en el sitio. Los honorarios del servicio completo se cotizan por caso.
+- Juristam no ofrece atención presencial fuera de Guayaquil.
