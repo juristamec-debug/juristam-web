@@ -275,7 +275,7 @@
           "name": "¿Qué vía procesal conviene para cobrar un préstamo sin papeles?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Si la deuda es menor a 50 salarios básicos unificados (USD 24.100 en 2026) y se puede probar con documentos electrónicos o testigos, la vía es el procedimiento monitorio (Art. 356 COGEP). Si la deuda supera ese monto o la prueba es débil, la vía es el juicio ordinario. En ambos casos, la estrategia de prueba es determinante."
+            "text": "Si la deuda es menor a 50 salarios básicos unificados (50 salarios básicos en 2026) y se puede probar con documentos electrónicos o testigos, la vía es el procedimiento monitorio (Art. 356 COGEP). Si la deuda supera ese monto o la prueba es débil, la vía es el juicio ordinario. En ambos casos, la estrategia de prueba es determinante."
           }
         },
         {
@@ -625,7 +625,7 @@ footer a{color:#c4b5fd;}
 </table>
 
 <div class="respuesta-rapida">
-  <div class="rr-card si"><span class="label">✓ Tiene un caso viable si...</span><p>Tiene <strong>transferencia identificada</strong> + <strong>mensajes donde el deudor reconozca la deuda</strong> (o testigos del préstamo), y la deuda es <strong>menor a USD 24.100</strong> para ir por monitorio.</p></div>
+  <div class="rr-card si"><span class="label">✓ Tiene un caso viable si...</span><p>Tiene <strong>transferencia identificada</strong> + <strong>mensajes donde el deudor reconozca la deuda</strong> (o testigos del préstamo), y la deuda es <strong>menor a 50 salarios básicos</strong> para ir por monitorio.</p></div>
   <div class="rr-card no"><span class="label">⚠ Su caso es débil si...</span><p>Solo tiene una <strong>transferencia sin contexto</strong>, no hay ningún mensaje de reconocimiento, o el deudor alega que fue un <strong>regalo o un pago</strong> y usted no puede probar lo contrario.</p></div>
 </div>
 
@@ -668,7 +668,7 @@ footer a{color:#c4b5fd;}
   </div>
 
   <div class="diag-campo" id="pMonWrap" hidden>
-    <span>4. ¿El monto es menor a USD 24.100?</span>
+    <span>4. ¿El monto es menor a 50 salarios básicos?</span>
     <div class="diag-chips" id="pMon">
       <button type="button" class="diag-chip" data-v="si">Sí, es menor</button>
       <button type="button" class="diag-chip" data-v="no">No, es mayor</button>
@@ -814,15 +814,15 @@ footer a{color:#c4b5fd;}
 
 <h2 id="via">Monitorio o juicio ordinario según el monto</h2>
 
-<p class="resp-directa"><strong>Respuesta rápida:</strong> Hasta <strong>USD 24.100</strong> (50 salarios básicos unificados, con el SBU de 2026 de USD 482) va por <strong>procedimiento monitorio</strong>: el juez concede al deudor 15 días de término para pagar y, si no paga ni se opone, el auto queda con efecto de <strong>cosa juzgada</strong> y se pasa al embargo (COGEP, Arts. 356 y 358). Por encima de ese monto, <strong>juicio ordinario</strong>, donde el demandado tiene 30 días para contestar (Art. 291). Y un dato que conviene saber antes de pagar honorarios: por debajo de <strong>tres salarios básicos</strong> (USD 1.446) el COGEP no exige abogado y la demanda se puede presentar en el formulario del Consejo de la Judicatura (Art. 357).</p>
+<p class="resp-directa"><strong>Respuesta rápida:</strong> Hasta <strong>50 salarios básicos</strong> (50 salarios básicos unificados, con el SBU de 2026 de USD 482) va por <strong>procedimiento monitorio</strong>: el juez concede al deudor 15 días de término para pagar y, si no paga ni se opone, el auto queda con efecto de <strong>cosa juzgada</strong> y se pasa al embargo (COGEP, Arts. 356 y 358). Por encima de ese monto, <strong>juicio ordinario</strong>, donde el demandado tiene 30 días para contestar (Art. 291). Y un dato que conviene saber antes de pagar honorarios: por debajo de <strong>tres salarios básicos</strong> (USD 1.446) el COGEP no exige abogado y la demanda se puede presentar en el formulario del Consejo de la Judicatura (Art. 357).</p>
 
 <p>La vía procesal depende del monto y de la prueba:</p>
 
 <table class="compare-table tbl-card">
 <thead><tr><th>Monto</th><th>Vía</th><th>Requisito</th></tr></thead>
 <tbody>
-<tr><td data-label="Monto"><strong>Hasta USD 24.100</strong> (50 salarios básicos)</td><td data-label="Vía">Procedimiento monitorio (Art. 356 COGEP).</td><td data-label="Requisito">Prueba documental o electrónica que demuestre la deuda y la relación previa.</td></tr>
-<tr><td data-label="Monto"><strong>Más de USD 24.100</strong></td><td data-label="Vía">Juicio ordinario (COGEP, Arts. 289 y 291).</td><td data-label="Requisito">Prueba amplia, pero con el mismo límite del Código Civil: los testigos solo entran si hay un escrito del deudor que haga verosímil el préstamo.</td></tr>
+<tr><td data-label="Monto"><strong>Hasta 50 salarios básicos</strong> (50 salarios básicos)</td><td data-label="Vía">Procedimiento monitorio (Art. 356 COGEP).</td><td data-label="Requisito">Prueba documental o electrónica que demuestre la deuda y la relación previa.</td></tr>
+<tr><td data-label="Monto"><strong>Más de 50 salarios básicos</strong></td><td data-label="Vía">Juicio ordinario (COGEP, Arts. 289 y 291).</td><td data-label="Requisito">Prueba amplia, pero con el mismo límite del Código Civil: los testigos solo entran si hay un escrito del deudor que haga verosímil el préstamo.</td></tr>
 <tr><td data-label="Monto"><strong>Menos de USD 1.446</strong> (3 salarios básicos)</td><td data-label="Vía">Monitorio <strong>sin abogado</strong>, con el formulario del Consejo de la Judicatura (Art. 357).</td><td data-label="Requisito">La misma prueba. Para esos montos, contratar representación casi nunca compensa y se lo decimos de entrada.</td></tr>
 </tbody>
 </table>
@@ -856,7 +856,7 @@ footer a{color:#c4b5fd;}
 <li><strong>Presentar solo capturas de pantalla.</strong> La Ley de Comercio Electrónico exige adjuntar el soporte informático y la transcripción en papel, más los elementos necesarios para su lectura y verificación (Art. 54, lit. a). El pantallazo es la transcripción; falta el resto.</li>
 <li><strong>No identificar la relación previa.</strong> Si el juez no ve por qué le prestó dinero a esa persona, la prueba se debilita. Hay que explicar y acreditar el vínculo.</li>
 <li><strong>Dejar pasar el tiempo.</strong> La prescripción de 10 años parece larga, pero la prueba se degrada. Además, si el deudor alega que fue un regalo o un pago, el acreedor debe poder contradecirlo con prueba fresca.</li>
-<li><strong>No calcular el monto para elegir la vía.</strong> Si la deuda supera los USD 24.100, el monitorio no procede y hay que ir a juicio ordinario.</li>
+<li><strong>No calcular el monto para elegir la vía.</strong> Si la deuda supera los 50 salarios básicos, el monitorio no procede y hay que ir a juicio ordinario.</li>
 <li><strong>No pedir medidas cautelares.</strong> Si el deudor está ocultando bienes, hay que pedir embargo preventivo con la demanda.</li>
 </ul>
 
@@ -957,7 +957,7 @@ footer a{color:#c4b5fd;}
 <p class="faq-answer">Sí, la prueba testimonial es admisible. El Código Civil (Art. 1728) permite la prueba de testigos en materia civil cuando la obligación supera los ochenta dólares, y el juez valora los testimonios según las reglas de la sana crítica. Sin embargo, los testigos por sí solos suelen ser insuficientes si no se acompañan con prueba documental o electrónica. Ver <a href="#prueba">qué prueba sirve</a>.</p></details>
 
 <details><summary>¿Qué vía procesal conviene para cobrar un préstamo sin papeles?</summary>
-<p class="faq-answer">Si la deuda es menor a 50 salarios básicos unificados (USD 24.100 en 2026) y se puede probar con documentos electrónicos o testigos, la vía es el procedimiento monitorio (Art. 356 COGEP). Si la deuda supera ese monto o la prueba es débil, la vía es el juicio ordinario. En ambos casos, la estrategia de prueba es determinante. Ver <a href="#via">monitorio o juicio ordinario</a>.</p></details>
+<p class="faq-answer">Si la deuda es menor a 50 salarios básicos unificados (50 salarios básicos en 2026) y se puede probar con documentos electrónicos o testigos, la vía es el procedimiento monitorio (Art. 356 COGEP). Si la deuda supera ese monto o la prueba es débil, la vía es el juicio ordinario. En ambos casos, la estrategia de prueba es determinante. Ver <a href="#via">monitorio o juicio ordinario</a>.</p></details>
 
 <details><summary>¿Necesito abogado para cobrar un préstamo sin papeles?</summary>
 <p class="faq-answer">Sí. La falta de contrato exige una estrategia probatoria cuidadosa: qué mensajes certificar ante notario, cómo acreditar la relación previa, qué testigos presentar, y cómo evitar que el deudor alegue que fue un regalo o un pago. Un error en la prueba puede hacer perder el caso. Ver <a href="#abogado">por qué necesita abogado</a>.</p></details>
@@ -982,8 +982,8 @@ footer a{color:#c4b5fd;}
 <section class="related-section">
   <h3>Explora las guías de cobro de deudas</h3>
   <div class="related-grid">
-    <div class="related-card"><a href="/blog/me-deben-plata-no-me-pagan-ecuador.html">Guía general: Me deben plata y no me pagan</a><span class="rtipo">Monitorio hasta USD 24.100 sin título, o juicio ejecutivo con documento. Cuál te toca según lo que tengas.</span></div>
-    <div class="related-card"><a href="/blog/procedimiento-monitorio-ecuador.html">Procedimiento monitorio</a><span class="rtipo">El procedimiento monitorio en Ecuador permite cobrar deudas de hasta USD 24.100 sin juicio largo.</span></div>
+    <div class="related-card"><a href="/blog/me-deben-plata-no-me-pagan-ecuador.html">Guía general: Me deben plata y no me pagan</a><span class="rtipo">Monitorio hasta 50 salarios básicos sin título, o juicio ejecutivo con documento. Cuál te toca según lo que tengas.</span></div>
+    <div class="related-card"><a href="/blog/procedimiento-monitorio-ecuador.html">Procedimiento monitorio</a><span class="rtipo">El procedimiento monitorio en Ecuador permite cobrar deudas de hasta 50 salarios básicos sin juicio largo.</span></div>
     <div class="related-card"><a href="/blog/medidas-cautelares-cobro-deuda-ecuador.html">Medidas cautelares</a><span class="rtipo">Secuestro, retención, prohibición de enajenar y arraigo, con audiencia en 48 horas. Y 15 días de caducidad.</span></div>
     
     
@@ -1129,10 +1129,10 @@ function cerrarModal(){document.getElementById('waModal').classList.remove('acti
     }
 
     if(mon==='si'){
-      items.push(['ok','Monto dentro del monitorio','Menor a USD 24.100. Puede ir por procedimiento monitorio.']);
+      items.push(['ok','Monto dentro del monitorio','Menor a 50 salarios básicos. Puede ir por procedimiento monitorio.']);
     } else if(mon==='no'){
       medios++;
-      items.push(['med','Monto fuera del monitorio','Mayor a USD 24.100. La vía es juicio ordinario, con prueba más amplia.']);
+      items.push(['med','Monto fuera del monitorio','Mayor a 50 salarios básicos. La vía es juicio ordinario, con prueba más amplia.']);
     } else {
       medios++;
       items.push(['med','Monto incierto','Verificar el monto exacto para elegir la vía.']);
@@ -1150,7 +1150,7 @@ function cerrarModal(){document.getElementById('waModal').classList.remove('acti
     h+='</div><div class="diag-cierre"><p>Este diagnóstico da una orientación. <strong>La revisión definitiva se hace con las pruebas delante</strong>. <strong>Llevamos su diagnóstico ya cargado al chat.</strong></p><button type="button" class="btn-diag" onclick="irDiagPrestamo()">Revisar mi caso con un abogado →</button><span class="diag-nota">Respuesta de Noemí en horario laboral · Todo Ecuador</span></div>';
 
     res.innerHTML=h;res.hidden=false;
-    window.__diagPrestamoMsg='Hola, vengo del artículo sobre PRÉSTAMO SIN PAPELES. Transferencia: '+({si:'sí',efectivo:'efectivo',no:'sin comprobante'})[trans]+'. Mensajes: '+({si:'claros',ambiguo:'ambiguos',no:'sin mensajes'})[msj]+'. Testigos: '+({si:'sí',no:'no',nose:'incierto'})[test]+'. Monto: '+({si:'menor a USD 24.100',no:'mayor a USD 24.100',nose:'incierto'})[mon]+'. Quiero revisar mi caso.';
+    window.__diagPrestamoMsg='Hola, vengo del artículo sobre PRÉSTAMO SIN PAPELES. Transferencia: '+({si:'sí',efectivo:'efectivo',no:'sin comprobante'})[trans]+'. Mensajes: '+({si:'claros',ambiguo:'ambiguos',no:'sin mensajes'})[msj]+'. Testigos: '+({si:'sí',no:'no',nose:'incierto'})[test]+'. Monto: '+({si:'menor a 50 salarios básicos',no:'mayor a 50 salarios básicos',nose:'incierto'})[mon]+'. Quiero revisar mi caso.';
     res.scrollIntoView({behavior:'smooth',block:'nearest'});
   });
 
